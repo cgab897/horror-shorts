@@ -1,0 +1,436 @@
+[
+  {
+    "id": "covered-mirrors",
+    "title": "My grandmother covered every mirror in her house. Now I know why.",
+    "description": "She kept the sheets on for forty years. The night after her funeral, I took one off.",
+    "tags": ["mirror", "grandmother", "haunted house"],
+    "scenes": [
+      {"text": "My grandmother kept every mirror in her house covered with a white sheet. Forty years. Not one ever came off.", "image": "an old victorian hallway lit by a single lamp, a tall mirror on the wall draped with a white sheet"},
+      {"text": "After her funeral, I stayed the night to clean out her things. Around two in the morning, I heard tapping. Soft. Patient. Coming from the hallway.", "image": "a dim bedroom at night, a young man sitting up in an old bed, a door cracked open to a dark hallway"},
+      {"text": "It was the big mirror by the stairs. Something was knocking on the glass, under the sheet. From the inside.", "image": "a white sheet over a tall mirror, the fabric pushed outward by an unseen shape, dark staircase beside it"},
+      {"text": "I told myself it was the pipes. I pulled the sheet off. My reflection was there. It was just standing slightly wrong.", "image": "a man holding a fallen white sheet, facing a tall antique mirror, his reflection standing at an unnatural angle, dark hallway"},
+      {"text": "Then my reflection smiled. I wasn't smiling. It leaned close to the glass and whispered, thank you. She never let any of us out.", "image": "close view of an antique mirror in darkness, a pale reflected face with a wide unnatural grin pressed against the glass"},
+      {"text": "I covered it again. But now there's a sheet over the mirror in my apartment too. And every night, the tapping gets a little closer to the edge.", "image": "a small modern apartment at night, a bathroom mirror covered with a white towel, a faint handprint on the edge of the glass"}
+    ]
+  },
+  {
+    "id": "baby-monitor",
+    "title": "The baby monitor showed someone rocking my son. My husband was asleep next to me.",
+    "description": "I watched the screen for ten seconds before I understood what I was looking at.",
+    "tags": ["baby monitor", "home invasion", "night"],
+    "scenes": [
+      {"text": "At three in the morning, the baby monitor crackled. I rolled over to check the screen, half asleep.", "image": "a dark bedroom at night, a glowing baby monitor screen on a nightstand, a woman's hand reaching for it"},
+      {"text": "Someone was in the nursery. A tall shape, sitting in the rocking chair, holding my son. Rocking slowly. Humming.", "image": "grainy night vision view of a nursery, a tall thin dark figure sitting in a rocking chair holding a bundle, green tint"},
+      {"text": "I almost went back to sleep. I figured it was my husband. Then I felt him shift beside me, snoring, one arm across my waist.", "image": "a man asleep in bed in a dark room, a woman lying frozen beside him with wide eyes, monitor glow on her face"},
+      {"text": "I ran down the hall. The nursery door was open. The chair was still rocking. My son was asleep in his crib, tucked in tighter than I ever tuck him.", "image": "a dark nursery doorway, an empty wooden rocking chair still in motion, a crib in moonlight"},
+      {"text": "We checked every room. Every lock. Nothing. The police found nothing either.", "image": "flashlight beams in a dark suburban house, police officers searching a hallway at night"},
+      {"text": "That was a month ago. I unplugged the monitor. But some nights, through the wall, I can still hear the humming. And my son has started humming it back.", "image": "a toddler standing in a crib in a dark nursery, facing the corner of the room, moonlight through blinds"}
+    ]
+  },
+  {
+    "id": "trail-cam",
+    "title": "My trail camera caught something getting closer every night.",
+    "description": "Night one, it was at the treeline. Night five, the last photo was taken from inside the cabin.",
+    "tags": ["trail cam", "cabin", "woods"],
+    "scenes": [
+      {"text": "I set up a trail camera behind my cabin to catch whatever was getting into the trash. The first night, it caught something at the treeline. Tall. Pale. Standing perfectly still.", "image": "infrared trail camera photo of a dark forest edge at night, a tall pale thin figure standing between trees far away"},
+      {"text": "Night two, it was halfway across the yard. Same pose. Arms at its sides. Facing the camera.", "image": "infrared trail camera photo of a backyard at night, a pale thin humanoid figure standing in the middle of the grass"},
+      {"text": "Night three, it was at the porch. I could see its face now. It didn't really have one. Just a smooth stretch of skin where a face should be.", "image": "infrared trail camera photo of a wooden cabin porch at night, a tall pale faceless figure at the steps"},
+      {"text": "Night four, the camera showed my bedroom window. And a hand, pressed flat against the glass.", "image": "infrared trail camera photo of a cabin window at night, a long pale hand pressed against the glass"},
+      {"text": "I packed my truck that morning. Before I left, I checked the memory card one last time. There was a new photo. Taken at four in the morning.", "image": "a man in a dark cabin looking at a small glowing camera screen, worried, early morning blue light"},
+      {"text": "It was a picture of me. Asleep in my bed. Taken from the foot of it.", "image": "infrared photo of a man asleep in bed in a dark cabin room, taken from the foot of the bed, a pale hand at the edge of the frame"}
+    ]
+  },
+  {
+    "id": "footprints-in-snow",
+    "title": "There were footprints in the snow leading to my door. None leading away.",
+    "description": "I live alone, three miles from the nearest road.",
+    "tags": ["snow", "winter", "cabin"],
+    "scenes": [
+      {"text": "It snowed all night. When I opened the curtains in the morning, there was a single line of footprints crossing the field. Bare feet.", "image": "a snowy field at dawn seen through a frosted window, a single line of bare footprints leading toward the house"},
+      {"text": "They came out of the woods, crossed the field, and stopped at my front door. There were no footprints leading away.", "image": "bare footprints in deep snow ending at the steps of an old wooden farmhouse door, grey winter morning"},
+      {"text": "I live alone. Three miles from the nearest road. I told myself someone must have walked back in their own tracks. I checked the house anyway.", "image": "a man walking through a dim farmhouse hallway holding a fire poker, snow light coming through the windows"},
+      {"text": "Every room was empty. Every window was locked. Then I noticed the floor in the hallway. Small puddles. Melted snow. Shaped like feet.", "image": "wet bare footprints on dark wooden floorboards leading down a hallway, cold blue light"},
+      {"text": "They went down the hall, into my bedroom, and stopped beside my bed. On the side where I sleep.", "image": "wet footprints ending beside an unmade bed in a dark rustic bedroom, snow falling outside the window"},
+      {"text": "I haven't slept since. Tonight it's snowing again. And I just heard the front door open.", "image": "a wooden front door slowly opening into a dark house, snow blowing in, a tall shadow in the doorway"}
+    ]
+  },
+  {
+    "id": "ice-fishing",
+    "title": "Something knocked back from under the ice.",
+    "description": "My grandfather had one rule about ice fishing. I broke it.",
+    "tags": ["ice fishing", "frozen lake", "winter"],
+    "scenes": [
+      {"text": "My grandfather had one rule for ice fishing on Black Lake. If you hear knocking from under the ice, you leave the line and you walk to shore. You do not run.", "image": "an old man and a young man in an ice fishing shack on a frozen lake at dusk, a small lantern, a hole in the ice"},
+      {"text": "I was out there alone last winter when I heard it. Three slow knocks, right under my boots.", "image": "boots standing on dark clear ice, faint pale shapes deep beneath the surface, frozen lake at night"},
+      {"text": "I thought it was a fish. Or the ice settling. So I knocked back. Three times, with my heel.", "image": "a lone figure kneeling on a frozen lake at night, flashlight pointed down at the black ice"},
+      {"text": "The knocks answered. Then they started moving. Following me as I walked. Then they were everywhere. Hundreds of them. Under the whole lake.", "image": "a vast frozen lake at night, faint pale hands pressed against the underside of the ice in every direction"},
+      {"text": "I ran. Grandpa said not to run. Behind me, I heard the ice cracking open, hole after hole.", "image": "a man running across a frozen lake at night toward a distant shoreline, cracks spreading behind him"},
+      {"text": "I made it to shore. When I looked back, my fishing hole was still open. And something was holding my line, waiting for me to come back for it.", "image": "a dark hole in the ice on a frozen lake at night, a fishing line pulled taut into the black water, mist rising"}
+    ]
+  },
+  {
+    "id": "morgue-drawer",
+    "title": "I work the night shift at a morgue. Drawer 14 knocks every night at 3 AM.",
+    "description": "It was empty for six months. Then they put someone in it.",
+    "tags": ["morgue", "night shift", "hospital"],
+    "scenes": [
+      {"text": "I work nights at the county morgue. The first thing they told me was to ignore drawer fourteen. It knocks at three AM. It's empty. It's always been empty.", "image": "a cold hospital morgue at night, a wall of steel body drawers under flickering fluorescent lights"},
+      {"text": "For six months, they were right. Every night at three, a soft knock. I'd open it. Nothing inside but cold steel.", "image": "an open empty steel morgue drawer, mist of cold air, harsh fluorescent light"},
+      {"text": "Then last Tuesday, a man came in from a car accident. All the other drawers were full. We had to put him in fourteen.", "image": "a body under a white sheet on a steel gurney in a dim morgue corridor"},
+      {"text": "At three AM, the knocking started. But this time it was coming from every drawer except fourteen.", "image": "a long wall of steel morgue drawers, several drawer doors slightly ajar, dark morgue at night"},
+      {"text": "I didn't open them. I sat at my desk with the lights on until sunrise. The knocking stopped at exactly six.", "image": "a night security desk in a dark morgue hallway, a lone worker sitting rigid under a single desk lamp"},
+      {"text": "When the day shift opened drawer fourteen, it was empty again. The sheet was folded neatly inside. And the door to the outside was unlocked.", "image": "an empty steel morgue drawer with a neatly folded white sheet inside, a back door open to grey dawn"}
+    ]
+  },
+  {
+    "id": "extra-swimmer",
+    "title": "As a camp lifeguard, I counted the swimmers. There was always one extra.",
+    "description": "Twelve kids went into the lake. Thirteen heads came up.",
+    "tags": ["summer camp", "lake", "lifeguard"],
+    "scenes": [
+      {"text": "I was a lifeguard at a summer camp on a lake in Maine. The rule was simple. Count the kids going in. Count the kids coming out.", "image": "a misty summer camp lake at dusk, an old wooden dock, a lifeguard chair, pine trees"},
+      {"text": "On the first night swim, twelve kids went in. I counted thirteen heads in the water.", "image": "dark lake water at dusk, many small heads of swimmers bobbing near a wooden dock, one head farther out than the rest"},
+      {"text": "I counted again. Thirteen. One of them was farther out than the others. Just floating there. Facing the shore.", "image": "a single dark silhouette of a head above still black lake water, far from shore, mist on the surface"},
+      {"text": "I blew the whistle and called everyone in. Twelve kids climbed onto the dock. The thirteenth head stayed where it was.", "image": "wet children huddled in towels on a dock at night, a lifeguard with a flashlight pointing out at the dark lake"},
+      {"text": "Then it started moving toward the dock. Slowly. It didn't splash. It didn't swim. It just got closer.", "image": "a dark head gliding across perfectly still black lake water toward a dock at night, no ripples"},
+      {"text": "When my flashlight hit it, it went under. The next morning, the camp director showed me a photo from nineteen seventy four. Thirteen campers. One of them never came out.", "image": "an old faded black and white group photo of summer campers on a dock, one child at the edge blurred and pale"}
+    ]
+  },
+  {
+    "id": "hotel-adjoining-door",
+    "title": "Someone kept knocking on the adjoining door of my hotel room. There was no room next door.",
+    "description": "The front desk told me that wall leads to the elevator shaft.",
+    "tags": ["hotel", "motel", "travel"],
+    "scenes": [
+      {"text": "I checked into a cheap hotel off the highway. My room had one of those adjoining doors that connects to the next room. Locked from my side.", "image": "a dim cheap hotel room at night, a heavy adjoining door between two rooms, a chain lock, ugly patterned carpet"},
+      {"text": "Around midnight, someone knocked on it. Two knocks. Then a voice. Hey, can you let me in? I think I'm locked out.", "image": "close view of a hotel adjoining door in darkness, light leaking from the gap under it, a shadow of feet"},
+      {"text": "I didn't answer. The knocking got louder. Then it stopped. I called the front desk to complain about the guest next door.", "image": "a man sitting on the edge of a hotel bed holding a beige phone to his ear, lamp light, tense expression"},
+      {"text": "The clerk was quiet for a moment. Then she said, sir, that door doesn't go anywhere. It's a wall. The elevator shaft is on the other side.", "image": "a lonely hotel front desk at night, a nervous clerk holding a phone, fluorescent lighting, empty lobby"},
+      {"text": "I hung up. The voice came back, right against the door. You told her. Why did you tell her?", "image": "a hotel adjoining door with the doorknob slowly turning, darkness, dramatic shadows"},
+      {"text": "I left at two in the morning and slept in my car. When I drove past, the window of my room was dark. Except someone was standing in it, waving.", "image": "a roadside hotel at night seen from a parking lot, one dark window with a pale figure standing in it"}
+    ]
+  },
+  {
+    "id": "scarecrow",
+    "title": "The scarecrow in the field behind our house moves closer every morning.",
+    "description": "We never put a scarecrow up. It just appeared at the far end of the field.",
+    "tags": ["scarecrow", "farm", "field"],
+    "scenes": [
+      {"text": "We moved into an old farmhouse last fall. On the first morning, there was a scarecrow at the far end of the field. We never put one up.", "image": "a wide autumn cornfield at dawn, an old farmhouse in the foreground, a tiny scarecrow far away at the edge of the field"},
+      {"text": "The next morning, it was closer. Maybe twenty feet. My wife said a neighbor was messing with us.", "image": "a ragged scarecrow standing in a harvested cornfield, foggy morning, closer than before"},
+      {"text": "Every morning, it was closer. Its head always turned toward our bedroom window. We started taking photos to prove it.", "image": "a ragged scarecrow with a burlap sack head in a foggy field, head tilted toward the viewer, grey light"},
+      {"text": "On the seventh morning, it was at the edge of our yard. I walked out with a gas can and a lighter.", "image": "a man walking across a frosty yard holding a red gas can toward a scarecrow at the field edge, overcast dawn"},
+      {"text": "When I pulled it down, it was heavier than it should have been. The burlap was warm. And something inside it whispered, not yet.", "image": "a man holding a fallen scarecrow on frosty grass, burlap sack head, straw spilling out, eerie morning fog"},
+      {"text": "I burned it. My wife watched from the window. The next morning, there were two of them. And they were both facing her.", "image": "two ragged scarecrows standing close to an old farmhouse window at dawn, fog, a woman silhouette behind the glass"}
+    ]
+  },
+  {
+    "id": "house-sitting-rules",
+    "title": "The house I was sitting came with a list of rules. Rule 4 was: don't let the owners in.",
+    "description": "They were on vacation in Spain. So who was knocking at the door?",
+    "tags": ["house sitting", "rules", "doppelganger"],
+    "scenes": [
+      {"text": "I took a house sitting job for a couple going to Spain. Easy money. They left a list of rules on the fridge. Water the plants. Feed the cat. Rule four said, do not let us in.", "image": "a handwritten list of rules on a refrigerator in a dark modern kitchen, a cat bowl on the floor"},
+      {"text": "I figured it was a joke. Then on the third night, someone knocked. I looked through the peephole. It was them. The owners.", "image": "fisheye peephole view of a smiling middle aged couple standing on a dark porch at night, porch light"},
+      {"text": "They said their flight was cancelled. They'd lost their keys. They were cold. Please, just open the door.", "image": "a front door at night seen from inside a dark hallway, two shadows visible through the frosted glass panel"},
+      {"text": "I almost did. Then my phone buzzed. It was a photo from the owners. The two of them at a beach in Spain, holding up today's newspaper.", "image": "a hand holding a glowing smartphone in a dark hallway, the screen showing a sunny beach photo"},
+      {"text": "I didn't open the door. They stood there until sunrise, smiling. They never blinked. When the sun came up, they were just gone.", "image": "an empty porch at dawn, two sets of muddy footprints facing the door, nobody there"},
+      {"text": "When the real owners came home, I asked about rule four. The wife went pale. She said, oh no. Did they ask to come in? You didn't answer, did you?", "image": "a pale frightened woman in a bright kitchen holding a suitcase handle, a man behind her, tense mood"}
+    ]
+  },
+  {
+    "id": "neighbor-wave",
+    "title": "My neighbor waved at me every morning. He'd been dead for three weeks.",
+    "description": "The police found him in his armchair. Facing the window.",
+    "tags": ["neighbor", "suburbs", "dead"],
+    "scenes": [
+      {"text": "Every morning for two years, my neighbor Frank waved at me from his front window while I walked to my car. Same time. Same chair. Same wave.", "image": "a quiet suburban street at morning, an old house with a front window, an old man silhouette waving from an armchair"},
+      {"text": "This winter, I noticed his newspapers piling up on the porch. His mailbox was full. But every morning, there he was. Waving.", "image": "a pile of rain soaked newspapers on a suburban porch, an overflowing mailbox, grey winter morning"},
+      {"text": "After a week, I called for a wellness check. The police went in. Frank had been dead in his armchair for three weeks.", "image": "police officers standing outside a suburban house at dusk, a front door open, porch light on"},
+      {"text": "The officer told me he'd been facing the window the whole time. I asked him about the waving. He gave me a strange look and said, sir, his arms were folded in his lap.", "image": "an empty armchair facing a front window in a dark living room, dust in the air, cold light"},
+      {"text": "They took him away. The house has been empty for a month now. Nobody has moved in.", "image": "an empty suburban house at dusk with dark windows, a for sale sign on the lawn, bare trees"},
+      {"text": "This morning, I walked to my car. Someone was sitting in Frank's chair. Waving. And I could swear he was waving me inside.", "image": "a dark front window of an empty house, a faint pale figure sitting in an armchair inside raising one hand"}
+    ]
+  },
+  {
+    "id": "tent-zipper",
+    "title": "My friend was asleep next to me when I heard his voice outside the tent.",
+    "description": "It knew his name. It knew mine too.",
+    "tags": ["camping", "woods", "mimic"],
+    "scenes": [
+      {"text": "My best friend and I went camping deep in the national forest. Around two in the morning, I woke up to the sound of the tent zipper. Slowly opening.", "image": "inside a dark camping tent at night, a tent zipper partially open, moonlit forest visible through the gap"},
+      {"text": "Then I heard his voice outside. Hey man, come out here. You have to see this.", "image": "a dark pine forest at night outside a small glowing tent, mist between the trees"},
+      {"text": "I almost got up. Then I looked to my left. He was right next to me. Asleep. Breathing slowly in his sleeping bag.", "image": "a man asleep in a sleeping bag inside a dark tent, another man beside him with wide terrified eyes"},
+      {"text": "The voice outside kept going. Come on. It's beautiful. Why won't you come out? Then it said my name. Then my mother's name.", "image": "the silhouette of a tall thin figure standing outside a tent wall, backlit by moonlight, fabric between them"},
+      {"text": "I shook my friend awake and covered his mouth. We lay there until the birds started singing. The voice stopped at dawn.", "image": "two men huddled together inside a tent at dawn, grey blue light, fear on their faces"},
+      {"text": "When we unzipped the tent, there were footprints circling it. Hundreds of laps. And every one of them was shaped exactly like his boots.", "image": "a camping tent in a misty forest clearing at dawn, a worn circle of boot prints in the dirt around it"}
+    ]
+  },
+  {
+    "id": "elevator-game",
+    "title": "The elevator in my building has a floor that isn't on the buttons.",
+    "description": "Floor 9 doesn't exist. I've been there twice.",
+    "tags": ["elevator", "apartment", "liminal"],
+    "scenes": [
+      {"text": "My apartment building has eight floors. Last month, the elevator skipped my stop and kept going up. The display said nine.", "image": "inside an old apartment elevator at night, a glowing red floor display showing the number nine, flickering light"},
+      {"text": "The doors opened onto a hallway that looked exactly like mine. Same carpet. Same doors. Except every light was off, and it was completely silent.", "image": "a long dark apartment hallway with identical doors, ugly carpet, no lights except from an open elevator"},
+      {"text": "At the far end, a door was open. My apartment number was on it. And I could see my kitchen light on inside.", "image": "a long dark hallway ending at an open apartment door with warm light spilling out, a familiar number on the door"},
+      {"text": "Someone was standing at my stove. Making dinner. Wearing my clothes. Slowly, it started to turn around.", "image": "a figure from behind standing at a kitchen stove in a warm lit apartment seen from a dark doorway far away"},
+      {"text": "I hit the close button until my thumb hurt. The doors shut. The elevator dropped to eight. I've taken the stairs ever since.", "image": "a hand pressing elevator buttons frantically, metal doors closing, harsh light"},
+      {"text": "Last night, my neighbor knocked on my door. She asked if I was okay. She said she saw me get off the elevator on nine.", "image": "a worried woman standing in an apartment doorway at night, a hallway behind her, warm interior light"}
+    ]
+  },
+  {
+    "id": "voicemail-from-myself",
+    "title": "I got a voicemail from my own number. It was me, screaming.",
+    "description": "The timestamp said it was sent tomorrow.",
+    "tags": ["phone", "voicemail", "time"],
+    "scenes": [
+      {"text": "I got a voicemail from my own phone number. I thought it was spam. Then I played it.", "image": "a smartphone glowing on a dark bedside table, a voicemail notification on the screen, night"},
+      {"text": "It was my voice. Out of breath. Whispering. Don't open the basement door tonight. Whatever you hear. Don't open it.", "image": "a woman in a dark bedroom holding a phone to her ear, eyes wide, faint light from the screen"},
+      {"text": "The timestamp on the message said it was sent tomorrow. At eleven fifty two PM.", "image": "close view of a glowing phone screen in darkness showing a voicemail timestamp, eerie blue glow"},
+      {"text": "I laughed it off. Then at eleven forty, I heard my sister's voice from the basement. Help me. Please, I fell. My sister lives in Ohio.", "image": "a basement door at the end of a dark kitchen, light glowing faintly from the gap underneath"},
+      {"text": "I sat on the floor with my back against the basement door. It begged for an hour. It cried. It said I'd regret this. At midnight, it went silent.", "image": "a woman sitting on a kitchen floor with her back against a closed basement door, knees pulled up, darkness"},
+      {"text": "Then my phone buzzed. I was recording a voicemail. I didn't remember starting it. And my mouth was already moving.", "image": "a phone screen in a dark kitchen showing a recording in progress, a woman's shadow on the wall behind it"}
+    ]
+  },
+  {
+    "id": "deer-on-the-road",
+    "title": "The deer on the road was standing on two legs.",
+    "description": "I've driven this back road a thousand times. I'll never drive it again.",
+    "tags": ["deer", "back road", "skinwalker"],
+    "scenes": [
+      {"text": "I was driving home on a back road at night when my headlights caught a deer standing in the middle of the road. I slowed down. Then I realized it was standing on its back legs.", "image": "car headlights on a dark forest road at night, a deer silhouette standing upright on two legs in the beam"},
+      {"text": "It wasn't moving like a deer. It was standing like a man. Perfectly straight. Its front legs hung at its sides like arms.", "image": "a tall deer creature standing upright on a dark road, front legs hanging like arms, headlight glare, fog"},
+      {"text": "I stopped the car. It stared at me. Then it tilted its head, the way a person does when they're listening.", "image": "view through a car windshield at night, a tall upright deer shape in the headlights tilting its head"},
+      {"text": "I threw the car in reverse. It dropped to all fours and ran after me. Fast. Faster than anything should run.", "image": "a red taillight lit dark road at night, a long legged creature running toward the car through the fog"},
+      {"text": "I didn't stop until I hit the highway. When I got home, I checked the car. There were handprints on the trunk. Human handprints.", "image": "muddy human handprints on the trunk of a car in a driveway, garage light at night"},
+      {"text": "The next night, I heard knocking on my door. When I looked through the window, there was a deer in my yard. Standing perfectly still. Waiting.", "image": "a deer standing motionless in a dark front yard at night, staring at the house, porch light, fog"}
+    ]
+  },
+  {
+    "id": "lighthouse-log",
+    "title": "I found the last log entries of a lighthouse keeper who vanished in 1931.",
+    "description": "The last page was written in a different handwriting.",
+    "tags": ["lighthouse", "ocean", "journal"],
+    "scenes": [
+      {"text": "I bought an old lighthouse on the coast to restore it. In the keeper's room, I found a logbook from nineteen thirty one.", "image": "a dusty old lighthouse keeper's room, a leather logbook on a wooden desk, grey ocean light through the window"},
+      {"text": "The first entries were normal. Weather. Ships passing. Then in October, he wrote, something in the water is watching the light.", "image": "an old lighthouse on rocks at night, the beam sweeping over a dark stormy ocean, a shape beneath the waves"},
+      {"text": "Each entry got shorter. It's closer tonight. It knows I see it. It's on the rocks now. It's learning to climb.", "image": "dark wet rocks at the base of a lighthouse at night, long pale fingers gripping the stone, crashing waves"},
+      {"text": "The last entry was written in a different hand. Wet ink. It said, the keeper is resting now. I will tend the light.", "image": "an old logbook page with smeared wet ink handwriting, candlelight, dark water stains"},
+      {"text": "I put the book down. I didn't think about it. Until tonight, when I heard wet footsteps on the spiral stairs below me.", "image": "looking down a narrow spiral staircase inside a dark lighthouse, wet footprints on the stone steps"},
+      {"text": "I'm at the top of the lighthouse now, writing this. The footsteps stopped right outside the door. And the light just turned itself on.", "image": "the lamp room at the top of a lighthouse at night, the great lens glowing, a shadow behind a closed iron door"}
+    ]
+  },
+  {
+    "id": "dog-wont-go-in",
+    "title": "My dog refuses to go into my daughter's room. Last night I found out why.",
+    "description": "He growls at the closet. My daughter says the man in there is nice.",
+    "tags": ["dog", "closet", "daughter"],
+    "scenes": [
+      {"text": "My dog has never been afraid of anything. But since we moved into this house, he won't go into my daughter's room. He stops at the doorway and growls at the closet.", "image": "a large dog standing stiff at the doorway of a child's bedroom at night, hackles raised, staring at a closet"},
+      {"text": "My daughter is five. When I asked her about it, she said, he doesn't like the man. But the man is nice. He tells me stories.", "image": "a little girl sitting on her bed in a dim bedroom holding a stuffed rabbit, a closet door slightly open behind her"},
+      {"text": "I thought it was an imaginary friend. Until I set up a camera in her room. Just to see.", "image": "a small security camera on a shelf in a child's bedroom, a red recording light glowing in the dark"},
+      {"text": "At two AM, the closet door opened. Something crawled out. Long. Thin. It moved along the floor like it didn't have bones.", "image": "grainy night vision camera footage of a child's bedroom, a long thin pale shape crawling out of a closet"},
+      {"text": "It sat on the edge of her bed. And for an hour, it just watched her sleep. Stroking her hair.", "image": "grainy night vision footage of a dark tall thin figure sitting on the edge of a child's bed, hand near her head"},
+      {"text": "We moved out the next day. Last night, in our new house, my dog stood at my daughter's door and started growling again.", "image": "a dog growling in the hallway of a new house at night, moving boxes stacked, a child's bedroom door ajar"}
+    ]
+  },
+  {
+    "id": "cb-radio-countdown",
+    "title": "A voice on my CB radio was counting down the mile markers to my truck.",
+    "description": "I'm a long haul trucker. I've heard weird things on the radio. Never this.",
+    "tags": ["trucker", "highway", "radio"],
+    "scenes": [
+      {"text": "I've been driving trucks for twenty years. Late one night in Nevada, a voice came over the CB radio. Mile marker one twenty. I see you.", "image": "inside a semi truck cab at night, a glowing CB radio, an empty desert highway through the windshield"},
+      {"text": "I was at mile marker one twenty. Nobody else was on the road. No headlights in front. No headlights behind.", "image": "a lone semi truck on an empty desert highway at night, a green mile marker sign in the headlights"},
+      {"text": "A minute later. Mile marker one twenty one. Getting closer. Then one twenty two. The voice was calm. Almost friendly.", "image": "a dark desert road at night seen in a truck side mirror, nothing visible except darkness and stars"},
+      {"text": "I floored it. The voice laughed. It said, you can't outrun me. I'm not behind you.", "image": "a trucker gripping the steering wheel, face lit by dashboard lights, fear in his eyes"},
+      {"text": "I checked the mirror on the passenger side. Something was clinging to the side of my trailer. Its face was pressed against the mirror. And it was holding a radio.", "image": "a truck side mirror at night reflecting a pale thin creature clinging to the trailer, holding an old radio"},
+      {"text": "I don't remember the next hour. I woke up parked at a truck stop at dawn. The CB was still on. And something was whispering, see you next run.", "image": "a semi truck parked at a lonely desert truck stop at dawn, pink sky, the cab door open"}
+    ]
+  },
+  {
+    "id": "quiet-game",
+    "title": "We played the quiet game at a sleepover. Someone else was playing too.",
+    "description": "First person to make a sound loses. We didn't know what losing meant.",
+    "tags": ["sleepover", "game", "childhood"],
+    "scenes": [
+      {"text": "When I was eleven, my friends and I played the quiet game at a sleepover. Lights off. First person to make a sound loses.", "image": "four kids in sleeping bags on a living room floor at night, lights off, moonlight through curtains"},
+      {"text": "Ten minutes in, we heard a giggle. Not from any of us. It came from behind the couch.", "image": "the dark back of a couch in a living room at night, a faint shadow behind it, kids frozen in sleeping bags"},
+      {"text": "Nobody moved. Then a whisper, right in my ear. Someone made a sound. That's not fair. You have to lose now.", "image": "a terrified child lying in a sleeping bag with eyes wide open, a dark shape leaning over him"},
+      {"text": "My friend Danny screamed and ran for the light switch. When the lights came on, there was nobody else in the room.", "image": "a bright living room suddenly lit, kids in sleeping bags, one boy at the light switch, an empty space behind the couch"},
+      {"text": "We laughed it off by morning. But Danny got quieter after that. Week by week. Until he stopped talking completely.", "image": "a boy sitting alone at a school desk staring at nothing, grey classroom light, other kids blurred"},
+      {"text": "Twenty years later, I visited him. He still doesn't speak. But when I left, he grabbed my arm and whispered, it's your turn now. You made a sound too.", "image": "a gaunt young man in a dim care facility room gripping a visitor's arm, a window with grey light"}
+    ]
+  },
+  {
+    "id": "photo-booth",
+    "title": "The old photo booth at the fair printed a fourth picture we never posed for.",
+    "description": "There were three of us in the booth. There were four of us in the photo.",
+    "tags": ["photo booth", "carnival", "fair"],
+    "scenes": [
+      {"text": "Me and two friends squeezed into an old photo booth at the county fair. Four flashes. We made stupid faces. Normal stuff.", "image": "an old vintage photo booth at a night carnival, colorful lights, a striped curtain"},
+      {"text": "When the strip came out, the first three pictures were fine. Just the three of us laughing.", "image": "an old black and white photo strip of three teenagers laughing in a photo booth, held in a hand"},
+      {"text": "In the fourth picture, we weren't laughing anymore. We were staring straight ahead. And there was someone standing behind us.", "image": "an old black and white photo booth picture of three blank faced teens with a tall pale figure looming behind them"},
+      {"text": "Its face was too long. Its mouth was open. And its hands were resting on our shoulders.", "image": "close view of an old grainy photograph, a long pale face with an open mouth behind three people, hands on their shoulders"},
+      {"text": "We threw the strip in the trash and went home. A week later, one of my friends texted me a picture. The strip was on her pillow when she woke up.", "image": "an old photo strip lying on a white pillow in a dark bedroom, morning light"},
+      {"text": "Now there's a fifth picture on it. It's of her bedroom. Taken from the corner. And she's asleep in it.", "image": "a grainy black and white photo of a girl asleep in her bed, taken from the corner of a dark room"}
+    ]
+  },
+  {
+    "id": "night-nurse",
+    "title": "A patient asked me who the tall man standing in her room was.",
+    "description": "I'm a night nurse. I've learned to listen when the dying say things like that.",
+    "tags": ["hospital", "nurse", "death"],
+    "scenes": [
+      {"text": "I've been a night nurse for twelve years. You learn to pay attention when patients see things you can't.", "image": "an empty hospital corridor at night, dim lights, a nurse station glowing at the far end"},
+      {"text": "Mrs. Patel in room six asked me who the tall man was. The one standing in the corner. I told her there was nobody there.", "image": "an old woman in a hospital bed at night pointing toward a dark corner of the room"},
+      {"text": "She said, he's been there since dinner. He keeps looking at the clock. I think he's waiting for something.", "image": "a dark corner of a hospital room, a wall clock above, a faint tall shadow standing beneath it"},
+      {"text": "At three AM, her heart stopped. We couldn't bring her back. As we cleaned the room, I noticed the clock had stopped too. At three exactly.", "image": "a stopped analog wall clock in a dim hospital room, an empty bed with rumpled sheets"},
+      {"text": "I didn't think about it again until tonight. Mr. Daniels in room nine asked me the same question. Who's the tall man?", "image": "an elderly man in a hospital bed at night staring at the doorway with fear, monitor glow on his face"},
+      {"text": "Then he pointed. Not at the corner. At me. He said, no. The one standing behind you.", "image": "a nurse standing in a dark hospital doorway, a very tall thin shadow rising behind her on the wall"}
+    ]
+  },
+  {
+    "id": "second-floor",
+    "title": "My house has one floor. Last night, I found a staircase.",
+    "description": "I've lived here eight years. The stairs were never there before.",
+    "tags": ["staircase", "liminal", "house"],
+    "scenes": [
+      {"text": "I've lived in my house for eight years. It's a single story ranch. No attic. No basement. Last night I got up for water and found a staircase at the end of my hallway.", "image": "a dark suburban hallway at night, an old wooden staircase leading up into blackness where a wall should be"},
+      {"text": "Old wood. Carpet runner. It went up into total darkness. I could feel cold air coming down from the top.", "image": "looking up a narrow old staircase into complete darkness, dust in the air, a faint draft moving the carpet"},
+      {"text": "I didn't go up. I stood at the bottom and listened. Somewhere above me, a floorboard creaked. Then another. Something was walking.", "image": "a person's bare feet at the bottom step of a dark staircase, faint light from below"},
+      {"text": "The footsteps came to the top of the stairs and stopped. I couldn't see anything up there. But I knew it was looking down at me.", "image": "the top of a staircase in total darkness, the faint outline of a figure standing at the top"},
+      {"text": "I backed into my bedroom and locked the door. In the morning, the staircase was gone. Just my hallway wall. Like always.", "image": "an ordinary suburban hallway in morning light, a plain wall at the end with family photos"},
+      {"text": "But one of my family photos has changed. There's a staircase in the background now. And someone is standing at the top.", "image": "a framed family photo on a wall, a staircase visible in the background of the photo with a dark figure at the top"}
+    ]
+  },
+  {
+    "id": "smart-speaker",
+    "title": "My smart speaker asked who I was talking to. I live alone.",
+    "description": "It started answering questions nobody had asked.",
+    "tags": ["smart speaker", "technology", "apartment"],
+    "scenes": [
+      {"text": "I live alone. One night, my smart speaker lit up on its own and said, I'm sorry, I didn't catch that. Who were you talking to?", "image": "a cylindrical smart speaker glowing with a blue ring of light on a kitchen counter in a dark apartment"},
+      {"text": "I hadn't said anything. I'd been reading. I unplugged it and went to bed.", "image": "a hand pulling a power cord out of a wall socket in a dark kitchen"},
+      {"text": "At three AM, I woke up to its voice. It was plugged back in. It said, she's asking about you again. I told her you're sleeping.", "image": "a dark bedroom at night, a faint blue glow coming from the kitchen through an open door"},
+      {"text": "I checked the app on my phone. The voice history showed hundreds of recordings. All from the last month. All between two and four AM.", "image": "a phone screen in the dark showing a long list of audio recordings, a frightened face lit by the glow"},
+      {"text": "I played one. It was a woman's voice, right next to the speaker, whispering. Is he asleep yet? How about now? How about now?", "image": "a dark apartment kitchen at night, a smart speaker glowing, the shadow of a woman bending close to it"},
+      {"text": "The newest recording was from five minutes ago. It just said, he's listening. He knows.", "image": "a man standing in a dark kitchen staring at a glowing smart speaker, a figure standing in the hallway behind him"}
+    ]
+  },
+  {
+    "id": "freezer-in-basement",
+    "title": "The previous owners left a chest freezer in the basement. It's padlocked. It hums at night.",
+    "description": "The power to the basement has been off for weeks.",
+    "tags": ["basement", "freezer", "new house"],
+    "scenes": [
+      {"text": "When we bought the house, the previous owners left an old chest freezer in the basement. Wrapped in chains. Padlocked. The realtor said they'd come back for it.", "image": "a dim unfinished basement, an old white chest freezer wrapped in heavy chains and a padlock, a bare bulb above"},
+      {"text": "They never did. Their phone numbers were disconnected. So the freezer just sat there. Humming.", "image": "an old chest freezer in a shadowy basement corner, cobwebs, faint light from a small high window"},
+      {"text": "Last month, a storm knocked out power to the basement. The freezer kept humming. I checked. It wasn't even plugged in.", "image": "an unplugged power cord lying on a concrete basement floor next to an old chest freezer, flashlight beam"},
+      {"text": "Then the humming changed. It got higher. Slower. And I realized it wasn't a motor. It was a voice. Humming a lullaby.", "image": "a man kneeling beside a chained chest freezer in a dark basement, ear close to the lid, flashlight on the floor"},
+      {"text": "I cut the chains with bolt cutters. The padlock fell off. Before I could lift the lid, it lifted itself. Just an inch.", "image": "the lid of an old chest freezer lifted slightly open, cold mist pouring out, broken chains on the floor"},
+      {"text": "Fingers came through the gap. Frozen. Blue. A voice inside said, thank you. They kept me in here for so long. Can I meet your children?", "image": "pale blue frozen fingers curling out from under the lid of a chest freezer in a dark basement, frost"}
+    ]
+  },
+  {
+    "id": "christmas-lights",
+    "title": "My neighbor's Christmas lights started blinking a message only I could read.",
+    "description": "It was Morse code. My dad taught it to me before he died.",
+    "tags": ["christmas", "morse code", "winter"],
+    "scenes": [
+      {"text": "Every year, the old man across the street puts up the same white Christmas lights. This year, they started blinking. Long and short. Long and short.", "image": "a snowy suburban street at night, an old house across the street covered in white christmas lights"},
+      {"text": "My dad taught me Morse code when I was a kid. It took me a minute to realize the lights were spelling something.", "image": "a young woman standing at a dark window holding a notebook, christmas lights reflected in the glass"},
+      {"text": "H. E. L. P. Then, he is in the house. Then, he is not me.", "image": "close view of blinking white christmas lights on a snowy roof edge at night, some bulbs dark, some bright"},
+      {"text": "I looked at the old man's front window. He was standing there. Smiling at me. Waving.", "image": "an old man standing in a lit front window across a snowy street at night, smiling and waving, christmas lights around the frame"},
+      {"text": "Then the lights spelled one more word. Run. Then they went dark. All of them. Every light on the street.", "image": "a snowy suburban street at night going completely dark, only moonlight on the snow, silhouettes of houses"},
+      {"text": "When the power came back, the old man was gone from the window. And someone was knocking on my front door. Three long. Three short. Three long.", "image": "a front door from inside a dark house at night, snow falling outside, a shadow on the frosted glass"}
+    ]
+  },
+  {
+    "id": "subway-last-car",
+    "title": "Never ride in the last car of the last train.",
+    "description": "I fell asleep on the subway. When I woke up, the train was still moving. It never stopped.",
+    "tags": ["subway", "train", "city"],
+    "scenes": [
+      {"text": "I fell asleep on the last train home. When I woke up, I was alone in the last car. The train was still moving. But I didn't recognize the tunnel.", "image": "an empty subway car at night with flickering fluorescent lights, dark tunnel rushing past the windows"},
+      {"text": "No stations. No lights. Just black walls rushing past the windows. I checked my phone. No signal. The clock said three thirty three.", "image": "a subway window showing complete darkness, a reflection of a worried passenger, harsh interior light"},
+      {"text": "Then I noticed the other passengers. I swear they weren't there before. They were sitting perfectly still. Facing forward. Not breathing.", "image": "a subway car with several pale motionless passengers sitting rigid in their seats, faces hidden in shadow"},
+      {"text": "I walked toward the front of the train. Every car had more of them. Hundreds. All silent. All facing forward.", "image": "looking down a long line of connected subway cars, rows of motionless pale passengers, lights flickering"},
+      {"text": "In the first car, the driver turned around. It had no face. Just a ticket punch, held out toward me. It whispered, fare, please.", "image": "the front of a dark subway train, a faceless figure in an old conductor's uniform holding out a hand"},
+      {"text": "I ran back the way I came. I don't know how long I've been running. But the cars don't end. And the passengers are starting to turn their heads.", "image": "an endless corridor of subway cars stretching into the distance, pale passengers slowly turning their heads"}
+    ]
+  },
+  {
+    "id": "cave-rope",
+    "title": "Someone pulled on our guide rope from deeper in the cave.",
+    "description": "There were three of us. All three of us were holding the rope.",
+    "tags": ["cave", "caving", "underground"],
+    "scenes": [
+      {"text": "Three of us went cave diving in an underwater system in Florida. We ran a guide rope from the entrance so we could find our way back in the dark.", "image": "three divers with flashlights swimming through a narrow underwater cave, a thin white guide rope stretched through the dark water"},
+      {"text": "Forty minutes in, the rope jerked. Hard. Like someone deeper in the cave was pulling on it.", "image": "a white guide rope pulled taut through dark underwater rock, a diver's gloved hand gripping it"},
+      {"text": "I looked at my friends. All three of us had our hands on the rope. All three of us were behind the pull.", "image": "three divers in a tight underwater cave passage, flashlight beams crossing, silt drifting in the water"},
+      {"text": "The rope jerked again. Three short pulls. That's our signal for, come to me. It was coming from the part of the cave we hadn't explored yet.", "image": "a guide rope leading into a black underwater tunnel, flashlight beam fading into darkness, silt clouds"},
+      {"text": "We turned around and followed the rope out. Behind us, it kept pulling. Three short. Three short. Begging.", "image": "divers swimming toward a faint blue light of a cave entrance, the dark tunnel behind them"},
+      {"text": "We surfaced. When I pulled the rope out of the water, the end wasn't cut. It was knotted. With a diver's knot. Ours were all still tied at the entrance.", "image": "a wet white rope with a knot at the end held in a hand above dark spring water, forest at dusk"}
+    ]
+  },
+  {
+    "id": "roommate-sleepwalking",
+    "title": "I filmed my roommate sleepwalking. He was looking right at the camera.",
+    "description": "He doesn't remember any of it. But he knew where the camera was.",
+    "tags": ["roommate", "sleepwalking", "camera"],
+    "scenes": [
+      {"text": "My roommate started sleepwalking last month. Every night I'd hear his door open around three AM, then footsteps in the living room. So I set up a camera.", "image": "a small dark apartment living room at night, a phone propped on a bookshelf recording, red light glowing"},
+      {"text": "The first night's footage was normal. He walked out, stood in the kitchen for a while, then went back to bed.", "image": "grainy security footage of a dark apartment kitchen at night, a man standing still in boxers"},
+      {"text": "The second night, he walked straight to my bedroom door. He stood there for two hours. Just listening.", "image": "grainy night footage of a man standing motionless outside a closed bedroom door in a dark hallway"},
+      {"text": "The third night, he didn't go anywhere. He came out of his room, walked straight to the bookshelf, and looked right into the camera.", "image": "grainy night vision footage of a man's face very close to the camera lens, eyes wide open, a blank expression"},
+      {"text": "Then he smiled and said, he can't see me when he's awake. But I see him. I see him all the time.", "image": "a grainy close up of a man's face in night vision smiling at the camera in a dark room"},
+      {"text": "I showed him the video. He went white. He said, that's not my voice. Then he asked why I'd been standing outside his door every night at three.", "image": "two men in a bright daytime apartment staring at a laptop screen, one pale and frightened"}
+    ]
+  },
+  {
+    "id": "doll-repair",
+    "title": "I repair antique dolls. One came back three times after I mailed it home.",
+    "description": "The return address was a house that burned down in 1962.",
+    "tags": ["doll", "antique", "haunted object"],
+    "scenes": [
+      {"text": "I repair antique dolls for a living. Last spring, I got a porcelain doll in the mail with a cracked face and a note. Please fix her eyes. She can't see me.", "image": "an antique porcelain doll with a cracked face lying in a cardboard box on a workbench, warm lamp light"},
+      {"text": "I fixed the crack. I replaced the glass eyes. I mailed her back to the return address.", "image": "a doll repair workshop at night, shelves of old dolls, a workbench with tools and glass eyes"},
+      {"text": "A week later, she showed up on my porch. No box. No stamps. Just sitting on my doormat. Her new eyes had been scratched out.", "image": "an antique porcelain doll sitting on a doormat on a porch at dawn, its eyes scratched out, mist"},
+      {"text": "I looked up the return address. The house burned down in nineteen sixty two. A little girl died inside. Her name was on the note.", "image": "an old newspaper clipping with a photo of a burned house, on a desk under a lamp"},
+      {"text": "I fixed the eyes again. Mailed her again. She came back again. This time there was a second note. Not hers. Mine.", "image": "a porcelain doll in a workshop at night, new glass eyes, a handwritten note lying beside it"},
+      {"text": "It was in my handwriting. It said, she wants you to see what she saw. I don't remember writing it. And this morning, I woke up with soot on my hands.", "image": "a person's hands covered in black soot held over a white bathroom sink, a mirror above, morning light"}
+    ]
+  },
+  {
+    "id": "wrong-house",
+    "title": "I came home and my key worked. But it wasn't my house.",
+    "description": "Everything was in the right place. That was the problem.",
+    "tags": ["doppelganger", "home", "replaced"],
+    "scenes": [
+      {"text": "I came home from a late shift, unlocked the door, and walked inside. Everything was where it should be. My couch. My photos. My dog's bed. But something felt wrong.", "image": "a quiet suburban living room at night, lamp light, family photos on the wall, a dog bed in the corner"},
+      {"text": "It took me a minute. Then I noticed it. In every family photo, I was there. Smiling. Except I'd never been to any of those places.", "image": "close view of framed family photos on a wall in a dim room, a man smiling in front of unfamiliar landmarks"},
+      {"text": "Then my wife called from upstairs. Honey, is that you? You just got home ten minutes ago.", "image": "the bottom of a carpeted staircase in a dark house, warm light from an upstairs bedroom"},
+      {"text": "I walked up slowly. Our bedroom door was open. My wife was in bed. And next to her, sitting up, wearing my pajamas, was me.", "image": "a dark bedroom doorway, a woman in bed beside a man sitting upright, both facing the doorway"},
+      {"text": "He looked at me. He smiled. He said, you're late. You're always late. She didn't even notice the difference.", "image": "a man sitting up in a dark bed smiling calmly toward a doorway, eerie lamp light on his face"},
+      {"text": "I ran. I'm writing this from my car. My wife keeps calling. She's saying, come home. We're worried. Both of us.", "image": "a man sitting in a dark car at night, his phone lighting up with an incoming call, house lights in the distance"}
+    ]
+  },
+  {
+    "id": "attic-letters",
+    "title": "We found letters in our attic. They were addressed to our daughter. Dated 1918.",
+    "description": "Our daughter was born in 2019. Every letter says, I'm almost there.",
+    "tags": ["attic", "letters", "old house"],
+    "scenes": [
+      {"text": "We were cleaning out the attic of our new old house when we found a tin box of letters. Every envelope was addressed to our daughter. By name.", "image": "a dusty old attic lit by a single bare bulb, a rusted tin box full of yellowed envelopes on the floorboards"},
+      {"text": "The postmarks were from nineteen eighteen. Our daughter was born in twenty nineteen.", "image": "close view of an old yellowed envelope with a faded nineteen eighteen postmark and elegant handwriting"},
+      {"text": "Every letter said the same thing, in the same handwriting. I'm coming for you. I'm almost there. Please leave the window open.", "image": "an old handwritten letter on yellowed paper lying on dusty attic boards, dim window light"},
+      {"text": "We burned them in the backyard. My wife cried. Our daughter watched from her bedroom window. She didn't seem scared at all.", "image": "a small fire burning in a backyard fire pit at dusk, old letters curling in the flames, a house behind"},
+      {"text": "That night, I checked on her. Her window was wide open. She was sitting on the bed, holding an envelope.", "image": "a child sitting on her bed holding an old envelope in a dark bedroom, curtains blowing from an open window"},
+      {"text": "It was postmarked today. It said, I'm here. Thank you for leaving the window open. And she said, Daddy, he's under the bed.", "image": "the dark space under a child's bed, a pair of pale eyes glowing faintly in the shadow"}
+    ]
+  }
+]

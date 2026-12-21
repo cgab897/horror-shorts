@@ -1,0 +1,14 @@
+# Install torch first from the CPU index (see README or the workflow):
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch==2.7.1
+# torch 2.8+ breaks a Kokoro dependency (curated-transformers uses torch.jit.script).
+kokoro==0.9.4
+misaki[en]==0.9.4
+diffusers==0.43.0
+transformers==5.27.1
+accelerate==1.16.0
+soundfile==0.14.0
+numpy==2.5.5
+pillow==13.0.0
+google-api-python-client>=2.150
+google-auth>=2.35
+google-auth-oauthlib>=1.2
