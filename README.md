@@ -19,16 +19,41 @@ To run it by hand: Actions tab → Daily short → Run workflow. You can pick a 
 
 ## YouTube setup (one time, about 15 minutes, free)
 
-1. Go to [console.cloud.google.com](https://console.cloud.google.com), create a project, and enable **YouTube Data API v3**.
-2. Under **Google Auth Platform → Audience**, choose **External**, then click **Publish app** to move it to **In production**. Leave it in Testing and your login expires every 7 days. You don't need Google's verification for your own channel; you'll click past an "unverified app" warning once.
-3. Under **Clients**, create an OAuth client of type **Desktop app**. Download the JSON file.
-4. On your own computer:
+You can do all of this from a phone (option B below) or a computer (option A). Google renames these menus now and then; if a label doesn't match, look for the closest one. In a phone browser, the Google Cloud console is easier with **Desktop site** turned on.
+
+### Google Cloud project (both options)
+
+1. Go to [console.cloud.google.com](https://console.cloud.google.com), signed in with the Google account that owns the channel. Create a project and enable **YouTube Data API v3**.
+2. Open **Google Auth Platform** and click **Get started**. App name `horror-shorts`, your email as support email, audience **External**, your email as contact.
+3. Open **Branding** and make sure the app name, user support email and developer contact email are filled in. **Don't upload a logo**: a logo forces a full Google verification review that takes weeks. If it asks for a home page or privacy policy link, use this repo's URL.
+4. Open **Audience** and click **Publish app** so the status reads **In production**. Left in Testing, your login stops working every 7 days. You don't need Google's verification for your own channel.
+
+### Option A: computer
+
+5. Under **Clients**, create a client of type **Desktop app** and download the JSON file.
+6. On your computer:
    ```
+   git clone https://github.com/cgab897/horror-shorts && cd horror-shorts
    pip install google-auth-oauthlib
    python -m shorts auth path/to/client_secret.json
    ```
-   A browser opens. Sign in and pick the YouTube channel to post to. The command prints three values.
-5. In this repo: Settings → Secrets and variables → Actions → New repository secret. Add `YT_CLIENT_ID`, `YT_CLIENT_SECRET` and `YT_REFRESH_TOKEN`.
+   A browser opens. Sign in, pick the channel, and allow access (see "Unverified app screen" below). The command prints the three secret values.
+
+### Option B: phone
+
+5. Under **Clients**, create a client of type **Web application**. Under **Authorized redirect URIs**, add `https://developers.google.com/oauthplayground`. Create it and copy the **Client ID** and **Client secret**.
+6. Open the [OAuth Playground](https://developers.google.com/oauthplayground). Tap the gear icon, tick **Use your own OAuth credentials**, and paste the Client ID and secret.
+7. In **Input your own scopes**, paste `https://www.googleapis.com/auth/youtube.upload` and tap **Authorize APIs**. Sign in, pick the channel, and allow access (see "Unverified app screen" below).
+8. Tap **Exchange authorization code for tokens** and copy the **Refresh token** (it starts with `1//`).
+
+### Add the secrets (both options)
+
+In a browser (the GitHub app can't edit secrets), go to this repo's Settings → Secrets and variables → Actions → **New repository secret**, and add `YT_CLIENT_ID`, `YT_CLIENT_SECRET` and `YT_REFRESH_TOKEN`. Then test it: Actions → Daily short → Run workflow, with Upload ticked.
+
+### Unverified app screen
+
+- **"Google hasn't verified this app"** with a **Back to safety** button is expected. Tap the small **Advanced** link (bottom left; scroll down on a phone), then **Go to horror-shorts (unsafe)**, then **Continue**.
+- **"Access blocked: horror-shorts has not completed the Google verification process"** (Error 403: access_denied) means the app is still in Testing. Do step 4 above, then try again.
 
 ### Videos start out private
 
