@@ -2281,5 +2281,2548 @@
     ]
    }
   ]
+ },
+ {
+  "id": "money-height",
+  "title": "In this town, the richer you are, the taller you get",
+  "description": "I found twenty bucks. Mom found out.",
+  "tags": [
+   "money",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "money",
+   "taller",
+   "forty",
+   "eleven",
+   "twenty",
+   "beanstalk",
+   "rich",
+   "rent",
+   "nineteen",
+   "inch"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   },
+   "rich": {
+    "kind": "tall",
+    "skin": "tan",
+    "shirt": "#2b2f3c",
+    "top": "suit",
+    "tie": "#f0c419",
+    "pants": "#2b2f3c",
+    "hair": "swoop",
+    "hairColor": "#1b1b1b",
+    "persona": "smug",
+    "acc": [
+     "watch"
+    ],
+    "accColor": "#f0c419",
+    "traits": {
+     "size": 2.2
+    }
+   }
+  },
+  "places": {
+   "street": {
+    "kind": "street",
+    "shops": [
+     "BANK",
+     "DONUTS",
+     "SHOES",
+     "PAWN"
+    ],
+    "extras": 6
+   },
+   "home": {
+    "kind": "kitchen",
+    "extras": 0
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, the more money you have, the taller you get.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "low",
+      "who": [
+       "rich"
+      ],
+      "face": "smirk",
+      "label": "$40,000,000",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "The bank manager is forty feet tall. He has to duck under fucking airplanes.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "rich",
+       "me"
+      ],
+      "face": {
+       "rich": "cool",
+       "me": "shock"
+      }
+     },
+     {
+      "on": "airplanes",
+      "cam": "close",
+      "who": [
+       "rich"
+      ],
+      "face": "bored"
+     }
+    ]
+   },
+   {
+    "say": "I'm three feet tall. I have eleven cents.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "sad",
+      "set": {
+       "me": {
+        "size": 0.7
+       }
+      },
+      "instant": true,
+      "label": "$0.11",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Then today, I found a twenty dollar bill on the sidewalk.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "money",
+       "text": "$20"
+      },
+      "fx": "money"
+     }
+    ]
+   },
+   {
+    "say": "I shot up like a fucking beanstalk. I could see over the mailbox!",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "laugh",
+      "set": {
+       "me": {
+        "size": 1.2
+       }
+      },
+      "over": 0.8,
+      "label": "$20.11",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "I ran home screaming, Mom, I'm rich, I'm fucking rich!",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "happy",
+      "do": "cheer",
+      "set": {
+       "me": {
+        "size": 1.2
+       }
+      },
+      "instant": true
+     }
+    ]
+   },
+   {
+    "say": "Mom said, great, you owe me rent.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "smirk",
+      "do": "point"
+     }
+    ]
+   },
+   {
+    "say": "Rent is nineteen ninety nine.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "mom",
+       "me"
+      ],
+      "face": {
+       "mom": "smile",
+       "me": "shock"
+      },
+      "set": {
+       "me": {
+        "size": 0.7
+       }
+      },
+      "over": 0.6,
+      "label": "-$19.99",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "I'm three feet tall again. And Mom's like an inch taller. Bitch.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "label": "$0.12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fart-float",
+  "title": "In this town, every time you fart, you float",
+  "description": "Taco Tuesday was a mistake.",
+  "tags": [
+   "fart",
+   "floating",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "fart",
+   "float",
+   "chili",
+   "roof",
+   "never",
+   "tacos",
+   "dinosaur",
+   "God",
+   "stop",
+   "clouds",
+   "club"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "dad": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#ffffff",
+    "top": "suit",
+    "tie": "#c8392f",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#e0b040",
+    "beard": "#c8a030",
+    "persona": "goofy"
+   },
+   "teacher": {
+    "kind": "adult",
+    "skin": "tan",
+    "shirt": "#e8a2c8",
+    "top": "dress",
+    "hair": "bun",
+    "hairColor": "#2b1a12",
+    "glasses": true,
+    "persona": "grumpy",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#ffffff"
+   }
+  },
+  "places": {
+   "street": {
+    "kind": "suburb",
+    "extras": 8
+   },
+   "class": {
+    "kind": "cafeteria",
+    "extras": 8
+   },
+   "sky": {
+    "kind": "sky",
+    "extras": 0
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, every time you fart, you float up one foot.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "nervous",
+      "set": {
+       "dad": {
+        "float": 1.2
+       }
+      },
+      "over": 0.8,
+      "label": "+1 FOOT"
+     }
+    ]
+   },
+   {
+    "say": "My dad had chili last week. He's still on the fucking roof.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "dad"
+      ],
+      "face": "bored",
+      "set": {
+       "dad": {
+        "float": 4
+       }
+      },
+      "instant": true,
+      "do": "float",
+      "follow": true
+     }
+    ]
+   },
+   {
+    "say": "So I never fart. I hold it in. Every single day.",
+    "shots": [
+     {
+      "place": "class",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "label": "0 FARTS",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "Then the school served tacos for lunch.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "TACO\nTUESDAY",
+      "signStyle": {
+       "bg": "#f0c419",
+       "ink": "#c8392f"
+      }
+     },
+     {
+      "on": "lunch",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "worried"
+     }
+    ]
+   },
+   {
+    "say": "By math class, my stomach sounded like a fucking dinosaur.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "shake",
+      "label": "GRRRRR",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "I squeezed. I prayed. I said, please God, not today.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "nervous",
+      "do": "shiver"
+     }
+    ]
+   },
+   {
+    "say": "Pfffffft.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "set": {
+       "me": {
+        "float": 1
+       }
+      },
+      "over": 0.5,
+      "fx": "wind"
+     }
+    ]
+   },
+   {
+    "say": "Then another one. And another one. Holy shit, it would not stop.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "set": {
+       "me": {
+        "float": 4
+       }
+      },
+      "over": 2.5,
+      "do": "float",
+      "follow": true,
+      "label": "+12 FEET"
+     }
+    ]
+   },
+   {
+    "say": "I floated out the window, over the school, and into the fucking clouds.",
+    "shots": [
+     {
+      "place": "sky",
+      "cam": "wide",
+      "who": [
+       "me"
+      ],
+      "face": "cry",
+      "set": {
+       "me": {
+        "float": 1.5
+       }
+      },
+      "instant": true,
+      "do": "float"
+     }
+    ]
+   },
+   {
+    "say": "Dad waved at me from the roof. He said, welcome to the club, buddy.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "dad",
+       "me"
+      ],
+      "face": {
+       "dad": "happy",
+       "me": "dead"
+      },
+      "set": {
+       "dad": {
+        "float": 1.5
+       }
+      },
+      "instant": true,
+      "acts": {
+       "dad": "wave"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "monday-mom",
+  "title": "In this town, you get a new mom every Monday",
+  "description": "This week's mom is a bodybuilder named Tank.",
+  "tags": [
+   "mom",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "Monday",
+   "mom",
+   "magician",
+   "Tank",
+   "couch",
+   "Kevin",
+   "Ohio",
+   "keep",
+   "one",
+   "shit"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   },
+   "tank": {
+    "kind": "tall",
+    "skin": "brown",
+    "shirt": "#e14b4b",
+    "top": "jersey",
+    "number": "1",
+    "pants": "#2b2f3c",
+    "hair": "ponytail",
+    "hairColor": "#1b1b1b",
+    "persona": "cool",
+    "acc": [
+     "headphones"
+    ],
+    "accColor": "#ffffff",
+    "traits": {
+     "belly": 0
+    }
+   }
+  },
+  "places": {
+   "home": {
+    "kind": "living",
+    "extras": 0
+   },
+   "school": {
+    "kind": "school",
+    "name": "LINCOLN ELEMENTARY",
+    "extras": 8
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, every Monday, a truck drops off a brand new mom.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "smile",
+      "do": "wave",
+      "label": "MOM #212",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "I've had two hundred and twelve moms. One of them was a fucking magician.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "bored",
+      "label": "212 MOMS"
+     }
+    ]
+   },
+   {
+    "say": "This Monday, my new mom ducked through the door. Her name was Tank.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "tank"
+      ],
+      "face": "cool",
+      "do": "flex",
+      "fx": "shake",
+      "label": "TANK",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "She bench pressed the couch. With me still sitting on it.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "tank"
+      ],
+      "face": "determined",
+      "do": "carry",
+      "fx": "shake"
+     },
+     {
+      "on": "sitting",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "set": {
+       "me": {
+        "float": 1.5
+       }
+      },
+      "instant": true
+     }
+    ]
+   },
+   {
+    "say": "She drove me to school and a kid named Kevin called me a dork.",
+    "shots": [
+     {
+      "place": "school",
+      "cam": "two",
+      "who": [
+       "me",
+       "tank"
+      ],
+      "face": {
+       "me": "sad",
+       "tank": "neutral"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Tank looked at Kevin. Kevin's dad looked at Tank.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "tank"
+      ],
+      "face": "mad",
+      "do": "stomp",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Kevin apologized. His dad apologized. Their whole fucking family moved to Ohio.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "tank",
+       "me"
+      ],
+      "face": {
+       "tank": "smirk",
+       "me": "laugh"
+      },
+      "extrasDo": "run",
+      "extrasFace": "scared"
+     }
+    ]
+   },
+   {
+    "say": "Best mom ever. I begged the truck to let me keep her.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "cry",
+      "do": "hug"
+     }
+    ]
+   },
+   {
+    "say": "Then next Monday, the truck dropped off my old mom. Mom number one.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "mad",
+      "label": "MOM #1",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "She looked at Tank. Tank looked at her. Holy shit, here we go.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "mom",
+       "tank"
+      ],
+      "face": {
+       "mom": "angry",
+       "tank": "angry"
+      },
+      "fx": "shake"
+     },
+     {
+      "on": "go",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "secret-truck",
+  "title": "In this town, the ice cream truck sells your secrets",
+  "description": "It plays a little song, then announces your business to the whole street.",
+  "tags": [
+   "secrets",
+   "ice cream",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "secrets",
+   "megaphone",
+   "wig",
+   "song",
+   "neighborhood",
+   "shit",
+   "twelve",
+   "lie",
+   "bonus",
+   "drugs"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "dad": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#ffffff",
+    "top": "suit",
+    "tie": "#c8392f",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#e0b040",
+    "beard": "#c8a030",
+    "persona": "goofy"
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   }
+  },
+  "places": {
+   "street": {
+    "kind": "suburb",
+    "extras": 12
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, the ice cream truck doesn't sell ice cream. It sells your secrets.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "insert",
+      "thing": {
+       "thing": "bus",
+       "color": "#ffffff",
+       "text": "SECRETS"
+      }
+     },
+     {
+      "on": "secrets",
+      "cam": "insert",
+      "thing": {
+       "thing": "icecream"
+      }
+     }
+    ]
+   },
+   {
+    "say": "It plays a little song, then shouts your business over a fucking megaphone.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "me"
+      ],
+      "face": "worried",
+      "extrasDo": "look"
+     }
+    ]
+   },
+   {
+    "say": "Last week it announced that Mr. Jenkins wears a wig. The whole street saw him cry.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "cry",
+      "label": "WIG",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Today I heard the song coming down our street.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "do": "look"
+     }
+    ]
+   },
+   {
+    "say": "Everyone came outside. Mom. Dad. The whole fucking neighborhood.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "mom",
+       "dad"
+      ],
+      "face": {
+       "mom": "neutral",
+       "dad": "nervous"
+      },
+      "extrasDo": "walk"
+     }
+    ]
+   },
+   {
+    "say": "The truck stopped right in front of my house. Oh shit.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "It said, attention. The kid at number twelve still wets the bed.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "STILL WETS\nTHE BED",
+      "signStyle": {
+       "bg": "#e85aa8",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "bed",
+      "cam": "wide",
+      "who": [
+       "me"
+      ],
+      "face": "cry",
+      "extrasFace": "laugh",
+      "extrasDo": "laugh"
+     }
+    ]
+   },
+   {
+    "say": "I yelled, that's a fucking lie! And then it played a recording of me.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "do": "scream"
+     }
+    ]
+   },
+   {
+    "say": "Then it said, bonus secret. His dad does too.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "shock",
+      "fx": "flash",
+      "label": "ALSO WETS THE BED",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "We moved to a town with a normal ice cream truck. It only sells drugs.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "dad",
+       "me"
+      ],
+      "face": {
+       "dad": "dead",
+       "me": "dead"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rps-butler",
+  "title": "In this town, if you lose rock paper scissors, you become their butler",
+  "description": "I lost to my little sister. Then she lost to Grandma.",
+  "tags": [
+   "sister",
+   "butler",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "butler",
+   "scissors",
+   "five",
+   "rock",
+   "paper",
+   "tuxedo",
+   "juice",
+   "Grandma",
+   "nineteen",
+   "fuck"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "sis": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e85aa8",
+    "top": "overalls",
+    "pants": "#e85aa8",
+    "hair": "pigtails",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#ffffff"
+   },
+   "grandma": {
+    "kind": "adult",
+    "skin": "fair",
+    "shirt": "#b07cc6",
+    "top": "dress",
+    "hair": "grandma",
+    "hairColor": "#e4e4e4",
+    "glasses": true,
+    "persona": "sweet",
+    "print": "flowers",
+    "printColor": "#f3d1f7",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#7fd1c8"
+   },
+   "butler": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#ffffff",
+    "top": "suit",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "bowtie"
+    ],
+    "accColor": "#1b1b1b",
+    "jeans": true,
+    "tie": "#1b1b1b"
+   }
+  },
+  "places": {
+   "home": {
+    "kind": "living",
+    "extras": 0
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, if you lose at rock paper scissors, you're their butler for a whole year.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "butler"
+      ],
+      "face": "sad",
+      "hold": "plate",
+      "label": "BUTLER",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "It's the law. Grown men have lost their jobs over a fucking scissors.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "hand"
+      },
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "Today my little sister challenged me. She's five. She always picks rock.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "sis",
+       "me"
+      ],
+      "face": {
+       "sis": "smirk",
+       "me": "cool"
+      }
+     },
+     {
+      "on": "rock",
+      "cam": "close",
+      "who": [
+       "sis"
+      ],
+      "face": "evil"
+     }
+    ]
+   },
+   {
+    "say": "Rock. Paper. Scissors.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "She picked paper. She has never picked paper in her fucking life.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "zoom",
+      "label": "LOSER",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Now I wear a tuxedo, and I cut her sandwiches into little triangles.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "butler"
+      ],
+      "face": "dead",
+      "hold": "plate"
+     }
+    ]
+   },
+   {
+    "say": "She rings a bell and yells, butler, juice. Every five fucking minutes.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "sis"
+      ],
+      "face": "laugh",
+      "hold": "bell",
+      "label": "BUTLER, JUICE"
+     }
+    ]
+   },
+   {
+    "say": "Then Grandma came over. And my sister got cocky. She challenged Grandma.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "sis",
+       "grandma"
+      ],
+      "face": {
+       "sis": "smirk",
+       "grandma": "smile"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Grandma picked scissors. Grandma has been playing since nineteen fifty.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "grandma"
+      ],
+      "face": "cool",
+      "label": "SINCE 1950",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "So now my sister is Grandma's butler. And I'm my sister's butler's butler. Fuck.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "sis",
+       "butler"
+      ],
+      "face": {
+       "sis": "cry",
+       "butler": "dead"
+      },
+      "label": "BUTLER'S BUTLER"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "forehead-grades",
+  "title": "In this town, your report card is tattooed on your forehead",
+  "description": "I got an F in math. Now everyone knows.",
+  "tags": [
+   "school",
+   "report card",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "forehead",
+   "nineteen",
+   "sweating",
+   "tattoo",
+   "math",
+   "ohhhhh",
+   "Sharpie",
+   "bangs",
+   "covered",
+   "lunch"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   },
+   "dad": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#ffffff",
+    "top": "suit",
+    "tie": "#c8392f",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#e0b040",
+    "beard": "#c8a030",
+    "persona": "goofy"
+   },
+   "teacher": {
+    "kind": "adult",
+    "skin": "tan",
+    "shirt": "#e8a2c8",
+    "top": "dress",
+    "hair": "bun",
+    "hairColor": "#2b1a12",
+    "glasses": true,
+    "persona": "grumpy",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#ffffff"
+   }
+  },
+  "places": {
+   "class": {
+    "kind": "classroom",
+    "board": "REPORT CARDS",
+    "extras": 6
+   },
+   "home": {
+    "kind": "kitchen",
+    "extras": 0
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, your report card gets tattooed right on your forehead.",
+    "shots": [
+     {
+      "place": "class",
+      "cam": "face",
+      "who": [
+       "teacher"
+      ],
+      "face": "proud",
+      "label": "A+ A+ A+",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "My dad still has a D in gym from nineteen ninety five. He's forty fucking two.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "sad",
+      "label": "D-",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Today was report card day. I was sweating like a fucking pig.",
+    "shots": [
+     {
+      "place": "class",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "nervous",
+      "do": "shiver"
+     }
+    ]
+   },
+   {
+    "say": "The teacher came at me with the tattoo gun.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "teacher"
+      ],
+      "face": "evil",
+      "do": "walk",
+      "hold": "phone"
+     }
+    ]
+   },
+   {
+    "say": "Bzzzzz. F in math.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "shake",
+      "label": "F",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "The whole class turned around and went, ohhhhh.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "me"
+      ],
+      "face": "cry",
+      "extrasFace": "laugh",
+      "extrasDo": "point",
+      "label": "F"
+     }
+    ]
+   },
+   {
+    "say": "So I went home and drew bangs on with a Sharpie.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "smirk",
+      "hold": {
+       "thing": "book",
+       "text": "SHARPIE",
+       "color": "#1b1b1b"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Mom took one look at me and said, take off the fucking bangs.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "mad",
+      "do": "point"
+     }
+    ]
+   },
+   {
+    "say": "I said, Mom, why is your forehead covered too?",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "confused"
+     }
+    ]
+   },
+   {
+    "say": "Mom lifted her hat. F in math. F in English. F in fucking lunch.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "mom"
+      ],
+      "face": "dead",
+      "label": "F F F",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "lunch",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "santa-narc",
+  "title": "In this town, Santa is real and he's a narc",
+  "description": "He doesn't give you coal. He calls the cops.",
+  "tags": [
+   "santa",
+   "christmas",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "Santa",
+   "narc",
+   "cops",
+   "candy",
+   "Christmas",
+   "notepad",
+   "four",
+   "one",
+   "cookies",
+   "mom",
+   "arrested"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   },
+   "santa": {
+    "kind": "tall",
+    "skin": "fair",
+    "shirt": "#c8392f",
+    "top": "jacket",
+    "inner": "#ffffff",
+    "pants": "#c8392f",
+    "hair": "short",
+    "hairColor": "#ffffff",
+    "beard": "#ffffff",
+    "hat": "beanie",
+    "hatColor": "#c8392f",
+    "persona": "grumpy",
+    "acc": [
+     "belt"
+    ],
+    "traits": {
+     "belly": 1.4
+    }
+   },
+   "cop": {
+    "kind": "adult",
+    "skin": "brown",
+    "shirt": "#2b3a6b",
+    "top": "uniform",
+    "pants": "#2b3a6b",
+    "hair": "short",
+    "hairColor": "#1b1b1b",
+    "hat": "police",
+    "hatColor": "#2b3a6b",
+    "persona": "cool",
+    "acc": [
+     "badge"
+    ],
+    "accColor": "#f0c419"
+   }
+  },
+  "places": {
+   "home": {
+    "kind": "living",
+    "time": "night",
+    "extras": 0
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, Santa is real. And he's a fucking narc.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "low",
+      "who": [
+       "santa"
+      ],
+      "face": "evil",
+      "label": "NAUGHTY LIST",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "If you're naughty, you don't get coal. He calls the cops on you.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "santa",
+       "cop"
+      ],
+      "face": {
+       "santa": "smirk",
+       "cop": "cool"
+      },
+      "acts": {
+       "cop": "point"
+      }
+     }
+    ]
+   },
+   {
+    "say": "My cousin stole a candy bar in July. Santa was at his window by midnight.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "santa"
+      ],
+      "face": "mad",
+      "do": "point",
+      "label": "1 CANDY BAR"
+     }
+    ]
+   },
+   {
+    "say": "So this year, I stayed up on Christmas Eve to see what he'd do.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "nervous",
+      "label": "AWAKE"
+     }
+    ]
+   },
+   {
+    "say": "He came down the chimney, took one look at me, and pulled out a notepad.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "santa"
+      ],
+      "face": "bored",
+      "hold": "note"
+     }
+    ]
+   },
+   {
+    "say": "He said, you said the f word four hundred times this year.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "santa"
+      ],
+      "face": "angry",
+      "do": "talk",
+      "label": "400",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "I said, that's a fucking lie. He said, four hundred and one.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
+     },
+     {
+      "on": "one",
+      "cam": "close",
+      "who": [
+       "santa"
+      ],
+      "face": "smirk",
+      "label": "401",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Then he said, but I'll let it slide if you leave me better cookies than last year.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "santa"
+      ],
+      "face": "smile",
+      "hold": "cookies"
+     }
+    ]
+   },
+   {
+    "say": "Last year, my mom made the cookies.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "smile",
+      "hold": "cookies",
+      "label": "MOM'S COOKIES"
+     }
+    ]
+   },
+   {
+    "say": "Mom got arrested on Christmas morning. Santa doesn't fuck around.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "cop",
+       "mom"
+      ],
+      "face": {
+       "cop": "cool",
+       "mom": "cry"
+      },
+      "label": "ARRESTED",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brag-head",
+  "title": "In this town, your head grows every time you brag",
+  "description": "My uncle has to go through doors sideways.",
+  "tags": [
+   "bragging",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "brag",
+   "bigger",
+   "trophy",
+   "fridge",
+   "sideways",
+   "awesome",
+   "game",
+   "god",
+   "history",
+   "fuck",
+   "terrible",
+   "normal"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "uncle": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#3a8f4b",
+    "top": "jacket",
+    "tie": "#c8392f",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#5a3418",
+    "beard": "#5a3418",
+    "persona": "smug",
+    "acc": [
+     "watch"
+    ],
+    "accColor": "#f0c419"
+   },
+   "sis": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e85aa8",
+    "top": "overalls",
+    "pants": "#e85aa8",
+    "hair": "pigtails",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#ffffff"
+   }
+  },
+  "places": {
+   "home": {
+    "kind": "living",
+    "extras": 0
+   },
+   "street": {
+    "kind": "suburb",
+    "extras": 6
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, every time you brag, your head gets bigger.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "medium",
+      "who": [
+       "uncle"
+      ],
+      "face": "smirk",
+      "set": {
+       "uncle": {
+        "head": 1.8
+       }
+      },
+      "over": 1.0,
+      "label": "BRAGGING"
+     }
+    ]
+   },
+   {
+    "say": "My uncle won a bowling trophy in two thousand nine. His head is the size of a fucking fridge.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "uncle"
+      ],
+      "face": "cool",
+      "set": {
+       "uncle": {
+        "head": 3
+       }
+      },
+      "instant": true,
+      "hold": "trophy"
+     }
+    ]
+   },
+   {
+    "say": "He has to go through doors sideways. Birds land on him.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "uncle"
+      ],
+      "face": "proud",
+      "set": {
+       "uncle": {
+        "head": 3
+       }
+      },
+      "instant": true
+     }
+    ]
+   },
+   {
+    "say": "Me? I never brag. Which is hard, because I'm fucking awesome.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "nervous"
+     }
+    ]
+   },
+   {
+    "say": "Then today, I beat the hardest level in my video game. First try.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "LEVEL 99\nYOU WIN!",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#3ddc84"
+      },
+      "fx": "confetti"
+     }
+    ]
+   },
+   {
+    "say": "And I couldn't help it. I said, I'm basically a god.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cool",
+      "set": {
+       "me": {
+        "head": 1.5
+       }
+      },
+      "over": 0.6,
+      "frame": 1.4
+     }
+    ]
+   },
+   {
+    "say": "Pop. My head got bigger. Then I said, nobody in history has ever been this good.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "set": {
+       "me": {
+        "head": 2.2
+       }
+      },
+      "over": 0.8,
+      "fx": "shake",
+      "frame": 1.6
+     }
+    ]
+   },
+   {
+    "say": "Pop. Pop. Oh fuck. Stop talking, dumbass.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "set": {
+       "me": {
+        "head": 3.2
+       }
+      },
+      "over": 1.0,
+      "label": "STOP TALKING",
+      "labelColor": "#e14b4b",
+      "frame": 1.9
+     }
+    ]
+   },
+   {
+    "say": "My sister walked in and said, wow, you're actually terrible at that game.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "sis"
+      ],
+      "face": "smirk",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "My head shrank right back to normal. Thanks, I fucking hate it here.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "set": {
+       "me": {
+        "head": 1
+       }
+      },
+      "over": 0.5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "yawn-age",
+  "title": "In this town, every yawn makes you one year older",
+  "description": "Math class lasted forty five minutes. I'm now seventy.",
+  "tags": [
+   "school",
+   "old",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "yawn",
+   "older",
+   "church",
+   "fractions",
+   "thirteen",
+   "twenty",
+   "fifty",
+   "seventy",
+   "whippersnapper",
+   "discount",
+   "boat"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "oldme": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "bald",
+    "beard": "#d0d0d0",
+    "glasses": true,
+    "persona": "goofy",
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84"
+   },
+   "teacher": {
+    "kind": "adult",
+    "skin": "tan",
+    "shirt": "#e8a2c8",
+    "top": "dress",
+    "hair": "bun",
+    "hairColor": "#2b1a12",
+    "glasses": true,
+    "persona": "grumpy",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#ffffff"
+   }
+  },
+  "places": {
+   "class": {
+    "kind": "classroom",
+    "board": "FRACTIONS",
+    "extras": 6
+   },
+   "shop": {
+    "kind": "shop",
+    "extras": 3
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, every time you yawn, you get one year older.",
+    "shots": [
+     {
+      "place": "class",
+      "cam": "medium",
+      "who": [
+       "teacher"
+      ],
+      "face": "sleep",
+      "label": "+1 YEAR",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "That's why nobody here goes to church. Way too fucking risky.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "bored"
+     }
+    ]
+   },
+   {
+    "say": "Today we had a forty five minute lesson on fractions.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "FRACTIONS\n45 MIN",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#ffffff"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Five minutes in, I yawned. Twelve became thirteen.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "sleep",
+      "label": "AGE 13"
+     }
+    ]
+   },
+   {
+    "say": "Ten minutes in, I was twenty. I had a mortgage.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "worried",
+      "set": {
+       "me": {
+        "size": 1.3
+       }
+      },
+      "over": 0.6,
+      "label": "AGE 20"
+     }
+    ]
+   },
+   {
+    "say": "Thirty minutes in, I was fifty and I didn't know what the fuck a TikTok was.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "oldme"
+      ],
+      "face": "confused",
+      "poof": true,
+      "label": "AGE 50"
+     }
+    ]
+   },
+   {
+    "say": "The bell rang. I was seventy two years old.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "oldme"
+      ],
+      "face": "dead",
+      "label": "AGE 72",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "My back hurts. My knees make noises. I said the word whippersnapper.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "oldme"
+      ],
+      "face": "mad",
+      "do": "shiver"
+     }
+    ]
+   },
+   {
+    "say": "But then I went to the store and got the senior discount. Ten percent off.",
+    "shots": [
+     {
+      "place": "shop",
+      "cam": "medium",
+      "who": [
+       "oldme"
+      ],
+      "face": "happy",
+      "hold": "bag",
+      "label": "-10%",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "Honestly? Fuck being twelve. I'm buying a boat.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "oldme"
+      ],
+      "face": "cool",
+      "label": "AGE 72",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lunch-fights-back",
+  "title": "In this town, the school lunch fights back",
+  "description": "You don't eat the mystery meat. It eats you.",
+  "tags": [
+   "school lunch",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "lunch",
+   "pizza",
+   "knife",
+   "freezer",
+   "meatloaf",
+   "kill",
+   "throat",
+   "ketchup",
+   "loved",
+   "mean",
+   "Kevin"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "lady": {
+    "kind": "adult",
+    "skin": "tan",
+    "shirt": "#ffffff",
+    "top": "apron",
+    "pants": "#2b2f3c",
+    "hair": "bun",
+    "hairColor": "#8a8a8a",
+    "hat": "chef",
+    "hatColor": "#ffffff",
+    "persona": "grumpy",
+    "acc": [
+     "moustache"
+    ],
+    "accColor": "#3a2a1a"
+   }
+  },
+  "places": {
+   "lunch": {
+    "kind": "cafeteria",
+    "extras": 10
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, the school lunch fights back.",
+    "shots": [
+     {
+      "place": "lunch",
+      "cam": "insert",
+      "thing": {
+       "thing": "monster",
+       "color": "#8a9a5b"
+      },
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "The pizza bites. The corn dogs chase you. The mystery meat has a fucking knife.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": "pizza",
+      "fx": "zoom"
+     },
+     {
+      "on": "knife",
+      "cam": "wide",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "extrasDo": "run",
+      "extrasFace": "scared"
+     }
+    ]
+   },
+   {
+    "say": "Last year it took out a whole fourth grade class. They're still in the walk in freezer.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "worried",
+      "label": "RIP 4TH GRADE",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Today the lunch lady slapped a meatloaf on my tray. It growled.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "lady"
+      ],
+      "face": "evil",
+      "hold": "plate"
+     },
+     {
+      "on": "growled",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "I said, nice meatloaf. Good meatloaf. Please don't fucking kill me.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "nervous",
+      "hold": "plate"
+     }
+    ]
+   },
+   {
+    "say": "It jumped off the tray and went straight for my throat.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "monster",
+       "color": "#7a5233"
+      },
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "So I did the only thing I could think of. I put ketchup on it.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "hold": {
+       "thing": "bottle",
+       "color": "#e14b4b",
+       "text": "KETCHUP"
+      }
+     }
+    ]
+   },
+   {
+    "say": "It stopped. It purred. It fucking loved it.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "confused",
+      "label": "PURRRR",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "Now the meatloaf follows me around and beats up anyone who's mean to me.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "me"
+      ],
+      "face": "cool",
+      "extrasFace": "scared",
+      "extrasDo": "scared"
+     }
+    ]
+   },
+   {
+    "say": "His name is Kevin. Kevin is my best friend.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "happy",
+      "hold": {
+       "thing": "food",
+       "color": "#7a5233",
+       "text": "KEVIN"
+      },
+      "label": "BEST FRIEND",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   }
+  ]
  }
 ]
