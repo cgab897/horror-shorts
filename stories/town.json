@@ -1,0 +1,99 @@
+[
+  {
+    "id": "black-hat",
+    "title": "In this town, a hat falls from the sky on your 10th birthday",
+    "description": "The color decides your whole life. Mine was black.",
+    "tags": ["birthday", "hats", "twist"],
+    "cast": {
+      "me": {"shirt": "blue", "pants": "navy", "hair": "brown", "skin": "skin"},
+      "stranger": {"shirt": "black", "pants": "black", "hair": "none", "hat": "black", "skin": "pale", "scale": 1.2}
+    },
+    "shots": [
+      {
+        "text": "In this town, on your tenth birthday, a hat falls from the sky. And the color decides your whole life.",
+        "set": "street",
+        "cast": {"me": {"at": [0, -1], "facing": 0}},
+        "crowd": {"count": 7, "area": [-8, 2, 8, 6], "hats": ["yellow", "blue", "red", "green", "yellow", "red", "blue"], "facing": 180},
+        "props": [{"id": "h", "type": "hat", "color": "green", "at": [-4, 1], "z": 14}],
+        "camera": {"type": "wide", "on": "me", "push": 0.2},
+        "actions": [
+          {"do": "look_up", "who": "me", "from": 0.1, "until": 0.9},
+          {"do": "move_prop", "what": "h", "to": [-4, 1, 0], "from": 0.3, "until": 0.75}
+        ]
+      },
+      {
+        "text": "Yellow means you'll be rich. Blue means you'll be smart. Red means you'll be famous.",
+        "set": "street",
+        "cast": {
+          "a": {"at": [-1.9, 1], "facing": 0, "look": {"hat": "yellow", "shirt": "green"}, "face": "happy"},
+          "b": {"at": [0, 1.4], "facing": 0, "look": {"hat": "blue", "shirt": "white"}, "face": "happy"},
+          "c": {"at": [1.9, 1], "facing": 0, "look": {"hat": "red", "shirt": "purple"}, "face": "happy"}
+        },
+        "camera": {"type": "medium", "on": [0, 1]},
+        "actions": [
+          {"do": "jump", "who": "a", "from": 0.05, "until": 0.25},
+          {"do": "wave", "who": "b", "from": 0.38, "until": 0.62},
+          {"do": "jump", "who": "c", "from": 0.72, "until": 0.92}
+        ]
+      },
+      {
+        "text": "Today is my tenth birthday. The whole town came to watch.",
+        "set": "street",
+        "cast": {"me": {"at": [0, -1], "facing": 0, "face": "happy"}},
+        "crowd": {"count": 8, "area": [-8, 3, 8, 7], "hats": ["yellow", "blue", "red", "green"], "facing": 180},
+        "camera": {"type": "medium", "on": "me", "angle": -20},
+        "actions": [
+          {"do": "wave", "who": "me", "from": 0.1, "until": 0.6},
+          {"do": "nod", "who": "crowd", "from": 0.5, "until": 1}
+        ]
+      },
+      {
+        "text": "The hat came down. And it was black.",
+        "set": "street",
+        "cast": {"me": {"at": [0, -1], "facing": 0, "face": "happy"}},
+        "props": [{"id": "hat", "type": "hat", "color": "black", "at": [0, -1], "z": 16}],
+        "camera": {"type": "close", "on": "me", "push": 0.25},
+        "actions": [
+          {"do": "look_up", "who": "me", "from": 0, "until": 0.4},
+          {"do": "move_prop", "what": "hat", "to": [0, -1, 2.8], "from": 0.05, "until": 0.45},
+          {"do": "face", "who": "me", "expr": "shocked", "at": 0.6}
+        ]
+      },
+      {
+        "text": "Nobody had ever gotten a black hat. Everyone just backed away.",
+        "set": "street",
+        "cast": {"me": {"at": [0, -1], "facing": 0, "face": "sad", "look": {"hat": "black"}}},
+        "crowd": {"count": 8, "area": [-7, 1, 7, 4], "hats": ["yellow", "blue", "red", "green"], "facing": 180, "face": "scared"},
+        "camera": {"type": "wide", "on": "me", "angle": 15},
+        "actions": [
+          {"do": "back_away", "who": "crowd", "from_who": "me", "distance": 4, "from": 0.4, "until": 0.95}
+        ]
+      },
+      {
+        "text": "That night, someone knocked on my door. A tall man, in a black hat.",
+        "set": "living_room",
+        "time": "night",
+        "cast": {
+          "me": {"at": [1.5, 2], "facing": 90, "face": "scared", "look": {"hat": "black"}},
+          "stranger": {"at": [4.5, 6.4], "facing": 200, "hidden": true}
+        },
+        "camera": {"type": "medium", "on": [2.8, 3.5], "angle": -10},
+        "actions": [
+          {"do": "turn", "who": "me", "face": [4.5, 6.4], "at": 0.1, "until": 0.3},
+          {"do": "appear", "who": "stranger", "at": 0.5},
+          {"do": "shake", "who": "me", "from": 0.6, "until": 1}
+        ]
+      },
+      {
+        "text": "He smiled and said, finally. You're the one who picks everyone else's color.",
+        "set": "living_room",
+        "time": "night",
+        "cast": {"stranger": {"at": [0, 2], "facing": 0, "face": "creepy"}},
+        "camera": {"type": "close", "on": "stranger", "push": 0.3},
+        "actions": [
+          {"do": "point", "who": "stranger", "from": 0.55, "until": 1}
+        ]
+      }
+    ]
+  }
+]

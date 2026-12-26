@@ -43,10 +43,32 @@ MUSIC_DIR = ROOT / "assets" / "music"
 MUSIC_VOLUME = _env("MUSIC_VOLUME", 0.18)
 DRONE_VOLUME = _env("DRONE_VOLUME", 0.35)  # used when assets/music is empty
 
+# Which kind of video to make: "town" (animated "In this town" stories) or "horror".
+FORMAT = _env("FORMAT", "town")
+
 # Paths
-STORY_BANK = ROOT / "stories" / "bank.json"
-POSTED_LOG = ROOT / "state" / "posted.json"
+STORY_BANK = ROOT / "stories" / ("town.json" if FORMAT == "town" else "bank.json")
+POSTED_LOG = ROOT / "state" / ("posted_town.json" if FORMAT == "town" else "posted.json")
 OUTPUT_DIR = ROOT / "output"
+
+# "In this town" settings
+BLENDER = _env("BLENDER", "blender")
+TOWN_VOICE = _env("TOWN_VOICE", "am_puck")
+TOWN_VOICE_SPEED = _env("TOWN_VOICE_SPEED", 1.1)
+TOWN_GAP = _env("TOWN_GAP", 0.12)  # pause between shots, seconds
+TOWN_TAIL = _env("TOWN_TAIL", 0.8)
+TOWN_MUSIC_DIR = ROOT / "assets" / "music_town"
+TOWN_CAPTIONS = {
+    "font_name": "Lilita One",
+    "font_size": _env("TOWN_FONT_SIZE", 132),
+    "y": _env("TOWN_CAPTION_Y", 1260),
+    "text_color": "FFFFFF",
+    "highlight": _env("TOWN_HIGHLIGHT", "FFE135"),
+    "words_per_line": 2,
+    "upper": True,
+    "outline": 8,
+    "pop": 118,
+}
 
 # YouTube
 YT_PRIVACY = _env("YT_PRIVACY", "private")  # private | unlisted | public

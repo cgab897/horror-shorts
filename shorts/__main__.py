@@ -15,11 +15,32 @@ from . import config, stories
 
 
 def _description(story):
-    hashtags = " ".join(f"#{t}" for t in ["shorts", "horror", "scarystories", "horrorstory", "creepy"])
-    return f"{story.get('description', story['title'])}\n\nAn original short horror story.\n\n{hashtags}"
+    if config.FORMAT == "town":
+        tags = ["shorts", "inthistown", "story", "animation", "storytime"]
+        blurb = "An original animated story."
+    else:
+        tags = ["shorts", "horror", "scarystories", "horrorstory", "creepy"]
+        blurb = "An original short horror story."
+    hashtags = " ".join(f"#{t}" for t in tags)
+    return f"{story.get('description', story['title'])}\n\n{blurb}\n\n{hashtags}"
+
+
+def _upload(story, out):
+    from .upload import upload as yt_upload
+    extra = ["in this town", "animated story", "storytime"] if config.FORMAT == "town" else ["horror", "scary stories", "horror shorts"]
+    video_id = yt_upload(out, story["title"], _description(story), story.get("tags", []) + extra,
+                         privacy=config.YT_PRIVACY, category=config.YT_CATEGORY)
+    stories.mark_posted(story, video_id)
 
 
 def make(story, upload=False):
+    if config.FORMAT == "town":
+        from .town.make import make_town
+        out = make_town(story, config.OUTPUT_DIR / story["id"])
+        if upload:
+            _upload(story, out)
+        return out
+
     from . import captions, images, render, voice
 
     seed = zlib.crc32(story["id"].encode())
@@ -50,11 +71,7 @@ def make(story, upload=False):
     print(f"[render] {out} ({time.time() - started:.0f}s total)", flush=True)
 
     if upload:
-        from .upload import upload as yt_upload
-        tags = story.get("tags", []) + ["horror", "scary stories", "horror shorts"]
-        video_id = yt_upload(out, story["title"], _description(story), tags,
-                             privacy=config.YT_PRIVACY, category=config.YT_CATEGORY)
-        stories.mark_posted(story, video_id)
+        _upload(story, out)
     return out
 
 

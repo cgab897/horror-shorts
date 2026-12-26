@@ -8,20 +8,20 @@ SAMPLE_RATE = 24000
 _pipeline = None
 
 
-def _get_pipeline():
+def _get_pipeline(voice):
     global _pipeline
     if _pipeline is None:
         from kokoro import KPipeline
-        lang = "b" if config.VOICE.startswith("b") else "a"
+        lang = "b" if voice.startswith("b") else "a"
         _pipeline = KPipeline(lang_code=lang, repo_id="hexgrad/Kokoro-82M")
     return _pipeline
 
 
-def _speak(text):
+def _speak(text, voice, speed):
     """Return (audio, words) for one block of text. Word times start at 0."""
-    pipeline = _get_pipeline()
+    pipeline = _get_pipeline(voice)
     chunks, words, offset = [], [], 0.0
-    for result in pipeline(text, voice=config.VOICE, speed=config.VOICE_SPEED):
+    for result in pipeline(text, voice=voice, speed=speed):
         audio = result.audio.numpy() if hasattr(result.audio, "numpy") else np.asarray(result.audio)
         for tok in result.tokens or []:
             word = tok.text
@@ -43,14 +43,17 @@ def _speak(text):
     return np.concatenate(chunks), words
 
 
-def narrate(scenes, wav_path):
+def narrate(scenes, wav_path, voice=None, speed=None, gap=None):
     """Speak each scene in turn. Returns words with absolute times and each scene's time span."""
-    gap = np.zeros(int(config.SCENE_GAP * SAMPLE_RATE), dtype=np.float32)
+    voice = voice or config.VOICE
+    speed = speed or config.VOICE_SPEED
+    gap_s = config.SCENE_GAP if gap is None else gap
+    gap = np.zeros(int(gap_s * SAMPLE_RATE), dtype=np.float32)
     lead = np.zeros(int(0.15 * SAMPLE_RATE), dtype=np.float32)
     pieces, all_words, spans = [lead], [], []
     t = len(lead) / SAMPLE_RATE
     for i, scene in enumerate(scenes):
-        audio, words = _speak(scene["text"])
+        audio, words = _speak(scene["text"], voice, speed)
         start = t
         for w in words:
             all_words.append({**w, "start": w["start"] + t, "end": w["end"] + t})
@@ -58,7 +61,7 @@ def narrate(scenes, wav_path):
         t += len(audio) / SAMPLE_RATE
         if i < len(scenes) - 1:
             pieces.append(gap)
-            t += config.SCENE_GAP
+            t += gap_s
         spans.append((start, t))
     audio = np.concatenate(pieces)
     peak = float(np.max(np.abs(audio))) or 1.0
