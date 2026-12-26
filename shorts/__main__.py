@@ -15,8 +15,8 @@ from . import config, stories
 
 
 def _description(story):
-    if config.FORMAT == "town":
-        tags = ["shorts", "inthistown", "story", "animation", "storytime"]
+    if config.FORMAT == "kit":
+        tags = ["shorts", "inthistown", "funny", "animation", "storytime"]
         blurb = "An original animated story."
     else:
         tags = ["shorts", "horror", "scarystories", "horrorstory", "creepy"]
@@ -27,16 +27,16 @@ def _description(story):
 
 def _upload(story, out):
     from .upload import upload as yt_upload
-    extra = ["in this town", "animated story", "storytime"] if config.FORMAT == "town" else ["horror", "scary stories", "horror shorts"]
+    extra = ["in this town", "animated story", "storytime"] if config.FORMAT == "kit" else ["horror", "scary stories", "horror shorts"]
     video_id = yt_upload(out, story["title"], _description(story), story.get("tags", []) + extra,
                          privacy=config.YT_PRIVACY, category=config.YT_CATEGORY)
     stories.mark_posted(story, video_id)
 
 
 def make(story, upload=False):
-    if config.FORMAT == "town":
-        from .town.make import make_town
-        out = make_town(story, config.OUTPUT_DIR / story["id"])
+    if config.FORMAT == "kit":
+        from .kit import make_kit
+        out = make_kit(story, config.OUTPUT_DIR / story["id"])
         if upload:
             _upload(story, out)
         return out

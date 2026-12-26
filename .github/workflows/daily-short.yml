@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       story:
-        description: "Story id from stories/bank.json (blank = next unposted story)"
+        description: "Story id from stories/kit.json (blank = next unposted story)"
         required: false
         default: ""
       upload:
@@ -24,45 +24,46 @@ concurrency:
 jobs:
   make:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: kit/package-lock.json
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: pip
 
-      - name: Install ffmpeg and graphics libraries
-        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg espeak-ng libegl1 libgl1-mesa-dri libxi6 libxkbcommon0 libsm6 libxxf86vm1
+      - uses: astral-sh/setup-uv@v6
 
-      - name: Cache Blender
-        id: blender-cache
-        uses: actions/cache@v4
-        with:
-          path: ~/blender
-          key: blender-4.5.18
+      - name: Install ffmpeg
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
 
-      - name: Download Blender
-        if: steps.blender-cache.outputs.cache-hit != 'true'
+      - name: Install the renderer
+        working-directory: kit
         run: |
-          mkdir -p ~/blender
-          curl -sL https://download.blender.org/release/Blender4.5/blender-4.5.18-linux-x64.tar.xz | tar xJ -C ~/blender
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
 
-      - name: Install Python packages
+      - name: Install the YouTube uploader
+        run: pip install "google-api-python-client>=2.150" "google-auth>=2.35" "google-auth-oauthlib>=1.2"
+
+      - name: Download the background song
+        # Not stored in the repo. If the download fails, the video uses generated music instead.
         run: |
-          pip install --index-url https://download.pytorch.org/whl/cpu torch==2.7.1
-          pip install -r requirements.txt
-
-      - name: Cache models
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/huggingface
-          key: hf-models-v1
+          mkdir -p kit/assets/music
+          curl -sfL -m 60 -A "Mozilla/5.0" -e https://www.tiktok.com/ \
+            -o kit/assets/music/in-this-town-spedup.mp3 \
+            "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oQyBBA5enYVD4NtelcuHMNX2frHAkKrfhZ4weg" \
+            || { rm -f kit/assets/music/in-this-town-spedup.mp3; echo "::warning::Song download failed; using generated music."; }
 
       - name: Make video
         env:
-          FORMAT: ${{ vars.FORMAT || 'town' }}
+          FORMAT: kit
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -78,7 +79,6 @@ jobs:
           else
             echo "::notice::Not uploading (no YouTube secrets, or upload unticked). The video is attached to this run."
           fi
-          export BLENDER="$HOME/blender/blender-4.5.18-linux-x64/blender"
           python -m shorts $args
 
       - name: Attach video to the run

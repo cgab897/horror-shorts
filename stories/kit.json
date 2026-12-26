@@ -1,0 +1,2285 @@
+[
+ {
+  "title": "In this town, if you get lost at the store, they sell you",
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "sell",
+   "seven",
+   "second",
+   "gone",
+   "nothing",
+   "$4.99",
+   "twenty",
+   "sale",
+   "fuck"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "bag"
+    ],
+    "accColor": "#c8392f"
+   },
+   "clerk": {
+    "kind": "tall",
+    "skin": "brown",
+    "shirt": "#3a8f4b",
+    "top": "apron",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#1b1b1b",
+    "hat": "cap",
+    "hatColor": "#3a8f4b",
+    "persona": "grumpy",
+    "acc": [
+     "badge"
+    ],
+    "accColor": "#ffffff"
+   },
+   "sale": {
+    "kind": "kid",
+    "skin": "tan",
+    "shirt": "#f0c419",
+    "top": "stripes",
+    "stripe": "#ffffff",
+    "pants": "#3a5a9a",
+    "hair": "curly",
+    "hairColor": "#2b1a12",
+    "persona": "sweet"
+   }
+  },
+  "places": {
+   "store": {
+    "kind": "shop",
+    "extras": 4
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, if you get lost at the grocery store, they fucking sell you.",
+    "shots": [
+     {
+      "place": "store",
+      "cam": "medium",
+      "who": [
+       "sale"
+      ],
+      "face": "sad",
+      "label": "$9.99",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "sell",
+      "cam": "close",
+      "who": [
+       "sale"
+      ],
+      "face": "cry",
+      "label": "SOLD",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Not a joke. Aisle seven is just lost kids with price tags.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "AISLE 7\nLOST KIDS",
+      "signStyle": {
+       "bg": "#e14b4b",
+       "ink": "#ffffff"
+      }
+     }
+    ]
+   },
+   {
+    "say": "So today, I turned around for one fucking second, and my mom was gone.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "me",
+       "mom"
+      ],
+      "face": {
+       "me": "happy",
+       "mom": "bored"
+      },
+      "do": "look"
+     },
+     {
+      "on": "gone",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "zoom",
+      "label": "0 MOMS",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "I checked the cereal. Nothing. The frozen pizza. Fucking nothing.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "worried",
+      "do": "look",
+      "hold": "box"
+     },
+     {
+      "on": "pizza",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "mad",
+      "hold": "pizza"
+     },
+     {
+      "on": "nothing.",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Then a guy in an apron walked up with a price gun.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "clerk"
+      ],
+      "face": "evil",
+      "do": "walk",
+      "hold": "phone"
+     }
+    ]
+   },
+   {
+    "say": "I said, sir, I am not fucking lost. I am exploring, you fucking freak.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "do": "point"
+     },
+     {
+      "on": "freak.",
+      "cam": "face",
+      "who": [
+       "clerk"
+      ],
+      "face": "mad"
+     }
+    ]
+   },
+   {
+    "say": "Beep. Four ninety nine.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "flash",
+      "label": "$4.99",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "Four ninety nine? Holy fuck. I'm worth at least twenty fucking bucks!",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "mad",
+      "do": "stomp",
+      "fx": "shake",
+      "label": "$4.99"
+     },
+     {
+      "on": "twenty",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "do": "flex",
+      "label": "$20?",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "An hour later, my mom finally walked down aisle seven.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "bored",
+      "do": "walk"
+     }
+    ]
+   },
+   {
+    "say": "She looked at me. Looked at the price. And grabbed the kid on sale.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "confused",
+      "do": "look"
+     },
+     {
+      "on": "price.",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "happy",
+      "label": "$4.99"
+     },
+     {
+      "on": "grabbed",
+      "cam": "two",
+      "who": [
+       "mom",
+       "sale"
+      ],
+      "face": {
+       "mom": "happy",
+       "sale": "happy"
+      },
+      "do": "hug",
+      "label": "SALE $2",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "What the fuck, Mom.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "label": "$4.99"
+     }
+    ]
+   }
+  ],
+  "id": "lost-kid",
+  "description": "Turned around for one second. Got price tagged.",
+  "tags": [
+   "lost",
+   "grocery store",
+   "funny"
+  ]
+ },
+ {
+  "id": "swear-shrink",
+  "title": "In this town, every swear word makes you shrink",
+  "description": "I said one bad word. Then I said like forty more.",
+  "tags": [
+   "swearing",
+   "shrinking",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "swear",
+   "shrink",
+   "eight",
+   "never",
+   "Lego",
+   "fuck",
+   "spoon",
+   "nice",
+   "inch",
+   "nine"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   },
+   "dad": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#ffffff",
+    "top": "suit",
+    "tie": "#c8392f",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#e0b040",
+    "beard": "#c8a030",
+    "persona": "goofy"
+   }
+  },
+  "places": {
+   "home": {
+    "kind": "kitchen",
+    "extras": 0
+   },
+   "street": {
+    "kind": "suburb",
+    "extras": 6
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, every time you swear, you shrink one inch.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "two",
+      "who": [
+       "dad",
+       "mom"
+      ],
+      "face": {
+       "dad": "mad",
+       "mom": "shock"
+      },
+      "set": {
+       "dad": {
+        "size": 0.7
+       }
+      },
+      "over": 1.2,
+      "label": "-1 INCH"
+     }
+    ]
+   },
+   {
+    "say": "My dad stubbed his toe once. He's been eight inches tall ever since.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "mom",
+       "dad"
+      ],
+      "face": {
+       "mom": "bored",
+       "dad": "angry"
+      },
+      "do": "stomp",
+      "set": {
+       "dad": {
+        "size": 0.3
+       }
+      },
+      "instant": true
+     },
+     {
+      "on": "eight",
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "sad",
+      "label": "8 INCHES"
+     }
+    ]
+   },
+   {
+    "say": "Me? I've never said a bad word in my life.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "proud",
+      "do": "flex",
+      "label": "0 SWEARS",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "Then this morning, I stepped on a Lego.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "happy",
+      "do": "walk"
+     },
+     {
+      "on": "Lego.",
+      "cam": "insert",
+      "thing": {
+       "thing": "box",
+       "color": "#e14b4b",
+       "text": "LEGO"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Fuck.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "shake",
+      "set": {
+       "me": {
+        "size": 0.9
+       }
+      },
+      "over": 0.4
+     }
+    ]
+   },
+   {
+    "say": "Oh shit. Oh fuck. Oh no, fucking stop it, mouth!",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "set": {
+       "me": {
+        "size": 0.6
+       }
+      },
+      "over": 2.0,
+      "label": "-4 INCHES"
+     },
+     {
+      "on": "stop",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "do": "scream"
+     }
+    ]
+   },
+   {
+    "say": "By breakfast, I was the size of a fucking spoon.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "mom",
+       "me"
+      ],
+      "face": {
+       "mom": "confused",
+       "me": "mad"
+      },
+      "set": {
+       "me": {
+        "size": 0.22
+       }
+      },
+      "instant": true
+     },
+     {
+      "on": "spoon.",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "label": "1 INCH"
+     }
+    ]
+   },
+   {
+    "say": "Mom said, sweetie, just say something nice.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "smile",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "So I said, I love you, Mom. And I grew back one inch.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "me",
+       "mom"
+      ],
+      "face": {
+       "me": "cute",
+       "mom": "smile"
+      },
+      "set": {
+       "me": {
+        "size": 0.3
+       }
+      },
+      "over": 0.8,
+      "label": "+1 INCH",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "Only nine thousand more compliments to go. Fuck.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "set": {
+       "me": {
+        "size": 0.22
+       }
+      },
+      "instant": true,
+      "label": "9,000 TO GO"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mind-reader",
+  "title": "In this town, teachers can hear your thoughts",
+  "description": "I tried really hard not to think anything. That did not go well.",
+  "tags": [
+   "school",
+   "teacher",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "thinking",
+   "problem",
+   "quiz",
+   "blank",
+   "sweater",
+   "slowly",
+   "heard",
+   "whispered",
+   "fuck"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "teacher": {
+    "kind": "adult",
+    "skin": "tan",
+    "shirt": "#e8a2c8",
+    "top": "dress",
+    "hair": "bun",
+    "hairColor": "#2b1a12",
+    "glasses": true,
+    "persona": "grumpy",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#ffffff"
+   }
+  },
+  "places": {
+   "class": {
+    "kind": "classroom",
+    "board": "POP QUIZ",
+    "extras": 6
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, every teacher can hear exactly what you're thinking.",
+    "shots": [
+     {
+      "place": "class",
+      "cam": "medium",
+      "who": [
+       "teacher"
+      ],
+      "face": "evil",
+      "do": "think",
+      "label": "I HEAR YOU",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Which is a fucking problem, because I think a lot of shit.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "nervous",
+      "label": "THINKING...",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "Today we had a pop quiz. I didn't study.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "POP QUIZ",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "study.",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "worried"
+     }
+    ]
+   },
+   {
+    "say": "So I told myself, don't think anything. Blank mind. Totally empty.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "bored",
+      "do": "think",
+      "label": "...",
+      "labelColor": "#ffffff"
+     }
+    ]
+   },
+   {
+    "say": "And my brain went, fuck this quiz, fuck this class, and fuck her ugly ass sweater.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "label": "FUCK THIS QUIZ",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "sweater.",
+      "cam": "medium",
+      "who": [
+       "teacher"
+      ],
+      "face": "shock",
+      "fx": "zoom",
+      "label": "UGLY SWEATER"
+     }
+    ]
+   },
+   {
+    "say": "She stopped. She turned around. Slowly.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "teacher"
+      ],
+      "face": "mad",
+      "do": "look"
+     }
+    ]
+   },
+   {
+    "say": "I thought, oh fuck. Then I thought, she heard that. Oh fuck, she heard that too.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "shake",
+      "label": "OH FUCK",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "too.",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "cry"
+     }
+    ]
+   },
+   {
+    "say": "She walked over and whispered, I can hear you, sweetie.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "teacher",
+       "me"
+      ],
+      "face": {
+       "teacher": "evil",
+       "me": "scared"
+      },
+      "do": "walk"
+     }
+    ]
+   },
+   {
+    "say": "Then she thought something back. And I heard it.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "teacher"
+      ],
+      "face": "smirk",
+      "do": "think"
+     }
+    ]
+   },
+   {
+    "say": "I've never heard a grown woman think the word fuck that many times.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "label": "+47 FUCKS"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "snitch-dog",
+  "title": "In this town, dogs can talk, but only to snitch",
+  "description": "My dog has never once said anything nice.",
+  "tags": [
+   "dog",
+   "snitch",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "talk",
+   "snitch",
+   "three",
+   "cookie",
+   "deal",
+   "Mom",
+   "bastard",
+   "Grounded",
+   "Biscuit",
+   "shoes",
+   "stitches"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   }
+  },
+  "places": {
+   "home": {
+    "kind": "living",
+    "extras": 0
+   },
+   "kitchen": {
+    "kind": "kitchen",
+    "extras": 0
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, dogs can talk. But only to snitch on you.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "bored",
+      "has": [
+       {
+        "thing": "dog",
+        "at": [
+         -0.6,
+         1.0
+        ]
+       }
+      ],
+      "frame": 1.3
+     },
+     {
+      "on": "snitch",
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "mad",
+      "has": [
+       {
+        "thing": "dog",
+        "at": [
+         -0.6,
+         1.0
+        ]
+       }
+      ],
+      "frame": 1.3,
+      "label": "SNITCH"
+     }
+    ]
+   },
+   {
+    "say": "My dog Biscuit has snitched on me three hundred times.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "mad",
+      "has": [
+       {
+        "thing": "dog",
+        "at": [
+         -0.6,
+         1.0
+        ]
+       }
+      ],
+      "frame": 1.3,
+      "label": "300 SNITCHES"
+     }
+    ]
+   },
+   {
+    "say": "Ate a cookie before dinner? Snitched. Didn't brush my teeth? Fucking snitched.",
+    "shots": [
+     {
+      "place": "kitchen",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "nervous",
+      "hold": "cookies"
+     },
+     {
+      "on": "Fucking",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "angry",
+      "do": "point"
+     }
+    ]
+   },
+   {
+    "say": "So today, I made a deal with him. One whole bag of treats if he keeps his mouth shut.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "smirk",
+      "hold": "bag",
+      "has": [
+       {
+        "thing": "dog",
+        "at": [
+         -0.6,
+         1.0
+        ]
+       }
+      ],
+      "frame": 1.3
+     }
+    ]
+   },
+   {
+    "say": "He ate the whole bag. Then Mom walked in.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "confused",
+      "do": "walk"
+     }
+    ]
+   },
+   {
+    "say": "And this little bastard said, he bribed me with treats.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "confused",
+      "has": [
+       {
+        "thing": "dog",
+        "at": [
+         -0.6,
+         1.0
+        ]
+       }
+      ],
+      "frame": 1.3,
+      "label": "HE BRIBED ME",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "treats.",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Grounded. Two fucking weeks. Over a bag of treats.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "cry",
+      "label": "GROUNDED",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "But here's the thing. Biscuit forgot I can talk too.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "evil",
+      "do": "think"
+     }
+    ]
+   },
+   {
+    "say": "So I told Mom who's been shitting in her shoes.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "shock",
+      "has": [
+       {
+        "thing": "dog",
+        "at": [
+         -0.6,
+         1.0
+        ]
+       }
+      ],
+      "frame": 1.3,
+      "fx": "flash"
+     }
+    ]
+   },
+   {
+    "say": "Biscuit sleeps outside now. Snitches get fucking stitches.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "cool",
+      "label": "1 SNITCH",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pants-on-fire",
+  "title": "In this town, when you lie, your pants actually catch fire",
+  "description": "Liar liar is not a joke here.",
+  "tags": [
+   "lying",
+   "fire",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "lie",
+   "fire",
+   "extinguisher",
+   "eyebrows",
+   "never",
+   "vase",
+   "dog",
+   "candle",
+   "me",
+   "month",
+   "fireproof"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   },
+   "dad": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#ffffff",
+    "top": "suit",
+    "tie": "#c8392f",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#e0b040",
+    "beard": "#c8a030",
+    "persona": "goofy"
+   }
+  },
+  "places": {
+   "home": {
+    "kind": "living",
+    "extras": 0
+   },
+   "street": {
+    "kind": "suburb",
+    "extras": 8
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, when you lie, your pants literally catch on fire.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "scared",
+      "has": [
+       {
+        "thing": "fire",
+        "at": [
+         0.7,
+         0.6
+        ],
+        "scale": 1.8
+       }
+      ],
+      "do": "run"
+     }
+    ]
+   },
+   {
+    "say": "Every house has a fire extinguisher in the kitchen and three in the fucking bathroom.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "FIRE\nEXTINGUISHERS\n$9.99",
+      "signStyle": {
+       "bg": "#e14b4b",
+       "ink": "#ffffff"
+      }
+     }
+    ]
+   },
+   {
+    "say": "My dad told my mom her cooking was delicious. He lost his eyebrows.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "two",
+      "who": [
+       "dad",
+       "mom"
+      ],
+      "face": {
+       "dad": "nervous",
+       "mom": "happy"
+      },
+      "do": "talk"
+     },
+     {
+      "on": "eyebrows.",
+      "cam": "face",
+      "who": [
+       "dad"
+      ],
+      "face": "dead",
+      "fx": "flash"
+     }
+    ]
+   },
+   {
+    "say": "Me? I never lie. I'm a terrible liar anyway.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "proud",
+      "label": "0 LIES",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "Then today, Mom asked who broke her fancy vase.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "mad",
+      "do": "point"
+     },
+     {
+      "on": "vase.",
+      "cam": "insert",
+      "thing": {
+       "thing": "cup",
+       "color": "#7fd1c8"
+      },
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "I said, it was the dog.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "nervous"
+     }
+    ]
+   },
+   {
+    "say": "We don't have a fucking dog.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "has": [
+       {
+        "thing": "fire",
+        "at": [
+         0.7,
+         0.6
+        ],
+        "scale": 1.8
+       }
+      ],
+      "fx": "flash"
+     }
+    ]
+   },
+   {
+    "say": "My pants went up like a goddamn birthday candle.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "do": "run",
+      "has": [
+       {
+        "thing": "fire",
+        "at": [
+         0.7,
+         0.6
+        ],
+        "scale": 1.8
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": "I was running around screaming, it was me, holy shit, it was me!",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "cry",
+      "do": "scream",
+      "label": "IT WAS ME",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Fire went out. Mom handed me new pants. Grounded for a month.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "mom",
+       "me"
+      ],
+      "face": {
+       "mom": "smirk",
+       "me": "dead"
+      },
+      "label": "GROUNDED"
+     }
+    ]
+   },
+   {
+    "say": "Dad still says her cooking is delicious. He just wears fireproof pants now.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "grin",
+      "has": [
+       {
+        "thing": "fire",
+        "at": [
+         0.7,
+         0.6
+        ],
+        "scale": 1.8
+       }
+      ],
+      "label": "FIREPROOF",
+      "labelColor": "#f0c419"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "grandma-fight",
+  "title": "In this town, grandmas fight in a cage every Sunday",
+  "description": "My grandma is undefeated. Until this week.",
+  "tags": [
+   "grandma",
+   "fight",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "cage",
+   "pudding",
+   "undefeated",
+   "cookies",
+   "Mildred",
+   "dry",
+   "shit",
+   "teeth",
+   "walker",
+   "casserole",
+   "grandpa"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "grandma": {
+    "kind": "adult",
+    "skin": "fair",
+    "shirt": "#b07cc6",
+    "top": "dress",
+    "hair": "grandma",
+    "hairColor": "#e4e4e4",
+    "glasses": true,
+    "persona": "sweet",
+    "print": "flowers",
+    "printColor": "#f3d1f7",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#7fd1c8"
+   },
+   "rival": {
+    "kind": "adult",
+    "skin": "fair",
+    "shirt": "#3a8f4b",
+    "top": "dress",
+    "hair": "grandma",
+    "hairColor": "#c0c0c0",
+    "glasses": true,
+    "persona": "grumpy",
+    "print": "dots",
+    "printColor": "#ffffff",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#7fd1c8"
+   }
+  },
+  "places": {
+   "arena": {
+    "kind": "hall",
+    "banner": "GRANDMA FIGHT NIGHT",
+    "extras": 14
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, every Sunday, the grandmas fight in a cage. Winner gets the last pudding cup.",
+    "shots": [
+     {
+      "place": "arena",
+      "cam": "wide",
+      "who": [
+       "grandma",
+       "rival"
+      ],
+      "face": {
+       "grandma": "angry",
+       "rival": "angry"
+      },
+      "do": "flex",
+      "extrasDo": "cheer"
+     },
+     {
+      "on": "pudding",
+      "cam": "insert",
+      "thing": {
+       "thing": "cup",
+       "color": "#f0c419",
+       "text": "PUDDING"
+      }
+     }
+    ]
+   },
+   {
+    "say": "My grandma is undefeated. Forty seven wins. Zero fucking losses.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "grandma"
+      ],
+      "face": "cool",
+      "do": "flex",
+      "label": "47-0",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "She bakes cookies on Saturday and breaks hips on Sunday.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "grandma"
+      ],
+      "face": "smile",
+      "hold": "cookies"
+     },
+     {
+      "on": "breaks",
+      "cam": "medium",
+      "who": [
+       "grandma"
+      ],
+      "face": "evil",
+      "do": "stomp",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "This week, a new grandma moved to town. Mildred.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "rival"
+      ],
+      "face": "evil",
+      "do": "walk",
+      "label": "MILDRED",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Mildred looked my grandma dead in the eyes and said, your cookies are fucking dry.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "rival"
+      ],
+      "face": "smirk",
+      "do": "talk"
+     },
+     {
+      "on": "dry.",
+      "cam": "face",
+      "who": [
+       "grandma"
+      ],
+      "face": "shock",
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "The whole crowd went, ohhhh shit.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "grandma",
+       "rival"
+      ],
+      "extrasDo": "scream",
+      "extrasFace": "shock"
+     }
+    ]
+   },
+   {
+    "say": "Grandma took out her teeth. That's how you know she's fucking serious.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "grandma"
+      ],
+      "face": "mad",
+      "label": "NO TEETH",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Ding ding. Grandma hit her with a walker. Mildred hit back with a casserole.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "grandma",
+       "rival"
+      ],
+      "face": {
+       "grandma": "angry",
+       "rival": "angry"
+      },
+      "do": "throw",
+      "fx": "shake"
+     },
+     {
+      "on": "casserole.",
+      "cam": "insert",
+      "thing": {
+       "thing": "plate",
+       "color": "#c98a4b"
+      },
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "Two hours later, they were both still going. Nobody knew what the fuck to do.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "grandma",
+       "rival"
+      ],
+      "do": "stomp",
+      "extrasFace": "confused"
+     }
+    ]
+   },
+   {
+    "say": "Now they're best friends, and they both beat up my grandpa.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "grandma",
+       "rival"
+      ],
+      "face": {
+       "grandma": "laugh",
+       "rival": "laugh"
+      },
+      "do": "hug",
+      "label": "BESTIES",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tooth-fairy",
+  "title": "In this town, the tooth fairy is real and she's broke",
+  "description": "I lost a tooth and got an IOU.",
+  "tags": [
+   "tooth fairy",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "real",
+   "broke",
+   "five",
+   "pickle",
+   "molar",
+   "paid",
+   "three",
+   "sticky",
+   "fuck",
+   "Eleven",
+   "twenty"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "fairy": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#f3d1f7",
+    "top": "dress",
+    "hair": "pigtails",
+    "hairColor": "#e85aa8",
+    "persona": "grumpy",
+    "acc": [
+     "bag"
+    ],
+    "accColor": "#7a5233",
+    "traits": {
+     "float": 0.6
+    }
+   }
+  },
+  "places": {
+   "room": {
+    "kind": "bedroom",
+    "time": "night",
+    "extras": 0
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, the tooth fairy is real. But she's fucking broke.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "fairy"
+      ],
+      "face": "sad",
+      "do": "float",
+      "label": "$0.00",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Kids used to get five bucks a tooth. Now you get a coupon for half a pickle.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "money",
+       "text": "$5"
+      }
+     },
+     {
+      "on": "coupon",
+      "cam": "insert",
+      "thing": {
+       "thing": "card",
+       "text": "1/2\nPICKLE",
+       "ink": "#3a8f4b"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Last night I lost my biggest tooth ever. A molar.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "happy",
+      "hold": {
+       "thing": "egg",
+       "color": "#ffffff",
+       "scale": 0.5
+      },
+      "label": "MOLAR",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "So I stayed up to make sure I got fucking paid.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "label": "AWAKE"
+     }
+    ]
+   },
+   {
+    "say": "At three in the morning, she flew in the window. She smelled like cigarettes.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "fairy"
+      ],
+      "face": "bored",
+      "do": "float",
+      "mood": "night"
+     },
+     {
+      "on": "cigarettes.",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "confused"
+     }
+    ]
+   },
+   {
+    "say": "She took my tooth and left me a sticky note that said, I owe you.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "note",
+       "text": "I.O.U.",
+       "color": "#f0c419"
+      }
+     }
+    ]
+   },
+   {
+    "say": "I said, ma'am, what the fuck is this?",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "mad",
+      "do": "point"
+     }
+    ]
+   },
+   {
+    "say": "She said, kid, do you know how many fucking teeth fall out every night? Eleven million.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "fairy"
+      ],
+      "face": "angry",
+      "do": "talk"
+     },
+     {
+      "on": "Eleven",
+      "cam": "close",
+      "who": [
+       "fairy"
+      ],
+      "face": "cry",
+      "label": "11,000,000",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Then she asked if she could borrow twenty bucks.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "fairy",
+       "me"
+      ],
+      "face": {
+       "fairy": "cute",
+       "me": "shock"
+      }
+     }
+    ]
+   },
+   {
+    "say": "I'm out twenty bucks and a tooth. Fuck the tooth fairy.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "label": "-$20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kid-drivers",
+  "title": "In this town, kids drive and adults ride the school bus",
+  "description": "I'm eleven and I have my license. Mom does not.",
+  "tags": [
+   "driving",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "kids",
+   "bus",
+   "eleven",
+   "six",
+   "booster",
+   "fuck",
+   "blah",
+   "floored",
+   "shit",
+   "eight",
+   "fuckface",
+   "ticket"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   },
+   "cop": {
+    "kind": "adult",
+    "skin": "brown",
+    "shirt": "#2b3a6b",
+    "top": "uniform",
+    "pants": "#2b3a6b",
+    "hair": "short",
+    "hairColor": "#1b1b1b",
+    "hat": "police",
+    "hatColor": "#2b3a6b",
+    "persona": "cool",
+    "acc": [
+     "badge"
+    ],
+    "accColor": "#f0c419"
+   }
+  },
+  "places": {
+   "street": {
+    "kind": "street",
+    "shops": [
+     "DONUTS",
+     "GAS",
+     "TOYS",
+     "PIZZA"
+    ],
+    "extras": 6
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, only kids can drive. The adults ride the fucking school bus.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "wide",
+      "who": [
+       "me"
+      ],
+      "face": "cool",
+      "has": [
+       {
+        "thing": "car",
+        "at": [
+         1.5,
+         0.5
+        ]
+       }
+      ]
+     },
+     {
+      "on": "bus.",
+      "cam": "insert",
+      "thing": {
+       "thing": "bus",
+       "color": "#f0c419"
+      }
+     }
+    ]
+   },
+   {
+    "say": "I'm eleven. I've had my license since I was six.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "proud",
+      "hold": {
+       "thing": "card",
+       "text": "LICENSE",
+       "ink": "#2b3a6b"
+      }
+     }
+    ]
+   },
+   {
+    "say": "My mom has to sit in the back seat in a booster chair.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "mad",
+      "do": "sit",
+      "label": "BOOSTER SEAT"
+     }
+    ]
+   },
+   {
+    "say": "Today I was driving her to work, and she would not shut the fuck up.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "angry",
+      "do": "talk"
+     },
+     {
+      "on": "shut",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "bored"
+     }
+    ]
+   },
+   {
+    "say": "Slow down. Watch the road. Use your blinker. Blah blah fucking blah.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "mad",
+      "do": "point",
+      "label": "BLAH BLAH",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "So I turned up the radio and floored it.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "me"
+      ],
+      "face": "grin",
+      "has": [
+       {
+        "thing": "car",
+        "at": [
+         1.5,
+         0.5
+        ]
+       }
+      ],
+      "fx": "wind"
+     }
+    ]
+   },
+   {
+    "say": "Then I saw the lights. Oh shit.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "flash"
+     }
+    ]
+   },
+   {
+    "say": "A cop walked up. He was eight years old.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "cop"
+      ],
+      "face": "cool",
+      "do": "walk",
+      "set": {
+       "cop": {
+        "size": 0.6
+       }
+      },
+      "instant": true,
+      "label": "AGE 8"
+     }
+    ]
+   },
+   {
+    "say": "He said, license and registration, fuckface.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "cop"
+      ],
+      "face": "smirk",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "Mom got the ticket. She's in the back seat. Rules are rules.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "cry",
+      "hold": {
+       "thing": "ticket",
+       "text": "$500"
+      },
+      "label": "-$500",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "Rules",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "cool"
+     }
+    ]
+   }
+  ]
+ }
+]

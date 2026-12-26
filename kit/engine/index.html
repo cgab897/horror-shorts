@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>roblox-story</title>
+<style>
+@font-face { font-family: 'Lilita One'; src: url('../assets/fonts/LilitaOne-Regular.ttf'); }
+html, body { margin: 0; background: #000; overflow: hidden; }
+#stage { position: relative; }
+#stage canvas { position: absolute; left: 0; top: 0; display: block; }
+</style>
+<script type="importmap">{ "imports": {
+  "three": "../node_modules/three/build/three.module.js",
+  "three/addons/": "../node_modules/three/examples/jsm/" } }</script>
+</head><body><div id="stage"></div>
+<script type="module">
+import { start } from './director.js';
+const q = new URLSearchParams(location.search);
+const W = +(q.get('w') || 1080), H = +(q.get('h') || 1920);
+const dir = q.get('dir'); // story folder, relative to this page
+try {
+  const story = await (await fetch(`${dir}/story.json`)).json();
+  let words; try { words = await (await fetch(`${dir}/voice/words.json`)).json(); } catch { words = null; }
+  if (!words) { // no voice yet: fake timings at 3.6 words/s so the picture can be checked
+    const ws = []; let t = 0.2; (story.lines || []).forEach((L, li) => { for (const w of L.say.split(/\s+/).filter(Boolean)) { const d = 0.1 + w.length * 0.045; ws.push({ w, t, e: t + d, line: li }); t += d + 0.04; } t += 0.25; }); words = { words: ws, duration: t };
+  }
+  document.getElementById('stage').style.width = W + 'px'; document.getElementById('stage').style.height = H + 'px';
+  let env; try { env = await (await fetch(`${dir}/voice/env.json`)).json(); } catch { env = null; }
+  const { loadModels } = await import('./models.js'); window.MODELS = await loadModels('../assets/models');
+  await start({ story, words, env, W, H });
+} catch (e) { console.error('FAILED ' + (e.stack || e)); window.FAILED = String(e); }
+</script></body></html>

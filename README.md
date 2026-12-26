@@ -2,28 +2,18 @@
 
 Makes and uploads one YouTube Short a day. Everything runs on free tools: no API keys and no paid services.
 
-There are two formats. `FORMAT=town` is the default; set a repository variable `FORMAT` to `horror` to switch back.
+There are two formats. `FORMAT=kit` is the default and the one the daily workflow runs; `FORMAT=horror` is the older horror format (run it locally; see below).
 
 ## "In this town" (default)
 
-Animated stories in the "In this town…" style: one strange town rule, a twist you can see on screen, about 30 to 35 seconds.
-- Stories in `stories/town.json`, written as shot lists
-- Box characters, low-poly towns and rooms, animated and rendered in [Blender](https://www.blender.org) (Workbench engine, CPU only)
-- Narration by [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (voice `am_puck`, slightly sped up)
-- Two-word captions with the spoken word in yellow
-- Music and sound effects generated in code (no copyright claims): footsteps, boings, pops, whooshes on cuts, a deep boom on reactions, a cartoon "wah wah" on funny fails. Each story picks a music mood: `quirky`, `tense`, `wholesome` or `mystery`. Tracks you put in `assets/music_town/` replace the generated music.
+Animated "In this town…" stories, about 25 to 35 seconds each, rendered by `kit/`: a copy of the free [roblox-story-lite](https://github.com/cgab897/roblox-story-lite) kit (MIT licence, by erikkos.com).
+- Stories live in `stories/kit.json`, one object per video, in the kit's format (`kit/references/FORMAT.md`; how to write them: `kit/references/STORY.md`). Each also has an `id`, a `description` and `tags` for the upload.
+- Blocky characters and places built in three.js, rendered frame by frame in headless Chromium.
+- Narration: Microsoft Edge's free neural voice (`en-US-AndrewMultilingualNeural`), sped up 12% and pitched up with `"shift": 1.3`. No key needed.
+- Music: "In this town (Sped up)" by Xoetsy, downloaded at run time (not stored here). Expect YouTube copyright claims on it: the song's owner gets any ad revenue. If the download fails, the kit's generated music plays instead. Sound effects come from the kit.
+- Uploads are marked not made for kids (the stories swear).
 
-### Writing a story
-
-Each shot has the narration `text`, a `set` (`street`, `park`, `store`, `kitchen`, `bedroom`, `classroom`, `living_room`, `void`), `time` (`day` or `night`), a `cast` (where each character stands and faces), an optional `crowd`, `props`, `actions`, `camera` and `sfx`. Action times are fractions of the shot: 0 is its start, 1 its end.
-
-- Actions: `walk`, `run`, `turn`, `jump`, `wave`, `point`, `nod`, `head_shake`, `shake`, `fall`, `rise`, `appear`, `disappear`, `back_away`, `approach`, `look_up`, `look_down`, `face` (expressions: `neutral`, `happy`, `sad`, `angry`, `scared`, `shocked`, `creepy`), `move_prop`, `spin_prop`, `hide_prop`, `show_prop`
-- Props: `box`, `sign`, `poster`, `text`, `hat`, `door`, `bed`, `table`, `cake`, `phone`, `ball`, `car`, `jar`, `clock`, `shadow`
-- Camera: `wide`, `medium`, `close`, `low`, `top`, aimed `on` a character or a point, with optional `angle`, `push` and `punch` (zoom hits). Shocked, scared and creepy faces on the camera's subject punch in automatically.
-- `rain` drops anything from the sky: snow, candy, rain.
-- Facing: 0 faces the camera; 180 faces away.
-
-Keep characters within about 1.8 units of the frame's center in medium shots: the vertical frame is narrow. Around 95 to 105 words of narration gives about 35 seconds.
+To check a story locally: `cd kit && npm ci && node tools/check.mjs <folder with story.json>` and `node tools/render.mjs <folder> sheet` for one frame per shot. `python -m shorts make --story <id>` renders the full video into `output/<id>/`.
 
 ## Horror (`FORMAT=horror`)
 
@@ -37,7 +27,7 @@ Keep characters within about 1.8 units of the frame's center in medium shots: th
 
 `.github/workflows/daily-short.yml` runs every day at 17:48 UTC. It renders the next unposted story, uploads it to YouTube, and records it in `state/` so the same story never posts twice. Every run also attaches the MP4, so you can download and watch it from the Actions tab.
 
-A run takes about 15 to 25 minutes. Public repos get unlimited GitHub Actions minutes. Your YouTube login stays in encrypted secrets.
+A run takes about 10 minutes. Public repos get unlimited GitHub Actions minutes. Your YouTube login stays in encrypted secrets.
 
 To run it by hand: Actions tab → Daily short → Run workflow. You can pick a story id and untick upload to only render.
 

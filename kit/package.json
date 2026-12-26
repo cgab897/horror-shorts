@@ -1,0 +1,1 @@
+{"name":"roblox-story","version":"1.0.0","private":true,"type":"module","description":"One sentence to a finished Roblox-style 'In this town' story Short. Own three.js blocky engine, free or paid voice, frame-exact render.","dependencies":{"playwright":"^1.65.1","three":"^0.187.0"}}

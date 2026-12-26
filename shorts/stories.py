@@ -48,4 +48,6 @@ def mark_posted(story, video_id=None):
 
 
 def narration(story):
-    return " ".join(scene["text"] for scene in story.get("scenes") or story.get("shots"))
+    if "lines" in story:
+        return " ".join(line["say"] for line in story["lines"])
+    return " ".join(scene["text"] for scene in story["scenes"])
