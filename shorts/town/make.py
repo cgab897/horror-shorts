@@ -11,6 +11,7 @@ import numpy as np
 import soundfile as sf
 
 from .. import captions, config, voice
+from . import sound
 
 SCENE_SCRIPT = Path(__file__).with_name("blender_scene.py")
 
@@ -31,22 +32,20 @@ def shot_durations(spans, tail):
     return [e - s for s, e in zip(starts, ends)]
 
 
-def _mix(narration_wav, out_wav, duration, seed):
+def _mix(narration_wav, out_wav, duration, seed, mood, plan, starts):
     v, sr = sf.read(narration_wav, dtype="float32")
-    n = int(duration * sr)
-    v = np.pad(v, (0, max(0, n - len(v))))[:n]
+    assert sr == sound.SR
+    # Your own tracks in assets/music_town/ replace the generated music.
     tracks = sorted(p for p in config.TOWN_MUSIC_DIR.glob("*") if p.suffix.lower() in {".mp3", ".wav", ".ogg", ".m4a", ".flac"}) \
         if config.TOWN_MUSIC_DIR.exists() else []
+    track = None
     if tracks:
-        track = random.Random(seed).choice(tracks)
-        raw = subprocess.run(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", str(track), "-t", f"{duration:.3f}",
+        pick = random.Random(seed).choice(tracks)
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", str(pick), "-t", f"{duration:.3f}",
                               "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"], check=True, capture_output=True).stdout
-        m = np.frombuffer(raw, dtype=np.float32).copy()
-        m = np.pad(m, (0, max(0, n - len(m))))[:n]
-        m *= 0.12 / (np.max(np.abs(m)) or 1.0)
-        v = v + m
-    v /= max(1.0, float(np.max(np.abs(v))) / 0.95)
-    sf.write(out_wav, v, sr)
+        track = np.frombuffer(raw, dtype=np.float32).copy()
+        track /= np.max(np.abs(track)) or 1.0
+    sf.write(out_wav, sound.mix(v, duration, mood, plan, starts, seed, track), sr)
 
 
 def _filter_path(p):
@@ -82,7 +81,8 @@ def make_town(story, work):
     listing.write_text("".join(f"file '{shots_dir / f'shot_{i:02d}.mp4'}'\n" for i in range(len(durs))))
     ass = captions.build(words, work / "captions.ass", total, style=config.TOWN_CAPTIONS)
     mixed = work / "mix.wav"
-    _mix(wav, mixed, total, seed)
+    starts = [sum(durs[:i]) for i in range(len(durs))]
+    _mix(wav, mixed, total, seed, story.get("mood", "quirky"), plan, starts)
 
     out = work / f"{story['id']}.mp4"
     fonts = config.FONT_FILE.parent

@@ -1,9 +1,33 @@
 # horror-shorts
 
-Makes and uploads one horror YouTube Short a day. Everything runs on free tools: no API keys and no paid services.
+Makes and uploads one YouTube Short a day. Everything runs on free tools: no API keys and no paid services.
 
-Each video:
-- an original horror story from `stories/bank.json`, read by a local text-to-speech narrator ([Kokoro](https://huggingface.co/hexgrad/Kokoro-82M))
+There are two formats. `FORMAT=town` is the default; set a repository variable `FORMAT` to `horror` to switch back.
+
+## "In this town" (default)
+
+Animated stories in the "In this town…" style: one strange town rule, a twist you can see on screen, about 30 to 35 seconds.
+- Stories in `stories/town.json`, written as shot lists
+- Box characters, low-poly towns and rooms, animated and rendered in [Blender](https://www.blender.org) (Workbench engine, CPU only)
+- Narration by [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (voice `am_puck`, slightly sped up)
+- Two-word captions with the spoken word in yellow
+- Music and sound effects generated in code (no copyright claims): footsteps, boings, pops, whooshes on cuts, a deep boom on reactions, a cartoon "wah wah" on funny fails. Each story picks a music mood: `quirky`, `tense`, `wholesome` or `mystery`. Tracks you put in `assets/music_town/` replace the generated music.
+
+### Writing a story
+
+Each shot has the narration `text`, a `set` (`street`, `park`, `store`, `kitchen`, `bedroom`, `classroom`, `living_room`, `void`), `time` (`day` or `night`), a `cast` (where each character stands and faces), an optional `crowd`, `props`, `actions`, `camera` and `sfx`. Action times are fractions of the shot: 0 is its start, 1 its end.
+
+- Actions: `walk`, `run`, `turn`, `jump`, `wave`, `point`, `nod`, `head_shake`, `shake`, `fall`, `rise`, `appear`, `disappear`, `back_away`, `approach`, `look_up`, `look_down`, `face` (expressions: `neutral`, `happy`, `sad`, `angry`, `scared`, `shocked`, `creepy`), `move_prop`, `spin_prop`, `hide_prop`, `show_prop`
+- Props: `box`, `sign`, `poster`, `text`, `hat`, `door`, `bed`, `table`, `cake`, `phone`, `ball`, `car`, `jar`, `clock`, `shadow`
+- Camera: `wide`, `medium`, `close`, `low`, `top`, aimed `on` a character or a point, with optional `angle`, `push` and `punch` (zoom hits). Shocked, scared and creepy faces on the camera's subject punch in automatically.
+- `rain` drops anything from the sky: snow, candy, rain.
+- Facing: 0 faces the camera; 180 faces away.
+
+Keep characters within about 1.8 units of the frame's center in medium shots: the vertical frame is narrow. Around 95 to 105 words of narration gives about 35 seconds.
+
+## Horror (`FORMAT=horror`)
+
+- an original horror story from `stories/bank.json`, read by Kokoro
 - one generated image per scene (local [SDXL-Turbo or SD-Turbo](https://huggingface.co/stabilityai/sdxl-turbo)), with a slow zoom or pan timed to that part of the story
 - big captions with each word highlighted as it's spoken
 - a low ambient drone under the voice, or your own music from `assets/music/`
@@ -11,9 +35,9 @@ Each video:
 
 ## How it runs
 
-`.github/workflows/daily-short.yml` runs every day at 17:48 UTC. It renders the next unposted story, uploads it to YouTube, and commits `state/posted.json` so the same story never posts twice. Every run also attaches the MP4, so you can download and watch it from the Actions tab.
+`.github/workflows/daily-short.yml` runs every day at 17:48 UTC. It renders the next unposted story, uploads it to YouTube, and records it in `state/` so the same story never posts twice. Every run also attaches the MP4, so you can download and watch it from the Actions tab.
 
-A run takes about 15 to 25 minutes. GitHub gives private repos 2,000 free minutes a month, so one video a day fits. Public repos get unlimited minutes and a bigger machine (16 GB of RAM instead of 7 GB). On a public repo the pipeline uses the better image model, SDXL-Turbo, automatically. Your YouTube login stays in encrypted secrets either way.
+A run takes about 15 to 25 minutes. Public repos get unlimited GitHub Actions minutes. Your YouTube login stays in encrypted secrets.
 
 To run it by hand: Actions tab → Daily short → Run workflow. You can pick a story id and untick upload to only render.
 

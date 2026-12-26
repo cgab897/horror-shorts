@@ -61,7 +61,7 @@ TOWN_MUSIC_DIR = ROOT / "assets" / "music_town"
 TOWN_CAPTIONS = {
     "font_name": "Lilita One",
     "font_size": _env("TOWN_FONT_SIZE", 132),
-    "y": _env("TOWN_CAPTION_Y", 1260),
+    "y": _env("TOWN_CAPTION_Y", 1430),
     "text_color": "FFFFFF",
     "highlight": _env("TOWN_HIGHLIGHT", "FFE135"),
     "words_per_line": 2,

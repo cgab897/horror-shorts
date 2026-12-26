@@ -304,10 +304,10 @@ class Character:
                 box((0.06, 0.035, 0.07), (sx * 0.22 + 0.03, -0.005, 0.12), "white", 0, "center", f, glow=True)
         if expr == "angry":
             for sx in (-1, 1):
-                box((0.22, 0.03, 0.05), (sx * 0.22, 0, 0.27), "black", 0, "center", f, rot=(0, sx * 0.45, 0), glow=True)
+                box((0.22, 0.03, 0.05), (sx * 0.22, 0, 0.27), "black", 0, "center", f, rot=(0, -sx * 0.45, 0), glow=True)
         if expr in ("sad", "scared"):
             for sx in (-1, 1):
-                box((0.2, 0.03, 0.04), (sx * 0.22, 0, 0.27 if expr == "sad" else 0.3), "black", 0, "center", f, rot=(0, -sx * 0.4, 0), glow=True)
+                box((0.2, 0.03, 0.04), (sx * 0.22, 0, 0.27 if expr == "sad" else 0.3), "black", 0, "center", f, rot=(0, sx * 0.4, 0), glow=True)
         # Mouth
         def arc(width, depth, y0, n=7):
             return [((i / (n - 1) - 0.5) * width, -0.02, y0 + depth * (1 - (2 * i / (n - 1) - 1) ** 2)) for i in range(n)]
@@ -535,10 +535,10 @@ def build_park(rng, night):
 def build_room(rng, night, kind):
     floor = rng.choice([(0.62, 0.42, 0.26), (0.7, 0.55, 0.38)])
     wall = rng.choice([(0.92, 0.88, 0.78), (0.78, 0.86, 0.92), (0.95, 0.82, 0.78)])
-    box((16, 16, 0.2), (0, 2, -0.1), floor)
-    box((16, 0.3, 8), (0, 8, 4), wall)
-    box((0.3, 16, 8), (-8, 2, 4), wall)
-    box((0.3, 16, 8), (8, 2, 4), wall)
+    box((60, 60, 0.2), (0, 0, -0.1), floor)
+    box((60, 0.3, 30), (0, 8, 15), wall)
+    box((0.3, 30, 30), (-8, -7, 15), wall)
+    box((0.3, 30, 30), (8, -7, 15), wall)
     win = (0.08, 0.1, 0.2) if night else (0.6, 0.82, 1.0)
     box((2.6, 0.2, 2.2), (-3, 7.8, 4.2), win, 0.03, glow=True)
     box((2.9, 0.25, 0.2), (-3, 7.75, 3.0), "white", 0.02)
@@ -577,8 +577,8 @@ def build_room(rng, night, kind):
 
 
 def build_store(rng, night):
-    box((20, 20, 0.2), (0, 2, -0.1), (0.85, 0.85, 0.82))
-    box((20, 0.3, 8), (0, 10, 4), (0.9, 0.9, 0.95))
+    box((60, 60, 0.2), (0, 0, -0.1), (0.85, 0.85, 0.82))
+    box((60, 0.3, 30), (0, 10, 15), (0.9, 0.9, 0.95))
     for x in (-6, 0, 6):
         box((3.5, 1.2, 4), (x, 6, 2), "gray", 0.04)
         for z in (0.9, 2.0, 3.1):
@@ -669,6 +669,27 @@ def build_prop(p):
     return root
 
 
+def build_rain(r, dur, rng):
+    """Objects falling from the sky on a loop: rain, snow, pancakes, anything."""
+    area = r.get("area", [-8, -4, 8, 10])
+    size = r.get("size", 0.3)
+    fall = r.get("fall_time", 1.4)
+    colors = r.get("colors") or [r.get("color", "white")]
+    for i in range(r.get("count", 40)):
+        x, y = rng.uniform(area[0], area[2]), rng.uniform(area[1], area[3])
+        color = colors[i % len(colors)]
+        if r.get("what", "box") == "ball":
+            obj = ico(size, (x, y, 12), color)
+        else:
+            obj = box((size * 1.6, size * 1.6, size * 0.5), (x, y, 12), color, 0.03)
+        obj.rotation_euler = (rng.random(), rng.random(), rng.random())
+        f0 = 1 + rng.random() * fall * FPS
+        key(obj, "location", round(f0), (x, y, 12), index=2, interp="LINEAR")
+        key(obj, "location", round(f0 + fall * FPS), (x, y, 0.1), index=2, interp="LINEAR")
+        for fc in _fcurves(obj.animation_data.action):
+            fc.modifiers.new("CYCLES")
+
+
 # ---------------------------------------------------------------- camera
 
 def setup_camera(shot, chars, dur):
@@ -684,7 +705,9 @@ def setup_camera(shot, chars, dur):
         con.target = c.root
         con.use_z = False
         sc = c.spec.get("scale", 1.0)
+        base_z = getattr(c, "base_z", 0)
     else:
+        base_z = 0
         xy = on if isinstance(on, (list, tuple)) else [0, 0]
         rig.location = (xy[0], xy[1], 0)
         sc = 1.0
@@ -697,12 +720,18 @@ def setup_camera(shot, chars, dur):
         "low": (6, 0.6, 2.6, 24),
     }
     back, height, look, lens = presets.get(ctype, presets["medium"])
-    target.location = (0, 0, look * sc)
+    if ctype in ("close", "medium", "low"):  # frame small or big characters the same way
+        f = max(0.35, sc)
+        back, height = back * f, height * f
+    look = look * sc
+    height += base_z
+    target.location = (0, 0, look + base_z)
     cam_data = bpy.data.cameras.new("cam")
     cam_data.lens = lens
     cam_data.clip_end = 400
     cam = bpy.data.objects.new("cam", cam_data)
-    link(cam, rig)
+    shaker = empty("cam_shake", parent=rig)
+    link(cam, shaker)
     start = Vector((math.sin(angle) * back, -math.cos(angle) * back, height)) * 1.0
     push = cam_spec.get("push", 0.12)  # slow push-in by default
     end = Vector((start.x * (1 - push), start.y * (1 - push), height - (height - look) * push * 0.5))
@@ -716,8 +745,33 @@ def setup_camera(shot, chars, dur):
     track.track_axis = "TRACK_NEGATIVE_Z"
     track.up_axis = "UP_Y"
     bpy.context.scene.camera = cam
-    if ctype == "shake":
-        pass
+    # Punch-ins: a fast zoom at a key moment that holds. Reactions on the camera's subject
+    # (shocked, scared, creepy) punch in automatically.
+    punches = list(cam_spec.get("punch", []))
+    if cam_spec.get("auto_punch", True):
+        for a in shot.get("actions", []):
+            if a["do"] == "face" and a.get("expr") in ("shocked", "scared", "creepy") and a.get("who") == on:
+                punches.append({"at": a["at"], "zoom": 1.45})
+    if punches:
+        key(cam_data, "lens", 1, lens, interp="CONSTANT")
+        z = lens
+        for pch in sorted(punches, key=lambda p: p["at"]):
+            f = frame(pch["at"], dur)
+            key(cam_data, "lens", max(1, f - 1), z, interp="BEZIER")
+            z = lens * pch.get("zoom", 1.45)
+            key(cam_data, "lens", f + 3, z, interp="CONSTANT")
+    shakes = list(cam_spec.get("shake", []))
+    for a in shot.get("actions", []):
+        if a["do"] == "shake" and cam_spec.get("auto_shake", True) and a.get("who") == on:
+            shakes.append({"from": a.get("from", a.get("at", 0)), "until": a.get("until", 1), "amount": 0.05})
+    srng = random.Random(len(shakes))
+    for sk in shakes:
+        f0, f1 = frame(sk.get("from", sk.get("at", 0)), dur), frame(sk.get("until", 1), dur)
+        amt = sk.get("amount", 0.12)
+        key(shaker, "location", f0, (0, 0, 0), interp="LINEAR")
+        for f in range(f0 + 1, f1, 2):
+            key(shaker, "location", f, (srng.uniform(-amt, amt), 0, srng.uniform(-amt, amt)), interp="LINEAR")
+        key(shaker, "location", f1, (0, 0, 0), interp="LINEAR")
     return cam
 
 
@@ -793,6 +847,9 @@ def build_shot(shot, cast_specs, idx, seed):
         pos = place.get("at", [0, 0])
         facing = math.radians(place.get("facing", 0))
         chars[cid] = Character(cid, spec, pos, facing, dur, random.Random(f"{seed}-{cid}"))
+        if place.get("z"):
+            chars[cid].root.location.z = place["z"]
+        chars[cid].base_z = place.get("z", 0)
     crowd = shot.get("crowd")
     if crowd:
         n = crowd.get("count", 6)
@@ -802,6 +859,8 @@ def build_shot(shot, cast_specs, idx, seed):
             spec = dict(crowd.get("look", {}))
             if crowd.get("hats"):
                 spec["hat"] = crowd["hats"][i % len(crowd["hats"])]
+            if crowd.get("scales"):
+                spec["scale"] = crowd["scales"][i % len(crowd["scales"])]
             if crowd.get("shirts"):
                 spec["shirt"] = crowd["shirts"][i % len(crowd["shirts"])]
             x = area[0] + (area[2] - area[0]) * (i + crng.uniform(0.1, 0.9)) / n
@@ -809,6 +868,19 @@ def build_shot(shot, cast_specs, idx, seed):
             facing = math.radians(crowd.get("facing", 0)) + crng.uniform(-0.3, 0.3)
             spec.setdefault("face", crowd.get("face", "neutral"))
             chars[f"crowd{i}"] = Character(f"crowd{i}", spec, [x, y], facing, dur, random.Random(f"{seed}-c{i}"))
+
+    # Crowds can face a character or point instead of a fixed angle.
+    if crowd and crowd.get("look_at") is not None:
+        tgt = crowd["look_at"]
+        for k, c in chars.items():
+            if k.startswith("crowd"):
+                pt = chars[tgt].pos if isinstance(tgt, str) and tgt in chars else Vector(tgt[:2])
+                c.rz = c.face_dir_angle(pt)
+                c.root.rotation_euler.z = c.rz
+
+    rain = shot.get("rain")
+    if rain:
+        build_rain(rain, dur, random.Random(seed * 11 + idx))
 
     props = {}
     for p in shot.get("props", []):
