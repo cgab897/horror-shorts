@@ -95,8 +95,24 @@ jobs:
           if [ -z "$(git status --porcelain state/)" ]; then exit 0; fi
           git config user.name "horror-shorts bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/
-          git commit -m "Record posted story"
-          # main may have moved while the video rendered.
-          for i in 1 2 3; do git pull --rebase -q origin main && git push && exit 0; sleep 5; done
+          # main may have moved while the video rendered (other runs record too),
+          # so re-apply our new entries on top of the latest main each try.
+          cp -r state /tmp/mine
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 - <<'PY'
+          import json, pathlib
+          for mine in pathlib.Path("/tmp/mine").glob("*.json"):
+              cur = pathlib.Path("state") / mine.name
+              have = json.loads(cur.read_text()) if cur.exists() else []
+              seen = {(e["id"], e.get("video_id")) for e in have}
+              have += [e for e in json.loads(mine.read_text()) if (e["id"], e.get("video_id")) not in seen]
+              cur.write_text(json.dumps(have, indent=2) + "\n")
+          PY
+            git add state/
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Record posted story"
+            git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 10 + 3))
+          done
           exit 1
