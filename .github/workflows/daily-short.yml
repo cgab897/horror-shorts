@@ -18,7 +18,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: daily-short
+  group: daily-short-${{ github.event.inputs.story || github.run_id }}
   cancel-in-progress: false
 
 jobs:
