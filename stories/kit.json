@@ -4171,6 +4171,535 @@
   "hooked": true
  },
  {
+  "id": "hypergamy-loses",
+  "title": "She left me for Clav and Marlon. It did not go well \ud83d\udc80",
+  "description": "Hypergamy took an L.",
+  "tags": [
+   "hypergamy",
+   "looksmaxxing",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "rating",
+   "normie",
+   "bodymaxxed",
+   "six",
+   "king",
+   "door",
+   "Clav",
+   "Marlon",
+   "back",
+   "hypergamy",
+   "space",
+   "nah",
+   "phone",
+   "mistake",
+   "Becky",
+   "mog",
+   "lost"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "ex": {
+    "kind": "adult",
+    "skin": "tan",
+    "shirt": "#e85aa8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "ponytail",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#f0c419"
+   },
+   "htb": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#3a8f4b",
+    "top": "dress",
+    "hair": "curly",
+    "hairColor": "#c8592f",
+    "persona": "sweet",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#ffffff"
+   },
+   "clav": {
+    "kind": "tall",
+    "skin": "light",
+    "shirt": "#1b1b1b",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "swoop",
+    "hairColor": "#3a2a1a",
+    "persona": "cool",
+    "acc": [
+     "watch"
+    ],
+    "accColor": "#d0d0d0"
+   },
+   "marlon": {
+    "kind": "tall",
+    "skin": "brown",
+    "shirt": "#ffffff",
+    "top": "jersey",
+    "number": "10",
+    "pants": "#3a5a9a",
+    "hair": "short",
+    "hairColor": "#1b1b1b",
+    "persona": "cool",
+    "acc": [
+     "headphones"
+    ],
+    "accColor": "#1b1b1b"
+   }
+  },
+  "places": {
+   "home": {
+    "kind": "living",
+    "extras": 0
+   },
+   "party": {
+    "kind": "hall",
+    "banner": "HOUSE PARTY",
+    "time": "night",
+    "extras": 10
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, everyone walks around with their rating floating over their head.",
+    "shots": [
+     {
+      "place": "party",
+      "cam": "medium",
+      "who": [
+       "ex"
+      ],
+      "face": "cry",
+      "label": "0 FOR 3",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "rating",
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "smile",
+      "label": "HTN",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "I'm a high tier normie. Decent jaw. Decent height. Decent fucking everything.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "proud",
+      "label": "HTN"
+     },
+     {
+      "on": "height",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "cool"
+     }
+    ]
+   },
+   {
+    "say": "My girlfriend used to be a low tier Becky. Then she bodymaxxed.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "ex"
+      ],
+      "face": "neutral",
+      "label": "LTB",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "bodymaxxed",
+      "cam": "medium",
+      "who": [
+       "ex"
+      ],
+      "face": "determined",
+      "do": "flex",
+      "fx": "shake",
+      "label": "BODYMAXXED",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "Gym twice a day. Chicken and rice. She went from a three to a solid six.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "ex"
+      ],
+      "face": "proud",
+      "do": "flex"
+     },
+     {
+      "on": "solid",
+      "cam": "close",
+      "who": [
+       "ex"
+      ],
+      "face": "smirk",
+      "label": "6/10",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "We were happy. She called me her king. Her normie king, but still.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "ex",
+       "me"
+      ],
+      "face": {
+       "ex": "love",
+       "me": "happy"
+      },
+      "do": "hug"
+     },
+     {
+      "on": "normie",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "smile"
+     }
+    ]
+   },
+   {
+    "say": "Then last night, we went to a party. And the door opened.",
+    "shots": [
+     {
+      "place": "party",
+      "cam": "wide",
+      "who": [
+       "me",
+       "ex"
+      ],
+      "face": {
+       "me": "happy",
+       "ex": "happy"
+      },
+      "extrasDo": "dance"
+     },
+     {
+      "on": "door",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "worried"
+     }
+    ]
+   },
+   {
+    "say": "Clav walked in. Six foot three. A jawline so sharp it could cut fucking glass.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "clav"
+      ],
+      "face": "cool",
+      "do": "walk",
+      "label": "CLAV",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "jawline",
+      "cam": "close",
+      "who": [
+       "clav"
+      ],
+      "face": "smirk",
+      "fx": "flash",
+      "label": "MOGGER",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "Right behind him, Marlon. Hunter eyes. Shoulders like a fucking doorframe.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "marlon"
+      ],
+      "face": "cool",
+      "do": "walk",
+      "label": "MARLON",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "Shoulders",
+      "cam": "medium",
+      "who": [
+       "marlon"
+      ],
+      "face": "cool",
+      "do": "flex",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "My girlfriend looked at me. Then at them. Then back at me.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "ex"
+      ],
+      "face": "confused"
+     },
+     {
+      "on": "them",
+      "cam": "two",
+      "who": [
+       "clav",
+       "marlon"
+      ],
+      "face": {
+       "clav": "cool",
+       "marlon": "cool"
+      }
+     },
+     {
+      "on": "back",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "nervous"
+     }
+    ]
+   },
+   {
+    "say": "And I watched hypergamy load in her eyes like a fucking progress bar.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "ex"
+      ],
+      "face": "evil",
+      "fx": "zoom",
+      "label": "HYPERGAMY 100%",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "She said, babe, I need space. And walked straight over to Clav.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "ex"
+      ],
+      "face": "smirk",
+      "do": "talk"
+     },
+     {
+      "on": "Clav",
+      "cam": "two",
+      "who": [
+       "ex",
+       "clav"
+      ],
+      "face": {
+       "ex": "love",
+       "clav": "bored"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Clav looked at her. Looked at her rating. And said, nah.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "clav"
+      ],
+      "face": "bored"
+     },
+     {
+      "on": "nah",
+      "cam": "close",
+      "who": [
+       "clav"
+      ],
+      "face": "smirk",
+      "do": "no",
+      "label": "NAH",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "So she ran over to Marlon. Marlon didn't even look up from his phone.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "ex",
+       "marlon"
+      ],
+      "face": {
+       "ex": "cute",
+       "marlon": "bored"
+      }
+     },
+     {
+      "on": "phone",
+      "cam": "close",
+      "who": [
+       "marlon"
+      ],
+      "face": "bored",
+      "hold": "phone"
+     }
+    ]
+   },
+   {
+    "say": "She came back to me crying. Babe, I made a mistake. You're my king.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "ex"
+      ],
+      "face": "cry"
+     },
+     {
+      "on": "king",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "smirk"
+     }
+    ]
+   },
+   {
+    "say": "But while she was gone, I met her friend. A high tier Becky. And she loves normies.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "htb"
+      ],
+      "face": "smile",
+      "label": "HTB",
+      "labelColor": "#3ddc84"
+     },
+     {
+      "on": "normies",
+      "cam": "two",
+      "who": [
+       "me",
+       "htb"
+      ],
+      "face": {
+       "me": "cool",
+       "htb": "love"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Clav and Marlon left together to go mog strangers at the gym.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "clav",
+       "marlon"
+      ],
+      "face": {
+       "clav": "cool",
+       "marlon": "cool"
+      },
+      "do": "walk"
+     }
+    ]
+   },
+   {
+    "say": "And my ex? Still at the party. Zero for three. Hypergamy fucking lost.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "ex"
+      ],
+      "face": "sad",
+      "extrasFace": "laugh"
+     },
+     {
+      "on": "lost",
+      "cam": "face",
+      "who": [
+       "ex"
+      ],
+      "face": "cry",
+      "label": "0 FOR 3",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   }
+  ],
+  "hooked": true
+ },
+ {
   "id": "brag-head",
   "title": "I bragged once and my head exploded \ud83d\udc80",
   "description": "My uncle has to go through doors sideways.",
