@@ -3942,6 +3942,20 @@
     "say": "In this town, Santa is real. And he's a fucking narc.",
     "shots": [
      {
+      "cam": "two",
+      "who": [
+       "cop",
+       "mom"
+      ],
+      "face": {
+       "cop": "cool",
+       "mom": "cry"
+      },
+      "label": "ARRESTED",
+      "labelColor": "#e14b4b",
+      "place": "home"
+     },
+     {
       "place": "home",
       "cam": "low",
       "who": [
@@ -3949,7 +3963,8 @@
       ],
       "face": "evil",
       "label": "NAUGHTY LIST",
-      "labelColor": "#e14b4b"
+      "labelColor": "#e14b4b",
+      "on": "real"
      }
     ]
    },
@@ -3969,6 +3984,14 @@
       "acts": {
        "cop": "point"
       }
+     },
+     {
+      "on": "calls",
+      "cam": "close",
+      "who": [
+       "santa"
+      ],
+      "face": "smirk"
      }
     ]
    },
@@ -3983,6 +4006,14 @@
       "face": "mad",
       "do": "point",
       "label": "1 CANDY BAR"
+     },
+     {
+      "on": "Santa",
+      "cam": "medium",
+      "who": [
+       "santa"
+      ],
+      "face": "mad"
      }
     ]
    },
@@ -3996,6 +4027,14 @@
       ],
       "face": "nervous",
       "label": "AWAKE"
+     },
+     {
+      "on": "Eve",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "nervous"
      }
     ]
    },
@@ -4004,6 +4043,15 @@
     "shots": [
      {
       "cam": "medium",
+      "who": [
+       "santa"
+      ],
+      "face": "bored",
+      "hold": "note"
+     },
+     {
+      "on": "look",
+      "cam": "close",
       "who": [
        "santa"
       ],
@@ -4024,6 +4072,14 @@
       "do": "talk",
       "label": "400",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "four",
+      "cam": "medium",
+      "who": [
+       "santa"
+      ],
+      "face": "angry"
      }
     ]
    },
@@ -4054,6 +4110,15 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "santa"
+      ],
+      "face": "smile",
+      "hold": "cookies"
+     },
+     {
+      "on": "you",
+      "cam": "medium",
       "who": [
        "santa"
       ],
@@ -4091,10 +4156,19 @@
       },
       "label": "ARRESTED",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "morning",
+      "cam": "close",
+      "who": [
+       "cop"
+      ],
+      "face": "cool"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "brag-head",
@@ -4188,6 +4262,26 @@
     "say": "In this town, every time you brag, your head gets bigger.",
     "shots": [
      {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "set": {
+       "uncle": {
+        "head": 3
+       },
+       "me": {
+        "head": 3.2
+       }
+      },
+      "label": "STOP TALKING",
+      "labelColor": "#e14b4b",
+      "frame": 1.9,
+      "instant": true,
+      "place": "home"
+     },
+     {
       "place": "street",
       "cam": "medium",
       "who": [
@@ -4197,10 +4291,14 @@
       "set": {
        "uncle": {
         "head": 1.8
+       },
+       "me": {
+        "head": 1
        }
       },
       "over": 1.0,
-      "label": "BRAGGING"
+      "label": "BRAGGING",
+      "on": "you"
      }
     ]
    },
@@ -4220,6 +4318,15 @@
       },
       "instant": true,
       "hold": "trophy"
+     },
+     {
+      "on": "His",
+      "cam": "close",
+      "who": [
+       "uncle"
+      ],
+      "face": "cool",
+      "hold": "trophy"
      }
     ]
    },
@@ -4238,6 +4345,14 @@
        }
       },
       "instant": true
+     },
+     {
+      "on": "sideways",
+      "cam": "medium",
+      "who": [
+       "uncle"
+      ],
+      "face": "proud"
      }
     ]
    },
@@ -4247,6 +4362,14 @@
      {
       "place": "home",
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "nervous"
+     },
+     {
+      "on": "hard",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -4265,6 +4388,14 @@
        "ink": "#3ddc84"
       },
       "fx": "confetti"
+     },
+     {
+      "on": "level",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -4284,6 +4415,14 @@
       },
       "over": 0.6,
       "frame": 1.4
+     },
+     {
+      "on": "said",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "cool"
      }
     ]
    },
@@ -4304,6 +4443,14 @@
       "over": 0.8,
       "fx": "shake",
       "frame": 1.6
+     },
+     {
+      "on": "nobody",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -4338,6 +4485,14 @@
       ],
       "face": "smirk",
       "do": "talk"
+     },
+     {
+      "on": "actually",
+      "cam": "medium",
+      "who": [
+       "sis"
+      ],
+      "face": "smirk"
      }
     ]
    },
@@ -4356,10 +4511,19 @@
        }
       },
       "over": 0.5
+     },
+     {
+      "on": "Thanks",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "yawn-age",
@@ -4453,6 +4617,21 @@
     "say": "In this town, every time you yawn, you get one year older.",
     "shots": [
      {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "worried",
+      "set": {
+       "me": {
+        "size": 1.3
+       }
+      },
+      "label": "AGE 20",
+      "instant": true,
+      "place": "class"
+     },
+     {
       "place": "class",
       "cam": "medium",
       "who": [
@@ -4460,7 +4639,14 @@
       ],
       "face": "sleep",
       "label": "+1 YEAR",
-      "labelColor": "#f0c419"
+      "labelColor": "#f0c419",
+      "set": {
+       "me": {
+        "size": 1
+       }
+      },
+      "instant": true,
+      "on": "yawn"
      }
     ]
    },
@@ -4469,6 +4655,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "bored"
+     },
+     {
+      "on": "church",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -4486,6 +4680,14 @@
        "bg": "#2b2f3c",
        "ink": "#ffffff"
       }
+     },
+     {
+      "on": "five",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -4518,6 +4720,14 @@
       },
       "over": 0.6,
       "label": "AGE 20"
+     },
+     {
+      "on": "twenty",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "worried"
      }
     ]
    },
@@ -4532,6 +4742,14 @@
       "face": "confused",
       "poof": true,
       "label": "AGE 50"
+     },
+     {
+      "on": "know",
+      "cam": "medium",
+      "who": [
+       "oldme"
+      ],
+      "face": "confused"
      }
     ]
    },
@@ -4546,6 +4764,14 @@
       "face": "dead",
       "label": "AGE 72",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "seventy",
+      "cam": "close",
+      "who": [
+       "oldme"
+      ],
+      "face": "dead"
      }
     ]
    },
@@ -4559,6 +4785,14 @@
       ],
       "face": "mad",
       "do": "shiver"
+     },
+     {
+      "on": "noises",
+      "cam": "medium",
+      "who": [
+       "oldme"
+      ],
+      "face": "mad"
      }
     ]
    },
@@ -4575,6 +4809,15 @@
       "hold": "bag",
       "label": "-10%",
       "labelColor": "#3ddc84"
+     },
+     {
+      "on": "got",
+      "cam": "close",
+      "who": [
+       "oldme"
+      ],
+      "face": "happy",
+      "hold": "bag"
      }
     ]
    },
@@ -4592,7 +4835,8 @@
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "lunch-fights-back",
@@ -4667,13 +4911,23 @@
     "say": "In this town, the school lunch fights back.",
     "shots": [
      {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "shake",
+      "place": "lunch"
+     },
+     {
       "place": "lunch",
       "cam": "insert",
       "thing": {
        "thing": "monster",
        "color": "#8a9a5b"
       },
-      "fx": "shake"
+      "fx": "shake",
+      "on": "school"
      }
     ]
    },
@@ -4708,6 +4962,14 @@
       "face": "worried",
       "label": "RIP 4TH GRADE",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "class",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "worried"
      }
     ]
    },
@@ -4743,6 +5005,15 @@
       ],
       "face": "nervous",
       "hold": "plate"
+     },
+     {
+      "on": "Please",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "nervous",
+      "hold": "plate"
      }
     ]
    },
@@ -4756,6 +5027,14 @@
        "color": "#7a5233"
       },
       "fx": "zoom"
+     },
+     {
+      "on": "went",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -4764,6 +5043,19 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "hold": {
+       "thing": "bottle",
+       "color": "#e14b4b",
+       "text": "KETCHUP"
+      }
+     },
+     {
+      "on": "think",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -4801,6 +5093,14 @@
       "face": "cool",
       "extrasFace": "scared",
       "extrasDo": "scared"
+     },
+     {
+      "on": "beats",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "cool"
      }
     ]
    },
@@ -4820,10 +5120,24 @@
       },
       "label": "BEST FRIEND",
       "labelColor": "#3ddc84"
+     },
+     {
+      "on": "best",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "happy",
+      "hold": {
+       "thing": "food",
+       "color": "#7a5233",
+       "text": "KEVIN"
+      }
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "birthday-roast",
@@ -4922,13 +5236,25 @@
     "say": "In this town, on your birthday, you can say anything you want, and nobody's allowed to get mad.",
     "shots": [
      {
+      "cam": "face",
+      "who": [
+       "sis"
+      ],
+      "face": "cry",
+      "fx": "shake",
+      "label": "ADOPTED?",
+      "labelColor": "#e14b4b",
+      "place": "home"
+     },
+     {
       "place": "home",
       "cam": "insert",
       "thing": {
        "thing": "cake",
        "text": "12"
       },
-      "fx": "confetti"
+      "fx": "confetti",
+      "on": "say"
      }
     ]
    },
@@ -4947,6 +5273,19 @@
        "color": "#c8392f"
       },
       "label": "364 DAYS"
+     },
+     {
+      "on": "down",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "evil",
+      "hold": {
+       "thing": "book",
+       "text": "INSULTS",
+       "color": "#c8392f"
+      }
      }
     ]
    },
@@ -4977,6 +5316,14 @@
       ],
       "face": "shock",
       "fx": "zoom"
+     },
+     {
+      "on": "raccoon",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -4985,6 +5332,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "sad"
+     },
+     {
+      "on": "wet",
+      "cam": "medium",
       "who": [
        "mom"
       ],
@@ -5043,6 +5398,14 @@
       ],
       "face": "evil",
       "do": "talk"
+     },
+     {
+      "on": "question",
+      "cam": "medium",
+      "who": [
+       "sis"
+      ],
+      "face": "evil"
      }
     ]
    },
@@ -5085,7 +5448,8 @@
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "pet-names",
@@ -5178,6 +5542,16 @@
     "say": "In this town, you don't get named by your parents. Your pet picks your name.",
     "shots": [
      {
+      "cam": "face",
+      "who": [
+       "teacher"
+      ],
+      "face": "dead",
+      "label": "MRS. GARBAGE",
+      "labelColor": "#8a8a8a",
+      "place": "class"
+     },
+     {
       "place": "home",
       "cam": "medium",
       "who": [
@@ -5194,7 +5568,8 @@
         ]
        }
       ],
-      "frame": 1.3
+      "frame": 1.3,
+      "on": "named"
      }
     ]
    },
@@ -5209,6 +5584,14 @@
       "face": "proud",
       "label": "PRINCESS BACON",
       "labelColor": "#e85aa8"
+     },
+     {
+      "on": "Princess",
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "proud"
      }
     ]
    },
@@ -5232,6 +5615,14 @@
        }
       ],
       "frame": 1.3
+     },
+     {
+      "on": "the",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "worried"
      }
     ]
    },
@@ -5259,6 +5650,14 @@
        "text": "NAME:\nSHITHEAD",
        "ink": "#2b3a6b"
       }
+     },
+     {
+      "on": "certificate",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -5268,6 +5667,15 @@
      {
       "place": "class",
       "cam": "medium",
+      "who": [
+       "teacher"
+      ],
+      "face": "neutral",
+      "hold": "note"
+     },
+     {
+      "on": "school",
+      "cam": "close",
       "who": [
        "teacher"
       ],
@@ -5308,6 +5716,14 @@
       ],
       "face": "mad",
       "do": "point"
+     },
+     {
+      "on": "young",
+      "cam": "medium",
+      "who": [
+       "teacher"
+      ],
+      "face": "mad"
      }
     ]
    },
@@ -5316,6 +5732,14 @@
     "shots": [
      {
       "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
+     },
+     {
+      "on": "that",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -5334,6 +5758,14 @@
       "face": "dead",
       "label": "MRS. GARBAGE",
       "labelColor": "#8a8a8a"
+     },
+     {
+      "on": "cat",
+      "cam": "medium",
+      "who": [
+       "teacher"
+      ],
+      "face": "dead"
      }
     ]
    },
@@ -5354,7 +5786,8 @@
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "sneeze-dollar",
@@ -5450,6 +5883,16 @@
     "say": "In this town, when someone sneezes, everyone around them has to give them a dollar.",
     "shots": [
      {
+      "cam": "close",
+      "who": [
+       "cop"
+      ],
+      "face": "shock",
+      "fx": "shake",
+      "label": "ACHOO!",
+      "place": "street"
+     },
+     {
       "place": "street",
       "cam": "wide",
       "who": [
@@ -5457,7 +5900,8 @@
       ],
       "face": "happy",
       "fx": "money",
-      "extrasDo": "give"
+      "extrasDo": "give",
+      "on": "around"
      }
     ]
    },
@@ -5481,6 +5925,14 @@
        }
       ],
       "label": "ALLERGIES"
+     },
+     {
+      "on": "allergies",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "cool"
      }
     ]
    },
@@ -5489,6 +5941,19 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "evil",
+      "hold": {
+       "thing": "bag",
+       "text": "PEPPER",
+       "color": "#4a4a4a"
+      }
+     },
+     {
+      "on": "giant",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -5512,6 +5977,14 @@
       "face": "shock",
       "fx": "shake",
       "label": "ACHOO!"
+     },
+     {
+      "on": "took",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -5543,6 +6016,15 @@
       "hold": "moneypile",
       "label": "$2,000",
       "labelColor": "#3ddc84"
+     },
+     {
+      "on": "and",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cool",
+      "hold": "moneypile"
      }
     ]
    },
@@ -5593,6 +6075,14 @@
       "extrasFace": "evil",
       "label": "-$2,000",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "give",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "cry"
      }
     ]
    },
@@ -5610,10 +6100,24 @@
        "text": "PEPPER",
        "color": "#4a4a4a"
       }
+     },
+     {
+      "on": "with",
+      "cam": "medium",
+      "who": [
+       "cop"
+      ],
+      "face": "smirk",
+      "hold": {
+       "thing": "bag",
+       "text": "PEPPER",
+       "color": "#4a4a4a"
+      }
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "adult-bedtime",
@@ -5704,6 +6208,18 @@
     "say": "In this town, adults have a bedtime. Kids stay up as late as they want.",
     "shots": [
      {
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "shock",
+      "hold": "phone",
+      "fx": "flash",
+      "label": "BUSTED",
+      "labelColor": "#e14b4b",
+      "place": "room"
+     },
+     {
       "place": "living",
       "cam": "medium",
       "who": [
@@ -5712,7 +6228,8 @@
       "face": "cool",
       "hold": "pizza",
       "label": "3:00 AM",
-      "labelColor": "#3ddc84"
+      "labelColor": "#3ddc84",
+      "on": "Kids"
      }
     ]
    },
@@ -5729,6 +6246,14 @@
       "do": "stomp",
       "label": "7:30 PM",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "fights",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "cry"
      }
     ]
    },
@@ -5737,6 +6262,15 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "nervous",
+      "hold": "phone"
+     },
+     {
+      "on": "email",
+      "cam": "medium",
       "who": [
        "dad"
       ],
@@ -5768,6 +6302,14 @@
       ],
       "face": "worried",
       "do": "peek"
+     },
+     {
+      "on": "from",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "worried"
      }
     ]
    },
@@ -5786,6 +6328,18 @@
        "text": "TAXES"
       },
       "fx": "flash"
+     },
+     {
+      "on": "with",
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "shock",
+      "hold": {
+       "thing": "note",
+       "text": "TAXES"
+      }
      }
     ]
    },
@@ -5799,6 +6353,14 @@
       ],
       "face": "mad",
       "do": "point"
+     },
+     {
+      "on": "night",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "mad"
      }
     ]
    },
@@ -5827,6 +6389,15 @@
       "fx": "flash",
       "label": "BUSTED",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "there",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "shock",
+      "hold": "phone"
      }
     ]
    },
@@ -5855,7 +6426,8 @@
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "pizza-president",
@@ -5959,10 +6531,22 @@
     "say": "In this town, whoever eats the last slice of pizza becomes the president. Of the whole country.",
     "shots": [
      {
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "evil",
+      "do": "sit",
+      "label": "PRESIDENT DAD",
+      "labelColor": "#e14b4b",
+      "place": "office"
+     },
+     {
       "place": "home",
       "cam": "insert",
       "thing": "pizza",
-      "fx": "zoom"
+      "fx": "zoom",
+      "on": "slice"
      }
     ]
    },
@@ -5981,6 +6565,14 @@
        "dad": "nervous",
        "sis": "nervous"
       }
+     },
+     {
+      "on": "Pizza",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "nervous"
      }
     ]
    },
@@ -5995,6 +6587,14 @@
       "face": "worried",
       "label": "1 SLICE",
       "labelColor": "#f0c419"
+     },
+     {
+      "on": "pizza",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "worried"
      }
     ]
    },
@@ -6015,6 +6615,14 @@
     "shots": [
      {
       "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "determined"
+     },
+     {
+      "on": "And",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -6057,6 +6665,14 @@
       "do": "sit",
       "label": "PRESIDENT",
       "labelColor": "#f0c419"
+     },
+     {
+      "on": "meeting",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "confused"
      }
     ]
    },
@@ -6072,6 +6688,14 @@
       "do": "point",
       "label": "NO HOMEWORK",
       "labelColor": "#3ddc84"
+     },
+     {
+      "on": "Second",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cool"
      }
     ]
    },
@@ -6080,6 +6704,15 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "sis"
+      ],
+      "face": "evil",
+      "hold": "pizza"
+     },
+     {
+      "on": "left",
+      "cam": "medium",
       "who": [
        "sis"
       ],
@@ -6111,7 +6744,8 @@
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "sunday-swap",
@@ -6188,6 +6822,24 @@
     "say": "In this town, every Sunday, kids and parents switch places.",
     "shots": [
      {
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "angry",
+      "set": {
+       "me": {
+        "size": 1.4
+       },
+       "mom": {
+        "size": 0.6
+       }
+      },
+      "instant": true,
+      "do": "stomp",
+      "place": "home"
+     },
+     {
       "place": "home",
       "cam": "two",
       "who": [
@@ -6207,7 +6859,8 @@
        }
       },
       "over": 1.0,
-      "label": "SUNDAY"
+      "label": "SUNDAY",
+      "on": "Sunday"
      }
     ]
    },
@@ -6227,6 +6880,14 @@
       },
       "instant": true,
       "do": "stomp"
+     },
+     {
+      "on": "And",
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "angry"
      }
     ]
    },
@@ -6264,6 +6925,19 @@
        }
       },
       "instant": true,
+      "hold": {
+       "thing": "bag",
+       "text": "CANDY",
+       "color": "#e85aa8"
+      }
+     },
+     {
+      "on": "can",
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "cute",
       "hold": {
        "thing": "bag",
        "text": "CANDY",
@@ -6316,6 +6990,14 @@
       ],
       "face": "mad",
       "do": "point"
+     },
+     {
+      "on": "counting",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "mad"
      }
     ]
    },
@@ -6324,6 +7006,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "evil"
+     },
+     {
+      "on": "she",
+      "cam": "medium",
       "who": [
        "mom"
       ],
@@ -6342,6 +7032,14 @@
       "face": "scared",
       "label": "DAD",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "And",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "scared"
      }
     ]
    },
@@ -6357,7 +7055,8 @@
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "text-slap",
@@ -6445,6 +7144,22 @@
     "say": "In this town, every time you get a text, an invisible hand slaps you in the face.",
     "shots": [
      {
+      "cam": "face",
+      "who": [
+       "sis"
+      ],
+      "face": "cry",
+      "set": {
+       "sis": {
+        "red": 0
+       }
+      },
+      "label": "HEALED",
+      "labelColor": "#3ddc84",
+      "instant": true,
+      "place": "home"
+     },
+     {
       "place": "home",
       "cam": "face",
       "who": [
@@ -6454,7 +7169,14 @@
       "fx": "shake",
       "hold": "phone",
       "label": "*SLAP*",
-      "labelColor": "#e14b4b"
+      "labelColor": "#e14b4b",
+      "set": {
+       "sis": {
+        "red": 0
+       }
+      },
+      "instant": true,
+      "on": "text"
      }
     ]
    },
@@ -6463,6 +7185,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "bored"
+     },
+     {
+      "on": "hips",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -6482,6 +7212,15 @@
       "hold": "phone",
       "label": "400 CHATS",
       "labelColor": "#f0c419"
+     },
+     {
+      "on": "four",
+      "cam": "close",
+      "who": [
+       "sis"
+      ],
+      "face": "cool",
+      "hold": "phone"
      }
     ]
    },
@@ -6501,6 +7240,14 @@
        }
       },
       "instant": true
+     },
+     {
+      "on": "She",
+      "cam": "medium",
+      "who": [
+       "sis"
+      ],
+      "face": "dead"
      }
     ]
    },
@@ -6514,6 +7261,14 @@
        "text": "1,000"
       },
       "fx": "zoom"
+     },
+     {
+      "on": "got",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -6530,6 +7285,14 @@
       "fx": "shake",
       "label": "x1000",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "around",
+      "cam": "close",
+      "who": [
+       "sis"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -6561,6 +7324,14 @@
        }
       },
       "instant": true
+     },
+     {
+      "on": "Mom",
+      "cam": "medium",
+      "who": [
+       "sis"
+      ],
+      "face": "cry"
      }
     ]
    },
@@ -6600,10 +7371,19 @@
       "over": 1.0,
       "label": "HEALED",
       "labelColor": "#3ddc84"
+     },
+     {
+      "on": "But",
+      "cam": "medium",
+      "who": [
+       "sis"
+      ],
+      "face": "cry"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "mayor-weather",
@@ -6702,13 +7482,25 @@
     "shots": [
      {
       "place": "street",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "fx": "rain",
+      "label": "-20\u00b0F",
+      "labelColor": "#7fd1c8"
+     },
+     {
+      "place": "street",
       "cam": "medium",
       "who": [
        "mayor"
       ],
       "face": "happy",
       "label": "SUNNY",
-      "labelColor": "#f0c419"
+      "labelColor": "#f0c419",
+      "on": "weather"
      }
     ]
    },
@@ -6724,6 +7516,14 @@
       "fx": "wind",
       "label": "TORNADO",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "sunny",
+      "cam": "medium",
+      "who": [
+       "mayor"
+      ],
+      "face": "angry"
      }
     ]
    },
@@ -6738,6 +7538,14 @@
       "face": "cry",
       "fx": "rain",
       "mood": "fog"
+     },
+     {
+      "on": "has",
+      "cam": "close",
+      "who": [
+       "mayor"
+      ],
+      "face": "cry"
      }
     ]
    },
@@ -6753,6 +7561,14 @@
       "fx": "rain",
       "label": "21 DAYS",
       "labelColor": "#7fd1c8"
+     },
+     {
+      "on": "swim",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
      }
     ]
    },
@@ -6766,6 +7582,14 @@
        "text": "MAYOR, 58"
       },
       "fx": "hearts"
+     },
+     {
+      "on": "Likes",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -6783,6 +7607,14 @@
        "mayor": "nervous",
        "lady": "smile"
       }
+     },
+     {
+      "on": "They",
+      "cam": "close",
+      "who": [
+       "mayor"
+      ],
+      "face": "nervous"
      }
     ]
    },
@@ -6798,6 +7630,14 @@
       "fx": "hearts",
       "label": "SUNNY",
       "labelColor": "#f0c419"
+     },
+     {
+      "on": "Birds",
+      "cam": "medium",
+      "who": [
+       "mayor"
+      ],
+      "face": "love"
      }
     ]
    },
@@ -6811,6 +7651,14 @@
       ],
       "face": "nervous",
       "do": "talk"
+     },
+     {
+      "on": "you",
+      "cam": "medium",
+      "who": [
+       "lady"
+      ],
+      "face": "nervous"
      }
     ]
    },
@@ -6825,6 +7673,14 @@
       "face": "evil",
       "mood": "red",
       "fx": "shake"
+     },
+     {
+      "on": "word",
+      "cam": "medium",
+      "who": [
+       "mayor"
+      ],
+      "face": "evil"
      }
     ]
    },
@@ -6841,10 +7697,19 @@
       "fx": "rain",
       "label": "-20\u00b0F",
       "labelColor": "#7fd1c8"
+     },
+     {
+      "on": "month",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "funeral-laugh",
@@ -6931,13 +7796,25 @@
     "say": "In this town, if you laugh at a funeral, you switch places with the dead guy.",
     "shots": [
      {
+      "cam": "close",
+      "who": [
+       "uncle"
+      ],
+      "face": "shock",
+      "fx": "shake",
+      "label": "PFFFFT",
+      "labelColor": "#f0c419",
+      "place": "hall"
+     },
+     {
       "place": "hall",
       "cam": "wide",
       "who": [
        "me"
       ],
       "face": "sad",
-      "extrasFace": "sad"
+      "extrasFace": "sad",
+      "on": "funeral"
      }
     ]
    },
@@ -6946,6 +7823,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "worried"
+     },
+     {
+      "on": "here",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -6965,6 +7850,14 @@
       "do": "sleep",
       "label": "RIP",
       "labelColor": "#8a8a8a"
+     },
+     {
+      "on": "funeral",
+      "cam": "close",
+      "who": [
+       "grandpa"
+      ],
+      "face": "dead"
      }
     ]
    },
@@ -6978,6 +7871,14 @@
       ],
       "face": "sad",
       "do": "talk"
+     },
+     {
+      "on": "stood",
+      "cam": "close",
+      "who": [
+       "uncle"
+      ],
+      "face": "sad"
      }
     ]
    },
@@ -6993,6 +7894,14 @@
       "fx": "shake",
       "label": "PFFFFT",
       "labelColor": "#f0c419"
+     },
+     {
+      "on": "And",
+      "cam": "medium",
+      "who": [
+       "uncle"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -7006,6 +7915,14 @@
       ],
       "face": "nervous",
       "do": "shiver"
+     },
+     {
+      "on": "thought",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "nervous"
      }
     ]
    },
@@ -7047,6 +7964,14 @@
       "face": "grin",
       "poof": true,
       "do": "cheer"
+     },
+     {
+      "on": "said",
+      "cam": "close",
+      "who": [
+       "grandpa"
+      ],
+      "face": "grin"
      }
     ]
    },
@@ -7074,7 +7999,8 @@
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "random-power",
@@ -7180,6 +8106,21 @@
     "say": "In this town, on your tenth birthday, you get a superpower.",
     "shots": [
      {
+      "cam": "low",
+      "who": [
+       "sis"
+      ],
+      "face": "proud",
+      "set": {
+       "sis": {
+        "float": 1.5
+       }
+      },
+      "instant": true,
+      "do": "float",
+      "place": "school"
+     },
+     {
       "place": "school",
       "cam": "medium",
       "who": [
@@ -7193,7 +8134,8 @@
       },
       "over": 1.0,
       "do": "float",
-      "follow": true
+      "follow": true,
+      "on": "tenth"
      }
     ]
    },
@@ -7213,6 +8155,14 @@
       },
       "instant": true,
       "do": "float"
+     },
+     {
+      "on": "invisible",
+      "cam": "close",
+      "who": [
+       "sis"
+      ],
+      "face": "proud"
      }
     ]
    },
@@ -7226,6 +8176,14 @@
       ],
       "face": "happy",
       "fx": "confetti"
+     },
+     {
+      "on": "power",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "happy"
      }
     ]
    },
@@ -7240,6 +8198,14 @@
       "face": "dead",
       "label": "PEE POWER",
       "labelColor": "#f0c419"
+     },
+     {
+      "on": "pee",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
      }
     ]
    },
@@ -7254,6 +8220,14 @@
       "face": "evil",
       "do": "stomp",
       "fx": "shake"
+     },
+     {
+      "on": "school",
+      "cam": "close",
+      "who": [
+       "bully"
+      ],
+      "face": "evil"
      }
     ]
    },
@@ -7267,6 +8241,14 @@
       ],
       "face": "determined",
       "fx": "zoom"
+     },
+     {
+      "on": "eyes",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "determined"
      }
     ]
    },
@@ -7304,6 +8286,15 @@
       ],
       "face": "neutral",
       "hold": "note"
+     },
+     {
+      "on": "final",
+      "cam": "medium",
+      "who": [
+       "teacher"
+      ],
+      "face": "neutral",
+      "hold": "note"
      }
     ]
    },
@@ -7319,6 +8310,14 @@
       "do": "run",
       "label": "45 MIN",
       "labelColor": "#f0c419"
+     },
+     {
+      "on": "left",
+      "cam": "medium",
+      "who": [
+       "teacher"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -7334,10 +8333,19 @@
       "extrasDo": "cheer",
       "label": "A+",
       "labelColor": "#3ddc84"
+     },
+     {
+      "on": "superpower",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "cool"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "grounded-forever",
@@ -7423,6 +8431,26 @@
     "say": "In this town, when you get grounded, you sink into the ground. One foot for every week.",
     "shots": [
      {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "set": {
+       "sis": {
+        "float": -0.6
+       },
+       "me": {
+        "float": -1.2
+       }
+      },
+      "fx": "shake",
+      "label": "4 WEEKS",
+      "labelColor": "#e14b4b",
+      "instant": true,
+      "place": "home"
+     },
+     {
       "place": "home",
       "cam": "medium",
       "who": [
@@ -7432,10 +8460,14 @@
       "set": {
        "sis": {
         "float": -0.6
+       },
+       "me": {
+        "float": 0
        }
       },
       "over": 1.0,
-      "label": "1 WEEK"
+      "label": "1 WEEK",
+      "on": "sink"
      }
     ]
    },
@@ -7450,6 +8482,14 @@
       "face": "worried",
       "label": "52 FEET",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "can",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "worried"
      }
     ]
    },
@@ -7476,6 +8516,14 @@
        "me"
       ],
       "face": "proud"
+     },
+     {
+      "on": "gum",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "proud"
      }
     ]
    },
@@ -7489,6 +8537,14 @@
       ],
       "face": "shock",
       "fx": "zoom"
+     },
+     {
+      "on": "fell",
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -7521,6 +8577,14 @@
        }
       },
       "over": 0.8
+     },
+     {
+      "on": "said",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
      }
     ]
    },
@@ -7542,6 +8606,14 @@
       "fx": "shake",
       "label": "4 WEEKS",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "this",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "scared"
      }
     ]
    },
@@ -7560,6 +8632,14 @@
        }
       },
       "instant": true
+     },
+     {
+      "on": "downstairs",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
      }
     ]
    },
@@ -7575,10 +8655,20 @@
       "hold": "phone",
       "label": "WIFI",
       "labelColor": "#3ddc84"
+     },
+     {
+      "on": "cousin",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "happy",
+      "hold": "phone"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "honest-hour",
@@ -7677,13 +8767,29 @@
     "say": "In this town, from six to seven every night, everyone has to tell the truth. No matter what.",
     "shots": [
      {
+      "cam": "wide",
+      "who": [
+       "mom",
+       "dad",
+       "sis"
+      ],
+      "face": {
+       "mom": "dead",
+       "dad": "dead",
+       "sis": "dead"
+      },
+      "label": "7:00",
+      "place": "home"
+     },
+     {
       "place": "home",
       "cam": "sign",
       "sign": "HONEST HOUR\n6:00 - 7:00",
       "signStyle": {
        "bg": "#e14b4b",
        "ink": "#ffffff"
-      }
+      },
+      "on": "night"
      }
     ]
    },
@@ -7702,6 +8808,14 @@
        "dad": "nervous",
        "sis": "nervous"
       }
+     },
+     {
+      "on": "hour",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "nervous"
      }
     ]
    },
@@ -7750,6 +8864,14 @@
       "face": "scared",
       "label": "THE CAR",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "last",
+      "cam": "medium",
+      "who": [
+       "sis"
+      ],
+      "face": "scared"
      }
     ]
    },
@@ -7763,6 +8885,14 @@
       ],
       "face": "nervous",
       "label": "THE DOG"
+     },
+     {
+      "on": "kid",
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "nervous"
      }
     ]
    },
@@ -7777,6 +8907,14 @@
       "face": "nervous",
       "label": "6:58",
       "labelColor": "#f0c419"
+     },
+     {
+      "on": "mouth",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "nervous"
      }
     ]
    },
@@ -7802,6 +8940,14 @@
       ],
       "face": "shock",
       "fx": "flash"
+     },
+     {
+      "on": "eating",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -7821,10 +8967,19 @@
        "sis": "dead"
       },
       "label": "7:00"
+     },
+     {
+      "on": "dog",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "dead"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "homework-monster",
@@ -7917,13 +9072,24 @@
     "say": "In this town, if you don't do your homework, it comes to life and hunts you down.",
     "shots": [
      {
+      "cam": "close",
+      "who": [
+       "teacher"
+      ],
+      "face": "evil",
+      "label": "100 PAGES",
+      "labelColor": "#e14b4b",
+      "place": "class"
+     },
+     {
       "place": "room",
       "cam": "insert",
       "thing": {
        "thing": "monster",
        "color": "#ffffff"
       },
-      "fx": "shake"
+      "fx": "shake",
+      "on": "homework"
      }
     ]
    },
@@ -7937,6 +9103,14 @@
       ],
       "face": "smile",
       "label": "1 WORKSHEET"
+     },
+     {
+      "on": "Kind",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "smile"
      }
     ]
    },
@@ -7964,6 +9138,14 @@
       ],
       "face": "scared",
       "do": "shiver"
+     },
+     {
+      "on": "rustling",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "scared"
      }
     ]
    },
@@ -7979,6 +9161,14 @@
       "fx": "zoom",
       "label": "92 WORKSHEETS",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "into",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -7992,6 +9182,14 @@
       ],
       "face": "cry",
       "fx": "shake"
+     },
+     {
+      "on": "fucking",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cry"
      }
     ]
    },
@@ -8000,6 +9198,18 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "hold": {
+       "thing": "book",
+       "text": "MATH"
+      }
+     },
+     {
+      "on": "grabbed",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -8025,6 +9235,18 @@
        "text": "MATH"
       },
       "label": "6:00 AM"
+     },
+     {
+      "on": "smaller",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "hold": {
+       "thing": "book",
+       "text": "MATH"
+      }
      }
     ]
    },
@@ -8034,6 +9256,15 @@
      {
       "place": "class",
       "cam": "close",
+      "who": [
+       "teacher"
+      ],
+      "face": "cry",
+      "hold": "note"
+     },
+     {
+      "on": "every",
+      "cam": "medium",
       "who": [
        "teacher"
       ],
@@ -8064,7 +9295,8 @@
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "compliment-tax",
@@ -8167,6 +9399,17 @@
     "say": "In this town, compliments cost five dollars each. The government takes it right out of your pocket.",
     "shots": [
      {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "money",
+      "label": "-$5",
+      "labelColor": "#e14b4b",
+      "place": "park"
+     },
+     {
       "place": "park",
       "cam": "medium",
       "who": [
@@ -8175,7 +9418,8 @@
       "face": "worried",
       "fx": "money",
       "label": "-$5",
-      "labelColor": "#e14b4b"
+      "labelColor": "#e14b4b",
+      "on": "The"
      }
     ]
    },
@@ -8206,6 +9450,14 @@
        "girl": "smile"
       },
       "label": "$11"
+     },
+     {
+      "on": "Lily",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "nervous"
      }
     ]
    },
@@ -8219,6 +9471,14 @@
       ],
       "face": "cute",
       "do": "talk"
+     },
+     {
+      "on": "said",
+      "cam": "medium",
+      "who": [
+       "girl"
+      ],
+      "face": "cute"
      }
     ]
    },
@@ -8257,6 +9517,14 @@
       "fx": "money",
       "label": "$1",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "your",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "love"
      }
     ]
    },
@@ -8290,6 +9558,14 @@
       ],
       "face": "angry",
       "do": "walk"
+     },
+     {
+      "on": "broke",
+      "cam": "medium",
+      "who": [
+       "girl"
+      ],
+      "face": "angry"
      }
     ]
    },
@@ -8299,6 +9575,14 @@
      {
       "place": "home",
       "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "proud"
+     },
+     {
+      "on": "anything",
+      "cam": "medium",
       "who": [
        "dad"
       ],
@@ -8317,10 +9601,19 @@
       "face": "cool",
       "label": "$40,000",
       "labelColor": "#3ddc84"
+     },
+     {
+      "on": "never",
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "cool"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "pet-swap-dad",
@@ -8405,6 +9698,16 @@
     "say": "In this town, if you complain about your parents out loud, they turn into a pet.",
     "shots": [
      {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "label": "TRAPPED",
+      "labelColor": "#e14b4b",
+      "place": "home"
+     },
+     {
       "place": "home",
       "cam": "medium",
       "who": [
@@ -8412,7 +9715,8 @@
       ],
       "face": "smile",
       "label": "CAREFUL",
-      "labelColor": "#e14b4b"
+      "labelColor": "#e14b4b",
+      "on": "your"
      }
     ]
    },
@@ -8421,6 +9725,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "bored"
+     },
+     {
+      "on": "parrot",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -8440,6 +9752,14 @@
       "do": "point",
       "label": "100\u00b0F",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "lawn",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "smirk"
      }
     ]
    },
@@ -8448,6 +9768,14 @@
     "shots": [
      {
       "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
+     },
+     {
+      "on": "Dad",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -8478,6 +9806,15 @@
       ],
       "face": "cool",
       "hold": "pizza"
+     },
+     {
+      "on": "chores",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cool",
+      "hold": "pizza"
      }
     ]
    },
@@ -8486,6 +9823,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "confused"
+     },
+     {
+      "on": "said",
+      "cam": "medium",
       "who": [
        "mom"
       ],
@@ -8503,6 +9848,14 @@
       ],
       "face": "shock",
       "fx": "zoom"
+     },
+     {
+      "on": "stared",
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -8529,10 +9882,19 @@
       "face": "dead",
       "label": "TRAPPED",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "and",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "cop-kid",
@@ -8647,6 +10009,16 @@
     "say": "In this town, the youngest person in the room is always in charge.",
     "shots": [
      {
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "shock",
+      "label": "NEW CEO",
+      "labelColor": "#e14b4b",
+      "place": "station"
+     },
+     {
       "place": "station",
       "cam": "medium",
       "who": [
@@ -8654,7 +10026,8 @@
       ],
       "face": "proud",
       "label": "CHIEF",
-      "labelColor": "#f0c419"
+      "labelColor": "#f0c419",
+      "on": "person"
      }
     ]
    },
@@ -8674,6 +10047,14 @@
       "acts": {
        "baby": "point"
       }
+     },
+     {
+      "on": "arrests",
+      "cam": "close",
+      "who": [
+       "baby"
+      ],
+      "face": "angry"
      }
     ]
    },
@@ -8688,6 +10069,14 @@
       "face": "sleep",
       "label": "NAP TIME",
       "labelColor": "#7fd1c8"
+     },
+     {
+      "on": "nap",
+      "cam": "medium",
+      "who": [
+       "cop"
+      ],
+      "face": "sleep"
      }
     ]
    },
@@ -8702,6 +10091,14 @@
       "face": "cool",
       "do": "sit",
       "label": "CEO"
+     },
+     {
+      "on": "office",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cool"
      }
     ]
    },
@@ -8737,6 +10134,15 @@
       "face": "happy",
       "hold": "pizza",
       "fx": "confetti"
+     },
+     {
+      "on": "Every",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "happy",
+      "hold": "pizza"
      }
     ]
    },
@@ -8764,6 +10170,14 @@
       "face": "shock",
       "label": "NEW CEO",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "old",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -8781,6 +10195,14 @@
        "me": "dead"
       },
       "extrasFace": "sleep"
+     },
+     {
+      "on": "asleep",
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "dead"
      }
     ]
    },
@@ -8793,10 +10215,19 @@
        "me"
       ],
       "face": "dead"
+     },
+     {
+      "on": "who",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "echo-town",
@@ -8903,6 +10334,19 @@
     "say": "In this town, whatever you say, the next person you see repeats it out loud.",
     "shots": [
      {
+      "cam": "two",
+      "who": [
+       "principal",
+       "teacher"
+      ],
+      "face": {
+       "principal": "scared",
+       "teacher": "angry"
+      },
+      "fx": "shake",
+      "place": "school"
+     },
+     {
       "place": "school",
       "cam": "two",
       "who": [
@@ -8912,7 +10356,8 @@
       "face": {
        "bro": "shock",
        "me": "nervous"
-      }
+      },
+      "on": "next"
      }
     ]
    },
@@ -8921,6 +10366,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "worried"
+     },
+     {
+      "on": "careful",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -8938,6 +10391,14 @@
       ],
       "face": "smirk",
       "do": "talk"
+     },
+     {
+      "on": "Mrs",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "smirk"
      }
     ]
    },
@@ -8951,6 +10412,14 @@
       ],
       "face": "neutral",
       "do": "walk"
+     },
+     {
+      "on": "saw",
+      "cam": "close",
+      "who": [
+       "teacher"
+      ],
+      "face": "neutral"
      }
     ]
    },
@@ -8985,6 +10454,14 @@
       ],
       "face": "scared",
       "do": "run"
+     },
+     {
+      "on": "and",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "scared"
      }
     ]
    },
@@ -9011,6 +10488,14 @@
       ],
       "face": "shock",
       "do": "talk"
+     },
+     {
+      "on": "said",
+      "cam": "medium",
+      "who": [
+       "principal"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -9028,6 +10513,14 @@
        "teacher": "angry"
       },
       "fx": "shake"
+     },
+     {
+      "on": "Because",
+      "cam": "close",
+      "who": [
+       "principal"
+      ],
+      "face": "scared"
      }
     ]
    },
@@ -9042,10 +10535,19 @@
       "face": "cool",
       "label": "HALL MONITOR",
       "labelColor": "#3ddc84"
+     },
+     {
+      "on": "monitor",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cool"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "height-swap",
@@ -9121,6 +10623,28 @@
     "say": "In this town, at midnight, kids and their parents swap heights.",
     "shots": [
      {
+      "cam": "two",
+      "who": [
+       "dad",
+       "me"
+      ],
+      "face": {
+       "dad": "shock",
+       "me": "laugh"
+      },
+      "set": {
+       "me": {
+        "size": 1.9
+       },
+       "dad": {
+        "size": 0.55
+       }
+      },
+      "fx": "shake",
+      "instant": true,
+      "place": "home"
+     },
+     {
       "place": "home",
       "cam": "two",
       "who": [
@@ -9131,7 +10655,17 @@
        "dad": "smile",
        "me": "smile"
       },
-      "label": "11:59 PM"
+      "label": "11:59 PM",
+      "set": {
+       "me": {
+        "size": 1
+       },
+       "dad": {
+        "size": 1
+       }
+      },
+      "instant": true,
+      "on": "kids"
      }
     ]
    },
@@ -9190,6 +10724,14 @@
       },
       "instant": true,
       "do": "jump"
+     },
+     {
+      "on": "fridge",
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "angry"
      }
     ]
    },
@@ -9242,6 +10784,15 @@
       "instant": true,
       "do": "sit",
       "hold": "cup"
+     },
+     {
+      "on": "kids",
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "dead",
+      "hold": "cup"
      }
     ]
    },
@@ -9270,6 +10821,14 @@
         ]
        }
       ]
+     },
+     {
+      "on": "twelve",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "scared"
      }
     ]
    },
@@ -9290,6 +10849,14 @@
       "instant": true,
       "label": "SORRY RON",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "and",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "nervous"
      }
     ]
    },
@@ -9308,6 +10875,14 @@
        }
       },
       "instant": true
+     },
+     {
+      "on": "over",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "scared"
      }
     ]
    },
@@ -9326,10 +10901,19 @@
        }
       },
       "instant": true
+     },
+     {
+      "on": "wow",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "confused"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "glow-lie",
@@ -9419,6 +11003,17 @@
     "say": "In this town, every time you tell a lie, you start to glow.",
     "shots": [
      {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "flash",
+      "label": "10,000 WATTS",
+      "labelColor": "#f0c419",
+      "place": "home"
+     },
+     {
       "place": "street",
       "cam": "medium",
       "who": [
@@ -9427,7 +11022,8 @@
       "face": "nervous",
       "fx": "flash",
       "label": "LIAR",
-      "labelColor": "#f0c419"
+      "labelColor": "#f0c419",
+      "on": "tell"
      }
     ]
    },
@@ -9436,6 +11032,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "bored"
+     },
+     {
+      "on": "use",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -9454,6 +11058,14 @@
       ],
       "face": "smirk",
       "fx": "flash"
+     },
+     {
+      "on": "Like",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "smirk"
      }
     ]
    },
@@ -9503,6 +11115,14 @@
       "fx": "flash",
       "label": "10,000 WATTS",
       "labelColor": "#f0c419"
+     },
+     {
+      "on": "was",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -9520,6 +11140,14 @@
        "dad": "scared"
       },
       "mood": "night"
+     },
+     {
+      "on": "The",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "scared"
      }
     ]
    },
@@ -9533,6 +11161,14 @@
       ],
       "face": "proud",
       "fx": "flash"
+     },
+     {
+      "on": "only",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "proud"
      }
     ]
    },
@@ -9546,6 +11182,14 @@
       ],
       "face": "determined",
       "do": "point"
+     },
+     {
+      "on": "need",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "determined"
      }
     ]
    },
@@ -9561,10 +11205,19 @@
       "fx": "flash",
       "label": "HERO",
       "labelColor": "#3ddc84"
+     },
+     {
+      "on": "power",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cool"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "dad-jokes-law",
@@ -9868,13 +11521,23 @@
     "say": "In this town, if you treat your shadow badly, it can quit and work for someone else.",
     "shots": [
      {
+      "cam": "face",
+      "who": [
+       "bro"
+      ],
+      "face": "shock",
+      "fx": "zoom",
+      "place": "school"
+     },
+     {
       "place": "street",
       "cam": "medium",
       "who": [
        "me"
       ],
       "face": "smile",
-      "label": "MY SHADOW"
+      "label": "MY SHADOW",
+      "on": "badly"
      }
     ]
    },
@@ -9883,6 +11546,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "worried"
+     },
+     {
+      "on": "even",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -9900,6 +11571,14 @@
       ],
       "face": "smirk",
       "do": "stomp"
+     },
+     {
+      "on": "every",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "smirk"
      }
     ]
    },
@@ -9913,6 +11592,14 @@
        "text": "I QUIT\n- SHADOW",
        "ink": "#1b1b1b"
       }
+     },
+     {
+      "on": "letter",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -9921,6 +11608,14 @@
     "shots": [
      {
       "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
+     },
+     {
+      "on": "quit",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -9940,6 +11635,14 @@
       "face": "cool",
       "label": "BRAYDEN",
       "labelColor": "#f0c419"
+     },
+     {
+      "on": "popular",
+      "cam": "close",
+      "who": [
+       "bro"
+      ],
+      "face": "cool"
      }
     ]
    },
@@ -9953,6 +11656,14 @@
       ],
       "face": "smirk",
       "extrasFace": "love"
+     },
+     {
+      "on": "fucking",
+      "cam": "close",
+      "who": [
+       "bro"
+      ],
+      "face": "smirk"
      }
     ]
    },
@@ -9967,6 +11678,14 @@
       "face": "sad",
       "label": "NO SHADOW",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "People",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "sad"
      }
     ]
    },
@@ -9983,6 +11702,14 @@
        "me": "cry",
        "bro": "smirk"
       }
+     },
+     {
+      "on": "said",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "cry"
      }
     ]
    },
@@ -10007,7 +11734,8 @@
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "loud-quiet",
@@ -10080,6 +11808,25 @@
     "say": "In this town, the louder you talk, the smaller you get.",
     "shots": [
      {
+      "cam": "two",
+      "who": [
+       "mom",
+       "me"
+      ],
+      "face": {
+       "mom": "angry",
+       "me": "shock"
+      },
+      "set": {
+       "mom": {
+        "size": 0.3
+       }
+      },
+      "fx": "shake",
+      "instant": true,
+      "place": "home"
+     },
+     {
       "place": "home",
       "cam": "two",
       "who": [
@@ -10095,7 +11842,8 @@
         "size": 0.7
        }
       },
-      "over": 1.0
+      "over": 1.0,
+      "on": "louder"
      }
     ]
    },
@@ -10104,6 +11852,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "bored"
+     },
+     {
+      "on": "Concerts",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -10136,6 +11892,14 @@
        "ink": "#e14b4b"
       },
       "fx": "zoom"
+     },
+     {
+      "on": "sock",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -10159,6 +11923,14 @@
       },
       "over": 1.0,
       "fx": "shake"
+     },
+     {
+      "on": "the",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "angry"
      }
     ]
    },
@@ -10181,6 +11953,14 @@
        }
       },
       "over": 1.0
+     },
+     {
+      "on": "Clean",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "mad"
      }
     ]
    },
@@ -10194,6 +11974,14 @@
       ],
       "face": "confused",
       "label": "HAMSTER MOM"
+     },
+     {
+      "on": "wear",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "confused"
      }
     ]
    },
@@ -10206,6 +11994,14 @@
        "thing": "ball",
        "color": "#7fd1c8"
       }
+     },
+     {
+      "on": "ball",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -10220,6 +12016,14 @@
       "face": "worried",
       "label": "ANT MOM",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "dog",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "worried"
      }
     ]
    },
@@ -10232,10 +12036,19 @@
        "me"
       ],
       "face": "happy"
+     },
+     {
+      "on": "hear",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "happy"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "wish-coupon",
@@ -10322,13 +12135,22 @@
     "say": "In this town, on your thirteenth birthday, you get one wish. Anything you want.",
     "shots": [
      {
+      "cam": "close",
+      "who": [
+       "bro"
+      ],
+      "face": "shock",
+      "place": "home"
+     },
+     {
       "place": "home",
       "cam": "insert",
       "thing": {
        "thing": "cake",
        "text": "13"
       },
-      "fx": "confetti"
+      "fx": "confetti",
+      "on": "birthday"
      }
     ]
    },
@@ -10337,6 +12159,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "smile"
+     },
+     {
+      "on": "superpowers",
+      "cam": "medium",
       "who": [
        "mom"
       ],
@@ -10362,6 +12192,23 @@
         ]
        }
       ]
+     },
+     {
+      "on": "got",
+      "cam": "medium",
+      "who": [
+       "bro"
+      ],
+      "face": "love",
+      "has": [
+       {
+        "thing": "candle",
+        "at": [
+         0.7,
+         0.6
+        ]
+       }
+      ]
      }
     ]
    },
@@ -10374,6 +12221,14 @@
        "me"
       ],
       "face": "bored"
+     },
+     {
+      "on": "been",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "bored"
      }
     ]
    },
@@ -10382,6 +12237,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "determined"
+     },
+     {
+      "on": "wish",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -10399,6 +12262,14 @@
       ],
       "face": "angry",
       "fx": "shake"
+     },
+     {
+      "on": "candles",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
      }
     ]
    },
@@ -10412,6 +12283,14 @@
       ],
       "face": "shock",
       "fx": "poof"
+     },
+     {
+      "on": "anymore",
+      "cam": "medium",
+      "who": [
+       "bro"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -10420,6 +12299,15 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "bro"
+      ],
+      "face": "angry",
+      "hold": "note"
+     },
+     {
+      "on": "pencil",
+      "cam": "medium",
       "who": [
        "bro"
       ],
@@ -10438,6 +12326,14 @@
        "text": "I STILL HAVE\nMY WISH",
        "ink": "#e14b4b"
       }
+     },
+     {
+      "on": "mine",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -10459,7 +12355,8 @@
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "gym-class-war",
@@ -10556,13 +12453,26 @@
     "say": "In this town, there are no courts. Every lawsuit gets settled with a game of dodgeball.",
     "shots": [
      {
+      "cam": "wide",
+      "who": [
+       "me"
+      ],
+      "face": "laugh",
+      "extrasDo": "cheer",
+      "fx": "confetti",
+      "label": "WINNER",
+      "labelColor": "#3ddc84",
+      "place": "gym"
+     },
+     {
       "place": "gym",
       "cam": "insert",
       "thing": {
        "thing": "ball",
        "color": "#e14b4b"
       },
-      "fx": "zoom"
+      "fx": "zoom",
+      "on": "Every"
      }
     ]
    },
@@ -10571,6 +12481,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "proud"
+     },
+     {
+      "on": "really",
+      "cam": "medium",
       "who": [
        "dad"
       ],
@@ -10591,6 +12509,14 @@
        "dad": "angry",
        "neighbor": "angry"
       }
+     },
+     {
+      "on": "tree",
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "angry"
      }
     ]
    },
@@ -10605,6 +12531,14 @@
       "face": "nervous",
       "label": "LAWYER",
       "labelColor": "#f0c419"
+     },
+     {
+      "on": "made",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "nervous"
      }
     ]
    },
@@ -10619,6 +12553,14 @@
       "face": "evil",
       "do": "flex",
       "fx": "shake"
+     },
+     {
+      "on": "and",
+      "cam": "close",
+      "who": [
+       "kid"
+      ],
+      "face": "evil"
      }
     ]
    },
@@ -10634,6 +12576,14 @@
       "fx": "shake",
       "label": "BONK",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "hit",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
      }
     ]
    },
@@ -10647,6 +12597,14 @@
       ],
       "face": "shock",
       "fx": "shake"
+     },
+     {
+      "on": "the",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -10655,6 +12613,18 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "hold": {
+       "thing": "ball",
+       "color": "#e14b4b"
+      }
+     },
+     {
+      "on": "threw",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -10679,6 +12649,14 @@
       "fx": "confetti",
       "label": "WINNER",
       "labelColor": "#3ddc84"
+     },
+     {
+      "on": "hit",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "laugh"
      }
     ]
    },
@@ -10693,10 +12671,19 @@
       "face": "scared",
       "label": "FRIDAY",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "Our",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "scared"
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  },
  {
   "id": "cat-mayor",
@@ -10784,6 +12771,16 @@
     "say": "In this town, the mayor is a cat. His name is Mr. Whiskers.",
     "shots": [
      {
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "cry",
+      "label": "1%",
+      "labelColor": "#e14b4b",
+      "place": "square"
+     },
+     {
       "place": "square",
       "cam": "medium",
       "who": [
@@ -10802,7 +12799,8 @@
       ],
       "frame": 1.3,
       "label": "MAYOR WHISKERS",
-      "labelColor": "#f0c419"
+      "labelColor": "#f0c419",
+      "on": "cat"
      }
     ]
    },
@@ -10811,6 +12809,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "bored"
+     },
+     {
+      "on": "him",
+      "cam": "medium",
       "who": [
        "dad"
       ],
@@ -10828,6 +12834,14 @@
        "bg": "#2b2f3c",
        "ink": "#e14b4b"
       }
+     },
+     {
+      "on": "live",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -10845,6 +12859,14 @@
        "dad": "sleep"
       },
       "extrasFace": "sleep"
+     },
+     {
+      "on": "has",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "sleep"
      }
     ]
    },
@@ -10858,6 +12880,14 @@
       ],
       "face": "shock",
       "fx": "shake"
+     },
+     {
+      "on": "Just",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
      }
     ]
    },
@@ -10872,6 +12902,14 @@
       "face": "determined",
       "label": "VOTE DAD",
       "labelColor": "#3ddc84"
+     },
+     {
+      "on": "slogan",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "determined"
      }
     ]
    },
@@ -10885,6 +12923,14 @@
       ],
       "face": "proud",
       "do": "talk"
+     },
+     {
+      "on": "gave",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "proud"
      }
     ]
    },
@@ -10899,6 +12945,14 @@
       "face": "dead",
       "extrasDo": "cheer",
       "extrasFace": "laugh"
+     },
+     {
+      "on": "The",
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "dead"
      }
     ]
    },
@@ -10913,6 +12967,14 @@
       "face": "cry",
       "label": "1%",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "other",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "cry"
      }
     ]
    },
@@ -10936,9 +12998,29 @@
        }
       ],
       "frame": 1.3
+     },
+     {
+      "on": "said",
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "smirk",
+      "has": [
+       {
+        "thing": "cat",
+        "color": "#8a8a8a",
+        "at": [
+         -0.6,
+         1.0
+        ]
+       }
+      ],
+      "frame": 1.3
      }
     ]
    }
-  ]
+  ],
+  "hooked": true
  }
 ]
