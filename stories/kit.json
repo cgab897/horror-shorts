@@ -5461,6 +5461,21 @@
     ]
    },
    {
+    "say": "And today, the meatloaf picked me.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "zoom",
+      "label": "TARGET ACQUIRED",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
     "say": "The pizza bites. The corn dogs chase you. The mystery meat has a fucking knife.",
     "shots": [
      {
@@ -5666,7 +5681,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "birthday-roast",
@@ -5784,6 +5800,19 @@
       },
       "fx": "confetti",
       "on": "say"
+     }
+    ]
+   },
+   {
+    "say": "So I saved up a whole year of insults. Worst mistake of my life.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "evil",
+      "fx": "zoom"
      }
     ]
    },
@@ -5978,7 +6007,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "pet-names",
@@ -6099,6 +6129,19 @@
       ],
       "frame": 1.3,
       "on": "named"
+     }
+    ]
+   },
+   {
+    "say": "And my cat picked the worst name in human history.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "fx": "zoom"
      }
     ]
    },
@@ -6316,7 +6359,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "sneeze-dollar",
@@ -6431,6 +6475,21 @@
       "fx": "money",
       "extrasDo": "give",
       "on": "around"
+     }
+    ]
+   },
+   {
+    "say": "So I found a loophole, made two thousand dollars, and lost it all in one sneeze.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "evil",
+      "fx": "zoom",
+      "label": "$2,000",
+      "labelColor": "#e14b4b"
      }
     ]
    },
@@ -6646,7 +6705,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "adult-bedtime",
@@ -6759,6 +6819,21 @@
       "label": "3:00 AM",
       "labelColor": "#3ddc84",
       "on": "Kids"
+     }
+    ]
+   },
+   {
+    "say": "And last night, I caught both my parents breaking it.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "zoom",
+      "label": "BUSTED",
+      "labelColor": "#e14b4b"
      }
     ]
    },
@@ -6956,7 +7031,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "pizza-president",
@@ -7076,6 +7152,21 @@
       "thing": "pizza",
       "fx": "zoom",
       "on": "slice"
+     }
+    ]
+   },
+   {
+    "say": "And last night, I ate it.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "evil",
+      "fx": "zoom",
+      "label": "1 SLICE LEFT",
+      "labelColor": "#e14b4b"
      }
     ]
    },
@@ -7274,7 +7365,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "sunday-swap",
@@ -7390,6 +7482,19 @@
       "over": 1.0,
       "label": "SUNDAY",
       "on": "Sunday"
+     }
+    ]
+   },
+   {
+    "say": "And this Sunday, my mom had a full meltdown in the middle of the grocery store.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "fx": "zoom"
      }
     ]
    },
@@ -7585,7 +7690,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "text-slap",
@@ -7706,6 +7812,21 @@
       },
       "instant": true,
       "on": "text"
+     }
+    ]
+   },
+   {
+    "say": "And my sister just went viral.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "zoom",
+      "label": "1,000 TEXTS",
+      "labelColor": "#e14b4b"
      }
     ]
    },
@@ -7912,7 +8033,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "mayor-weather",
@@ -8030,6 +8152,19 @@
       "label": "SUNNY",
       "labelColor": "#f0c419",
       "on": "weather"
+     }
+    ]
+   },
+   {
+    "say": "And a woman named Linda just ruined it for all of us.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "fx": "zoom"
      }
     ]
    },
@@ -8238,7 +8373,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "funeral-laugh",
@@ -8344,6 +8480,21 @@
       "face": "sad",
       "extrasFace": "sad",
       "on": "funeral"
+     }
+    ]
+   },
+   {
+    "say": "And at my grandpa's funeral, I laughed.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "zoom",
+      "label": "OH NO",
+      "labelColor": "#e14b4b"
      }
     ]
    },
@@ -8529,7 +8680,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "random-power",
@@ -8665,6 +8817,19 @@
       "do": "float",
       "follow": true,
       "on": "tenth"
+     }
+    ]
+   },
+   {
+    "say": "Everyone got something cool. I got the worst power in history. Or so I thought.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "evil",
+      "fx": "zoom"
      }
     ]
    },
@@ -8874,7 +9039,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "grounded-forever",
@@ -8997,6 +9163,21 @@
       "over": 1.0,
       "label": "1 WEEK",
       "on": "sink"
+     }
+    ]
+   },
+   {
+    "say": "And I just got grounded for a month.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "zoom",
+      "label": "4 WEEKS",
+      "labelColor": "#e14b4b"
      }
     ]
    },
@@ -9197,7 +9378,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "honest-hour",
@@ -9319,6 +9501,19 @@
        "ink": "#ffffff"
       },
       "on": "night"
+     }
+    ]
+   },
+   {
+    "say": "And tonight, my family said things we can never take back.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "zoom"
      }
     ]
    },
@@ -9508,7 +9703,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "homework-monster",
@@ -9619,6 +9815,19 @@
       },
       "fx": "shake",
       "on": "homework"
+     }
+    ]
+   },
+   {
+    "say": "I haven't done my homework in three months. Last night, it came for me.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "zoom"
      }
     ]
    },
@@ -9825,7 +10034,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "compliment-tax",
@@ -9949,6 +10159,19 @@
       "label": "-$5",
       "labelColor": "#e14b4b",
       "on": "The"
+     }
+    ]
+   },
+   {
+    "say": "And my girlfriend just asked me if I like her new haircut.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "zoom"
      }
     ]
    },
@@ -10142,7 +10365,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "pet-swap-dad",
@@ -10246,6 +10470,21 @@
       "label": "CAREFUL",
       "labelColor": "#e14b4b",
       "on": "your"
+     }
+    ]
+   },
+   {
+    "say": "And yesterday, I forgot.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "zoom",
+      "label": "OOPS",
+      "labelColor": "#e14b4b"
      }
     ]
    },
@@ -10423,7 +10662,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "cop-kid",
@@ -10557,6 +10797,21 @@
       "label": "CHIEF",
       "labelColor": "#f0c419",
       "on": "person"
+     }
+    ]
+   },
+   {
+    "say": "And for one glorious day, I ran my dad's entire company.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "evil",
+      "fx": "zoom",
+      "label": "CEO",
+      "labelColor": "#e14b4b"
      }
     ]
    },
@@ -10756,7 +11011,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "echo-town",
@@ -10887,6 +11143,19 @@
        "me": "nervous"
       },
       "on": "next"
+     }
+    ]
+   },
+   {
+    "say": "And today, I said the worst thing possible right before I saw my teacher.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "zoom"
      }
     ]
    },
@@ -11076,7 +11345,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "height-swap",
@@ -11195,6 +11465,19 @@
       },
       "instant": true,
       "on": "kids"
+     }
+    ]
+   },
+   {
+    "say": "And last night, my dad became three feet tall.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "evil",
+      "fx": "zoom"
      }
     ]
    },
@@ -11442,7 +11725,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "glow-lie",
@@ -11553,6 +11837,19 @@
       "label": "LIAR",
       "labelColor": "#f0c419",
       "on": "tell"
+     }
+    ]
+   },
+   {
+    "say": "And I'm the biggest liar in town. Which is how I saved everyone.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "cool",
+      "fx": "zoom"
      }
     ]
    },
@@ -11746,7 +12043,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "dad-jokes-law",
@@ -11846,6 +12144,21 @@
        "dad": "grin",
        "cop": "cool"
       }
+     }
+    ]
+   },
+   {
+    "say": "And this morning, I didn't laugh.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "zoom",
+      "label": "WANTED",
+      "labelColor": "#e14b4b"
      }
     ]
    },
@@ -11973,7 +12286,8 @@
      }
     ]
    }
-  ]
+  ],
+  "hook2": true
  },
  {
   "id": "shadow-quits",
@@ -12067,6 +12381,19 @@
       "face": "smile",
       "label": "MY SHADOW",
       "on": "badly"
+     }
+    ]
+   },
+   {
+    "say": "And this morning, my shadow quit.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "zoom"
      }
     ]
    },
@@ -12264,7 +12591,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "loud-quiet",
@@ -12373,6 +12701,19 @@
       },
       "over": 1.0,
       "on": "louder"
+     }
+    ]
+   },
+   {
+    "say": "And my mom is the loudest person alive.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "fx": "zoom"
      }
     ]
    },
@@ -12577,7 +12918,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "wish-coupon",
@@ -12680,6 +13022,19 @@
       },
       "fx": "confetti",
       "on": "birthday"
+     }
+    ]
+   },
+   {
+    "say": "And I just wasted mine on my stupid brother.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "fx": "zoom"
      }
     ]
    },
@@ -12885,7 +13240,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "gym-class-war",
@@ -13002,6 +13358,21 @@
       },
       "fx": "zoom",
       "on": "Every"
+     }
+    ]
+   },
+   {
+    "say": "And today, I had to defend my dad in court.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "zoom",
+      "label": "LAWYER",
+      "labelColor": "#e14b4b"
      }
     ]
    },
@@ -13212,7 +13583,8 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  },
  {
   "id": "cat-mayor",
@@ -13330,6 +13702,19 @@
       "label": "MAYOR WHISKERS",
       "labelColor": "#f0c419",
       "on": "cat"
+     }
+    ]
+   },
+   {
+    "say": "And my dad just tried to beat him in an election.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "confused",
+      "fx": "zoom"
      }
     ]
    },
@@ -13550,6 +13935,7 @@
     ]
    }
   ],
-  "hooked": true
+  "hooked": true,
+  "hook2": true
  }
 ]

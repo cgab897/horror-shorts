@@ -169,7 +169,7 @@ export async function start({ story, words, env, W, H, root = '' }) {
       const tops = staged.filter((c) => cam === 'wide' || cam === 'two' || cam === 'group' || c === main).filter((c) => c.act !== 'lie').map((c) => c.C.root.position.y - O.y + poseDrop(c) + c.C.topY() + 0.12 * c.C.scaleK * c.tr.st.size);
       if (tops.length) { const top = Math.max(...tops), lim = target.y + frameH * zoomK * 0.91 * (cam === 'face' ? 0.47 : 0.44); if (top > lim) { target.y += top - lim; camY += top - lim; } } }
     const push = 1 - Math.min(s.push || (reveal ? 0.16 : 0.09), te * (s.push ? s.push / 1.5 : reveal ? 0.06 : 0.035)) * (s.still ? 0 : 1); // slow push-in on every shot, stronger on a reveal
-    dist = (frameH * push / 2) / Math.tan(fov * Math.PI / 360);
+    dist = (frameH * push * (W > H ? 1.12 : 1) / 2) / Math.tan(fov * Math.PI / 360);
     const drift = (s.still ? 0 : 1) * side * Math.min(te, 3) * 0.06;
     let cx = target.x + camX + (punch ? 0 : drift + (cam === 'close' || cam === 'face' ? side * 0.35 * scl : 0)); // punch-ins stay centred on the face
     let cz = target.z + dist; let cy = camY;
@@ -195,9 +195,10 @@ export async function start({ story, words, env, W, H, root = '' }) {
   function drawCaption(t, s) {
     cg.clearRect(0, 0, W, H); if (story.captions === false) return;
     const c = chunks.find((c) => t >= c.t && t < c.end); if (!c) return;
-    const fs = Math.round(W * 0.098), pop = 0.82 + 0.18 * ease((t - c.t) / 0.09);
+    const U = Math.min(W, H * 0.75), fs = Math.round(U * 0.098), pop = 0.82 + 0.18 * ease((t - c.t) / 0.09);
     let capY = s && (s.cam === 'insert' || s.cam === 'sign' || (s.hold && ['close', 'medium', 'face'].includes(s.cam || 'medium'))) ? 0.8 : s && (s.cam === 'face' || s.cam === 'close') ? 0.83 : (story.captionY || 0.64);
     if (s && capCache.has(s.idx)) capY = capCache.get(s.idx); // decided once per shot (no jumping mid-shot)
+    if (W > H) capY = story.captionY || 0.86; // landscape: captions sit low, under the faces
     cg.save(); cg.translate(W / 2, H * capY); cg.scale(pop, pop);
     cg.font = `${fs}px "Lilita One"`; cg.textBaseline = 'middle'; cg.lineJoin = 'round';
     const parts = c.words.map((w) => ({ txt: w.w.replace(/^["“]|["”,]$/g, '').replace(/[.;:]$/, '').toUpperCase(), key: keySet.has(clean(w.w)) || /\d/.test(w.w) }));
@@ -214,7 +215,7 @@ export async function start({ story, words, env, W, H, root = '' }) {
     if (!s.label || !staged[0]) return; const te = t - s.start, C = staged[0].C, p = C.root.position, k = C.scaleK * staged[0].tr.st.size;
     const P = (dx, dy) => { const v = new THREE.Vector3(p.x + dx, p.y + dy, p.z).project(camera); return [(v.x * 0.5 + 0.5) * W, (-v.y * 0.5 + 0.5) * H]; };
     const hy = C.headY() + staged[0].tr.st.float * 0 , [lx] = P(-1.0 * k, hy), [rx] = P(1.0 * k, hy), [, top] = P(0, hy + 1.5 * k), [, bot] = P(0, hy - 0.75 * k);
-    const fs = W * 0.085; cg.font = `${fs}px "Lilita One"`; const tw = cg.measureText(s.label).width, m = W * 0.035;
+    const fs = Math.min(W, H * 0.75) * 0.085; cg.font = `${fs}px "Lilita One"`; const tw = cg.measureText(s.label).width, m = W * 0.035;
     let x, y;
     if (top - fs * 0.6 > H * 0.05) { x = (lx + rx) / 2; y = top - fs * 0.6; }                       // above the head
     else if (lx - m > tw + m * 2 || W - rx - m > tw + m * 2) { const right = W - rx > lx; x = right ? rx + m + tw / 2 : lx - m - tw / 2; y = Math.max(H * 0.08, Math.min(H * 0.45, (top + bot) / 2)); } // beside it

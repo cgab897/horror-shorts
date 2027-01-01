@@ -6,7 +6,7 @@
 import { chromium } from 'playwright';
 import { spawnSync } from 'node:child_process';
 import { resolve, join, relative, dirname } from 'node:path';
-import { mkdirSync, rmSync, writeFileSync, existsSync } from 'node:fs';
+import { mkdirSync, rmSync, writeFileSync, existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const SKILL = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -15,7 +15,10 @@ if (!dirArg) { console.log('node tools/render.mjs <story-dir> video|stills|sheet
 const opt = Object.fromEntries(rest.filter((a) => a.startsWith('--')).map((a) => { const s = a.slice(2), i = s.indexOf('='); return i < 0 ? [s, '1'] : [s.slice(0, i), s.slice(i + 1)]; }));
 const pos = rest.filter((a) => !a.startsWith('--'));
 const DIR = resolve(dirArg), OUT = join(DIR, 'out'); mkdirSync(OUT, { recursive: true });
-const RES = +(opt.res || (mode === 'video' ? 1080 : mode === 'sheet' ? 270 : 540)), W = RES, H = Math.round(RES * 16 / 9);
+const RES = +(opt.res || (mode === 'video' ? 1080 : mode === 'sheet' ? 270 : 540));
+// "aspect": "landscape" in story.json renders 16:9 (long-form); RES is then the height
+let LAND = opt.aspect === 'landscape'; try { LAND = LAND || JSON.parse(readFileSync(join(DIR, 'story.json'), 'utf8')).aspect === 'landscape'; } catch {}
+const W = LAND ? Math.round(RES * 16 / 9) : RES, H = LAND ? RES : Math.round(RES * 16 / 9);
 const page = join(SKILL, 'engine', 'index.html');
 const url = 'file://' + page + `?w=${W}&h=${H}&dir=${encodeURIComponent(relative(dirname(page), DIR))}`;
 const ARGS = ['--allow-file-access-from-files', '--mute-audio', '--use-angle=metal', '--enable-gpu-rasterization', '--ignore-gpu-blocklist', '--enable-unsafe-swiftshader'];
