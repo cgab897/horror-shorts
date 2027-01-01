@@ -5368,6 +5368,3222 @@
   "hooked": true
  },
  {
+  "id": "phone-battery",
+  "title": "My phone hit 1% and I almost died \ud83d\udc80",
+  "description": "Your battery is your life.",
+  "tags": [
+   "phone",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "battery",
+   "two",
+   "light",
+   "charger",
+   "Pop-Tart",
+   "percent",
+   "kidding",
+   "store",
+   "Eleven",
+   "one",
+   "royale",
+   "zero",
+   "soul",
+   "Grandpa",
+   "flip",
+   "immortal"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "sis": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e85aa8",
+    "top": "overalls",
+    "pants": "#e85aa8",
+    "hair": "pigtails",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#ffffff"
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   },
+   "grandpa": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#8a6d4b",
+    "top": "jacket",
+    "pants": "#4a4a4a",
+    "hair": "bald",
+    "beard": "#d0d0d0",
+    "glasses": true,
+    "persona": "grumpy",
+    "acc": [
+     "suspenders"
+    ],
+    "accColor": "#c8392f"
+   }
+  },
+  "places": {
+   "home": {
+    "kind": "living",
+    "extras": 0
+   },
+   "store": {
+    "kind": "shop",
+    "extras": 6
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, your phone battery is your life. When it hits zero, so do you.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "zoom",
+      "label": "2%",
+      "labelColor": "#e14b4b",
+      "place": "home"
+     },
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "worried",
+      "hold": "phone",
+      "label": "100%",
+      "labelColor": "#3ddc84",
+      "on": "life"
+     }
+    ]
+   },
+   {
+    "say": "And I just looked down, and I'm at two percent.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "zoom",
+      "label": "2%",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "and",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "scared"
+     }
+    ]
+   },
+   {
+    "say": "My heart started beating slower. My legs went numb. I could see a fucking light.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "sleep"
+     },
+     {
+      "on": "light",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "fx": "flash"
+     }
+    ]
+   },
+   {
+    "say": "I screamed, where's my charger? My sister said, what charger?",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "do": "scream"
+     },
+     {
+      "on": "what",
+      "cam": "close",
+      "who": [
+       "sis"
+      ],
+      "face": "evil"
+     }
+    ]
+   },
+   {
+    "say": "She hid it. She hid it because I ate her last Pop-Tart. A fucking Pop-Tart.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "sis"
+      ],
+      "face": "smirk",
+      "label": "REVENGE",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "Pop-Tart",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "One percent. I crawled to my mom. I said, Mom, give me your charger.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cry",
+      "do": "fall",
+      "label": "1%",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "charger",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "confused"
+     }
+    ]
+   },
+   {
+    "say": "Her charger was the wrong kind. I said, are you fucking kidding me?",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "phone",
+       "text": "WRONG PLUG"
+      },
+      "fx": "shake"
+     },
+     {
+      "on": "kidding",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
+     }
+    ]
+   },
+   {
+    "say": "So I ran to the store. Well, I dragged my body to the store.",
+    "shots": [
+     {
+      "place": "store",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "do": "walk"
+     },
+     {
+      "on": "dragged",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "There was a line. Eleven people. Every single one of them at one percent.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "extrasFace": "dead",
+      "label": "11 PEOPLE",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "single",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "The cashier said, we have one charger left.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "box",
+       "text": "LAST ONE"
+      },
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "It turned into a fucking battle royale. A grandma suplexed a mailman.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "extrasDo": "run",
+      "fx": "shake"
+     },
+     {
+      "on": "suplexed",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "I dove. I grabbed it. I plugged in with zero point one percent left.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "hold": "phone"
+     },
+     {
+      "on": "zero",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "label": "0.1%",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Charging. I could feel my soul coming back.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "happy",
+      "fx": "flash",
+      "label": "CHARGING",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "Then my grandpa walked in, completely calm. I said, Grandpa, aren't you scared?",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "grandpa"
+      ],
+      "face": "cool",
+      "do": "walk"
+     },
+     {
+      "on": "scared",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "confused"
+     }
+    ]
+   },
+   {
+    "say": "He pulled out a flip phone from two thousand four.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "grandpa"
+      ],
+      "face": "smirk",
+      "hold": "phone",
+      "label": "2004",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "phone",
+      "cam": "medium",
+      "who": [
+       "grandpa"
+      ],
+      "face": "smirk",
+      "hold": "phone"
+     }
+    ]
+   },
+   {
+    "say": "Battery life, three weeks. Grandpa is basically fucking immortal.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "grandpa"
+      ],
+      "face": "cool",
+      "label": "3 WEEKS",
+      "labelColor": "#3ddc84"
+     },
+     {
+      "on": "immortal",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
+     }
+    ]
+   }
+  ],
+  "hook2": true,
+  "hooked": true
+ },
+ {
+  "id": "crush-red",
+  "title": "I turned red in front of the whole school \ud83d\ude2d",
+  "description": "Everyone can see who you like.",
+  "tags": [
+   "crush",
+   "school",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "red",
+   "school",
+   "normal",
+   "Maya",
+   "Tomato",
+   "chanting",
+   "feet",
+   "bull",
+   "explode",
+   "too",
+   "shit",
+   "tomatoes",
+   "attendance",
+   "principal",
+   "ohhhhh",
+   "love"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "crush": {
+    "kind": "kid",
+    "skin": "brown",
+    "shirt": "#f0c419",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "curly",
+    "hairColor": "#1b1b1b",
+    "persona": "sweet",
+    "acc": [
+     "bow"
+    ],
+    "accColor": "#e85aa8"
+   },
+   "teacher": {
+    "kind": "adult",
+    "skin": "tan",
+    "shirt": "#e8a2c8",
+    "top": "dress",
+    "hair": "bun",
+    "hairColor": "#2b1a12",
+    "glasses": true,
+    "persona": "grumpy",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#ffffff"
+   },
+   "principal": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#5a6b4b",
+    "top": "suit",
+    "tie": "#c8392f",
+    "pants": "#2b2f3c",
+    "hair": "bald",
+    "hairColor": "#e0b040",
+    "beard": "#c8a030",
+    "persona": "grumpy",
+    "glasses": true
+   }
+  },
+  "places": {
+   "school": {
+    "kind": "school",
+    "name": "LINCOLN ELEMENTARY",
+    "extras": 10
+   },
+   "class": {
+    "kind": "classroom",
+    "board": "VALENTINES",
+    "extras": 8
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, when you see someone you like, your whole face turns bright red. And everyone can see it.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "set": {
+       "me": {
+        "red": 1
+       }
+      },
+      "fx": "zoom",
+      "instant": true,
+      "place": "school"
+     },
+     {
+      "place": "school",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "love",
+      "set": {
+       "me": {
+        "red": 1
+       }
+      },
+      "instant": true,
+      "label": "CRUSH DETECTED",
+      "labelColor": "#e14b4b",
+      "on": "your"
+     }
+    ]
+   },
+   {
+    "say": "And today, I turned red in front of the entire fucking school.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "set": {
+       "me": {
+        "red": 1
+       }
+      },
+      "instant": true,
+      "extrasDo": "point",
+      "extrasFace": "laugh"
+     },
+     {
+      "on": "front",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "It started normal. I'm just walking to class. Face totally normal.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cool",
+      "set": {
+       "me": {
+        "red": 0
+       }
+      },
+      "instant": true,
+      "do": "walk"
+     },
+     {
+      "on": "class",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "cool"
+     }
+    ]
+   },
+   {
+    "say": "Then Maya walked past. Maya has the best laugh in the whole world.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "crush"
+      ],
+      "face": "laugh",
+      "label": "MAYA",
+      "labelColor": "#e85aa8"
+     },
+     {
+      "on": "best",
+      "cam": "close",
+      "who": [
+       "crush"
+      ],
+      "face": "laugh"
+     }
+    ]
+   },
+   {
+    "say": "Boom. Tomato. I looked like a fucking stop sign.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "set": {
+       "me": {
+        "red": 1
+       }
+      },
+      "over": 0.3,
+      "fx": "zoom"
+     },
+     {
+      "on": "like",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "A kid yelled, he likes Maya! And everyone started chanting.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "extrasDo": "cheer",
+      "extrasFace": "laugh"
+     },
+     {
+      "on": "Maya",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "scared"
+     }
+    ]
+   },
+   {
+    "say": "I tried to think of something gross. Dead fish. Toenails. My uncle's feet.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "nervous"
+     },
+     {
+      "on": "feet",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "tongue"
+     }
+    ]
+   },
+   {
+    "say": "Nothing worked. I was so red, a bull chased me across the parking lot.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "do": "run",
+      "fx": "shake"
+     },
+     {
+      "on": "chased",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "scared"
+     }
+    ]
+   },
+   {
+    "say": "Then Maya walked up to me. I thought, this is it. I'm going to explode.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "crush",
+       "me"
+      ],
+      "face": {
+       "crush": "smile",
+       "me": "scared"
+      }
+     },
+     {
+      "on": "explode",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "She looked at me. And then her face turned red too.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "crush"
+      ],
+      "face": "love",
+      "set": {
+       "crush": {
+        "red": 1
+       }
+      },
+      "over": 0.6,
+      "fx": "hearts"
+     },
+     {
+      "on": "her",
+      "cam": "medium",
+      "who": [
+       "crush"
+      ],
+      "face": "love"
+     }
+    ]
+   },
+   {
+    "say": "Holy shit. She likes me back.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "happy",
+      "fx": "confetti",
+      "label": "SHE LIKES ME",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "We stood there like two fucking tomatoes. Best day of my life.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "me",
+       "crush"
+      ],
+      "face": {
+       "me": "love",
+       "crush": "love"
+      },
+      "do": "hug"
+     },
+     {
+      "on": "Best",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "love"
+     }
+    ]
+   },
+   {
+    "say": "Then in class, the teacher walked in to take attendance.",
+    "shots": [
+     {
+      "place": "class",
+      "cam": "medium",
+      "who": [
+       "teacher"
+      ],
+      "face": "neutral",
+      "hold": "note"
+     },
+     {
+      "on": "walked",
+      "cam": "close",
+      "who": [
+       "teacher"
+      ],
+      "face": "neutral",
+      "hold": "note"
+     }
+    ]
+   },
+   {
+    "say": "The principal walked in behind her. And the teacher turned bright red.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "teacher",
+       "principal"
+      ],
+      "face": {
+       "teacher": "love",
+       "principal": "confused"
+      },
+      "set": {
+       "teacher": {
+        "red": 1
+       }
+      },
+      "over": 0.5
+     },
+     {
+      "on": "the",
+      "cam": "close",
+      "who": [
+       "teacher"
+      ],
+      "face": "love"
+     }
+    ]
+   },
+   {
+    "say": "The whole class went, ohhhhh.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "teacher"
+      ],
+      "face": "shock",
+      "extrasDo": "point",
+      "extrasFace": "laugh"
+     }
+    ]
+   },
+   {
+    "say": "Then the principal turned red too. We didn't do any work for a week. Thank you, love.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "principal"
+      ],
+      "face": "love",
+      "set": {
+       "principal": {
+        "red": 1
+       }
+      },
+      "over": 0.5
+     },
+     {
+      "on": "love",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "cool"
+     }
+    ]
+   }
+  ],
+  "hook2": true,
+  "hooked": true
+ },
+ {
+  "id": "swear-jar",
+  "title": "I owe my grandma $40,000 for cussing \ud83d\udc80",
+  "description": "Every swear word is a dollar to whoever you said it to.",
+  "tags": [
+   "swearing",
+   "grandma",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "dollar",
+   "thousand",
+   "Uno",
+   "four",
+   "minutes",
+   "cha-ching",
+   "purpose",
+   "boat",
+   "Negative",
+   "plan",
+   "richest",
+   "millionaire",
+   "dad",
+   "college",
+   "bullshit"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "grandma": {
+    "kind": "adult",
+    "skin": "fair",
+    "shirt": "#b07cc6",
+    "top": "dress",
+    "hair": "grandma",
+    "hairColor": "#e4e4e4",
+    "glasses": true,
+    "persona": "sweet"
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   },
+   "dad": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#ffffff",
+    "top": "suit",
+    "tie": "#c8392f",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#e0b040",
+    "beard": "#c8a030",
+    "persona": "goofy"
+   }
+  },
+  "places": {
+   "home": {
+    "kind": "kitchen",
+    "extras": 0
+   },
+   "street": {
+    "kind": "street",
+    "shops": [
+     "BANK",
+     "CASINO",
+     "YACHTS",
+     "DONUTS"
+    ],
+    "extras": 6
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, every time you swear at someone, you owe them one dollar. Automatically.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "do": "scream",
+      "fx": "money",
+      "label": "-$2,700",
+      "labelColor": "#e14b4b",
+      "place": "home"
+     },
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "fx": "money",
+      "label": "-$1",
+      "labelColor": "#e14b4b",
+      "on": "swear"
+     }
+    ]
+   },
+   {
+    "say": "And I just found out I owe my grandma forty thousand dollars.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "fx": "zoom",
+      "label": "-$40,000",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "owe",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "See, my grandma cheats at Uno. Every single time. And I get fucking mad.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "grandma"
+      ],
+      "face": "smirk",
+      "hold": "card"
+     },
+     {
+      "on": "mad",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
+     }
+    ]
+   },
+   {
+    "say": "Last night she played a draw four, on a draw four, on a fucking draw four.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "card",
+       "text": "+4",
+       "ink": "#e14b4b"
+      },
+      "fx": "shake"
+     },
+     {
+      "on": "fucking",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "label": "-$1",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "I lost it. I said things I'm not proud of. For forty five minutes.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "do": "scream",
+      "fx": "money",
+      "label": "-$2,700",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "proud",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
+     }
+    ]
+   },
+   {
+    "say": "Grandma just sat there smiling. Every word went cha-ching.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "grandma"
+      ],
+      "face": "happy",
+      "fx": "money",
+      "label": "+$2,700",
+      "labelColor": "#3ddc84"
+     },
+     {
+      "on": "Every",
+      "cam": "medium",
+      "who": [
+       "grandma"
+      ],
+      "face": "happy"
+     }
+    ]
+   },
+   {
+    "say": "Turns out she's been doing this on purpose since I was four.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "grandma"
+      ],
+      "face": "evil"
+     },
+     {
+      "on": "four",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "She bought a boat with my money. She named it, Fucking Cheater.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "medium",
+      "who": [
+       "grandma"
+      ],
+      "face": "cool",
+      "label": "THE FUCKING CHEATER",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "money",
+      "cam": "close",
+      "who": [
+       "grandma"
+      ],
+      "face": "cool"
+     }
+    ]
+   },
+   {
+    "say": "Mom said, just stop swearing. I said, I can't fucking help it. Negative one dollar.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "mad",
+      "do": "point"
+     },
+     {
+      "on": "Negative",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "label": "-$1",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "So I came up with a plan. If I can't stop swearing, I'll swear at someone rich.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "evil"
+     },
+     {
+      "on": "stop",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "evil"
+     }
+    ]
+   },
+   {
+    "say": "I found the richest guy in town and called him every word I know.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "two",
+      "who": [
+       "me",
+       "dad"
+      ],
+      "face": {
+       "me": "angry",
+       "dad": "shock"
+      }
+     },
+     {
+      "on": "called",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
+     }
+    ]
+   },
+   {
+    "say": "He just smiled and said, thanks, kid. I'm a millionaire because of kids like you.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "smirk",
+      "hold": "moneypile"
+     },
+     {
+      "on": "millionaire",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "smirk",
+      "hold": "moneypile"
+     }
+    ]
+   },
+   {
+    "say": "He was my dad. My dad is rich. He's been rich this whole fucking time.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "zoom"
+     },
+     {
+      "on": "time",
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "cool",
+      "label": "$9,000,000",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "Turns out he just lets me swear at him at dinner. That's our college fund.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "proud"
+     },
+     {
+      "on": "him",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "proud"
+     }
+    ]
+   },
+   {
+    "say": "So now I have to be nice to my dad, and I'm still broke. This is bullshit.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "cry",
+      "label": "-$1",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "dad",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cry"
+     }
+    ]
+   }
+  ],
+  "hook2": true,
+  "hooked": true
+ },
+ {
+  "id": "grandpa-ghost",
+  "title": "My dead grandpa is the worst roommate ever \ud83d\udc7b",
+  "description": "When you die, you haunt your own house.",
+  "tags": [
+   "ghost",
+   "grandpa",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "haunt",
+   "roommate",
+   "bitches",
+   "dreams",
+   "bathroom",
+   "remote",
+   "girlfriend",
+   "window",
+   "business",
+   "love",
+   "pinball",
+   "point",
+   "light",
+   "three"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "grandpa": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#8a6d4b",
+    "top": "jacket",
+    "pants": "#4a4a4a",
+    "hair": "bald",
+    "beard": "#d0d0d0",
+    "glasses": true,
+    "persona": "grumpy",
+    "acc": [
+     "suspenders"
+    ],
+    "accColor": "#c8392f"
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   },
+   "dad": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#ffffff",
+    "top": "suit",
+    "tie": "#c8392f",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#e0b040",
+    "beard": "#c8a030",
+    "persona": "goofy"
+   }
+  },
+  "places": {
+   "home": {
+    "kind": "living",
+    "extras": 0
+   },
+   "room": {
+    "kind": "bedroom",
+    "time": "night",
+    "extras": 0
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, when you die, you don't go to heaven. You have to haunt your own house. Forever.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "grandpa"
+      ],
+      "face": "evil",
+      "set": {
+       "grandpa": {
+        "float": 0.6,
+        "glow": 1
+       }
+      },
+      "instant": true,
+      "place": "home"
+     },
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "grandpa"
+      ],
+      "face": "grin",
+      "set": {
+       "grandpa": {
+        "float": 0.8,
+        "glow": 1
+       }
+      },
+      "instant": true,
+      "label": "GHOST",
+      "labelColor": "#7fd1c8",
+      "on": "heaven"
+     }
+    ]
+   },
+   {
+    "say": "My grandpa died last week. And he's the worst fucking roommate ever.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "fx": "zoom"
+     },
+     {
+      "on": "the",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "At the funeral, everyone cried. Then he floated out of the casket and said, I'm back, bitches.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "cry"
+     },
+     {
+      "on": "back",
+      "cam": "low",
+      "who": [
+       "grandpa"
+      ],
+      "face": "laugh",
+      "set": {
+       "grandpa": {
+        "float": 1.2,
+        "glow": 1
+       }
+      },
+      "instant": true,
+      "do": "cheer"
+     }
+    ]
+   },
+   {
+    "say": "Now he lives in my room. He watches me sleep. He rates my dreams out loud.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "two",
+      "who": [
+       "me",
+       "grandpa"
+      ],
+      "face": {
+       "me": "sleep",
+       "grandpa": "bored"
+      },
+      "set": {
+       "grandpa": {
+        "float": 0.6,
+        "glow": 1
+       }
+      },
+      "instant": true
+     },
+     {
+      "on": "rates",
+      "cam": "close",
+      "who": [
+       "grandpa"
+      ],
+      "face": "smirk",
+      "label": "3/10",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "He walks through walls. Mostly the bathroom wall. Mostly when I'm in there.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
+     },
+     {
+      "on": "wall",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
+     }
+    ]
+   },
+   {
+    "say": "He hides the TV remote. He doesn't even have hands that can hold stuff. How the fuck?",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "insert",
+      "thing": "tv"
+     },
+     {
+      "on": "How",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "confused"
+     }
+    ]
+   },
+   {
+    "say": "Last night, I had a girl over to study. Grandpa floated through the ceiling and said, is this your girlfriend?",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "grandpa"
+      ],
+      "face": "grin",
+      "set": {
+       "grandpa": {
+        "float": 1.5,
+        "glow": 1
+       }
+      },
+      "instant": true
+     },
+     {
+      "on": "girlfriend",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "She screamed and left through the window. We live on the second floor.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "shake"
+     },
+     {
+      "on": "live",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "I said, Grandpa, how do I get rid of you? He said, finish my unfinished business.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "do": "point"
+     },
+     {
+      "on": "business",
+      "cam": "close",
+      "who": [
+       "grandpa"
+      ],
+      "face": "cool"
+     }
+    ]
+   },
+   {
+    "say": "I thought it'd be something deep. Like, tell grandma I love her.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "sad"
+     },
+     {
+      "on": "tell",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "sad"
+     }
+    ]
+   },
+   {
+    "say": "Nope. He wanted me to beat his high score on a pinball machine from nineteen seventy eight.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "machine",
+       "text": "HI SCORE 9,999,999"
+      },
+      "fx": "zoom"
+     },
+     {
+      "on": "score",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "It took me nine hours. My fingers were bleeding. I beat it by one fucking point.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "do": "type"
+     },
+     {
+      "on": "point",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "laugh",
+      "fx": "confetti",
+      "label": "NEW HIGH SCORE",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "Grandpa smiled. He started glowing. He floated up toward the light.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "grandpa"
+      ],
+      "face": "happy",
+      "set": {
+       "grandpa": {
+        "float": 4,
+        "glow": 1
+       }
+      },
+      "over": 2.5,
+      "do": "wave"
+     },
+     {
+      "on": "floated",
+      "cam": "close",
+      "who": [
+       "grandpa"
+      ],
+      "face": "happy"
+     }
+    ]
+   },
+   {
+    "say": "Then he stopped. Came back down. And said, best two out of three.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "grandpa"
+      ],
+      "face": "evil",
+      "set": {
+       "grandpa": {
+        "float": 0.6,
+        "glow": 1
+       }
+      },
+      "over": 0.6
+     },
+     {
+      "on": "three",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "label": "NOOOO",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   }
+  ],
+  "hook2": true,
+  "hooked": true
+ },
+ {
+  "id": "dog-boss",
+  "title": "My dog got a job and now he's my boss \ud83d\udc36",
+  "description": "Pets work. Kids stay home.",
+  "tags": [
+   "dog",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "work",
+   "boss",
+   "Biscuit",
+   "poop",
+   "paper",
+   "two",
+   "belly",
+   "toilet",
+   "dick",
+   "mortgage",
+   "quit",
+   "application",
+   "hamster",
+   "tail",
+   "raise"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "dad": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#ffffff",
+    "top": "suit",
+    "tie": "#c8392f",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#e0b040",
+    "beard": "#c8a030",
+    "persona": "goofy"
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   }
+  },
+  "places": {
+   "home": {
+    "kind": "living",
+    "extras": 0
+   },
+   "office": {
+    "kind": "office",
+    "extras": 4
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, pets go to work. Kids stay home and do the chores.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "zoom",
+      "label": "NEW BOSS",
+      "labelColor": "#e14b4b",
+      "place": "office"
+     },
+     {
+      "place": "office",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "smile",
+      "has": [
+       {
+        "thing": "dog",
+        "at": [
+         -0.6,
+         1.0
+        ]
+       }
+      ],
+      "frame": 1.3,
+      "label": "EMPLOYEE OF THE MONTH",
+      "labelColor": "#f0c419",
+      "on": "work"
+     }
+    ]
+   },
+   {
+    "say": "And today, my dog got promoted. To be my fucking boss.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "fx": "zoom",
+      "label": "NEW BOSS",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "promoted",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "His name is Biscuit. He's a golden retriever. He makes ninety thousand a year.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "bored",
+      "has": [
+       {
+        "thing": "dog",
+        "at": [
+         -0.6,
+         1.0
+        ]
+       }
+      ],
+      "frame": 1.3,
+      "label": "$90,000",
+      "labelColor": "#3ddc84"
+     },
+     {
+      "on": "retriever",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "bored"
+     }
+    ]
+   },
+   {
+    "say": "I make zero. I pick up his poop. He watches me do it. He doesn't even say thanks.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "hold": "bag"
+     },
+     {
+      "on": "watches",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "hold": "bag"
+     }
+    ]
+   },
+   {
+    "say": "Today Biscuit came home wearing a tie. He dropped a piece of paper at my feet.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "note",
+       "text": "PERFORMANCE\nREVIEW"
+      },
+      "fx": "zoom"
+     },
+     {
+      "on": "dropped",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "My performance review. He gave me a two out of ten.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "angry",
+      "label": "2/10",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "two",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
+     }
+    ]
+   },
+   {
+    "say": "Reason? Not enough belly rubs. And I put the wrong fucking water in his bowl.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "confused"
+     },
+     {
+      "on": "water",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
+     }
+    ]
+   },
+   {
+    "say": "I said, Biscuit, you drink out of the toilet. He growled at me.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "mad",
+      "do": "point"
+     },
+     {
+      "on": "the",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "mad"
+     }
+    ]
+   },
+   {
+    "say": "Then Mom and Dad came home. I said, the dog is being a dick to me.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "mom",
+       "dad"
+      ],
+      "face": {
+       "mom": "neutral",
+       "dad": "neutral"
+      }
+     },
+     {
+      "on": "dog",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "neutral"
+     }
+    ]
+   },
+   {
+    "say": "Dad said, son, Biscuit pays the mortgage. Be nice to Biscuit.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "nervous"
+     },
+     {
+      "on": "mortgage",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "nervous"
+     }
+    ]
+   },
+   {
+    "say": "So I quit. I packed a bag. I said, I'm going to get a real job.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "hold": "bag"
+     },
+     {
+      "on": "said",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "hold": "bag"
+     }
+    ]
+   },
+   {
+    "say": "I went to Biscuit's office and asked for an application.",
+    "shots": [
+     {
+      "place": "office",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "nervous"
+     },
+     {
+      "on": "and",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "nervous"
+     }
+    ]
+   },
+   {
+    "say": "The hiring manager was a hamster. He said, sorry kid, we only hire people with four legs.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "label": "REJECTED",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "kid",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "So I went home. Biscuit was waiting by the door. He wagged his tail.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "sad",
+      "has": [
+       {
+        "thing": "dog",
+        "at": [
+         -0.6,
+         1.0
+        ]
+       }
+      ],
+      "frame": 1.3
+     },
+     {
+      "on": "the",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "sad"
+     }
+    ]
+   },
+   {
+    "say": "And then he handed me a raise. One treat per day. I've never been so fucking happy.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "cry",
+      "hold": "cookies"
+     },
+     {
+      "on": "happy",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "happy",
+      "label": "+1 TREAT",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   }
+  ],
+  "hook2": true,
+  "hooked": true
+ },
+ {
+  "id": "backwards-bday",
+  "title": "My grandpa turned 5 and I'm his babysitter \ud83d\udc80",
+  "description": "Birthdays go backwards here.",
+  "tags": [
+   "birthday",
+   "grandpa",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "backwards",
+   "babysitter",
+   "taxes",
+   "Poof",
+   "bit",
+   "War",
+   "park",
+   "swing",
+   "check",
+   "bench",
+   "age",
+   "four",
+   "eight",
+   "hundred"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "grandpa": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#8a6d4b",
+    "top": "jacket",
+    "pants": "#4a4a4a",
+    "hair": "bald",
+    "beard": "#d0d0d0",
+    "glasses": true,
+    "persona": "grumpy",
+    "acc": [
+     "suspenders"
+    ],
+    "accColor": "#c8392f"
+   },
+   "kidpa": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#8a6d4b",
+    "top": "jacket",
+    "pants": "#4a4a4a",
+    "hair": "bald",
+    "beard": null,
+    "glasses": true,
+    "persona": "goofy",
+    "acc": [
+     "suspenders"
+    ],
+    "accColor": "#c8392f"
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   }
+  },
+  "places": {
+   "home": {
+    "kind": "kitchen",
+    "extras": 0
+   },
+   "park": {
+    "kind": "park",
+    "extras": 8
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, birthdays go backwards. Every year, you get one year younger.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "label": "AGE 900",
+      "labelColor": "#e14b4b",
+      "place": "park"
+     },
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "kidpa"
+      ],
+      "face": "laugh",
+      "label": "GRANDPA, AGE 5",
+      "labelColor": "#f0c419",
+      "on": "Every"
+     }
+    ]
+   },
+   {
+    "say": "And my grandpa just turned five. And I'm his fucking babysitter.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "fx": "zoom"
+     },
+     {
+      "on": "five",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "Last year, he was six. He was kind of chill. He'd watch cartoons and complain about taxes.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "grandpa"
+      ],
+      "face": "bored",
+      "label": "AGE 6",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "chill",
+      "cam": "close",
+      "who": [
+       "grandpa"
+      ],
+      "face": "bored"
+     }
+    ]
+   },
+   {
+    "say": "Then we lit the candles and sang happy birthday. Poof.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "cake",
+       "text": "5"
+      },
+      "fx": "confetti"
+     },
+     {
+      "on": "Poof",
+      "cam": "medium",
+      "who": [
+       "kidpa"
+      ],
+      "face": "grin",
+      "poof": true
+     }
+    ]
+   },
+   {
+    "say": "Five year old grandpa. Maximum chaos. He immediately bit the mailman.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "kidpa"
+      ],
+      "face": "evil"
+     },
+     {
+      "on": "bit",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "He still has all his memories though. He knows every swear word from World War Two.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "kidpa"
+      ],
+      "face": "angry",
+      "do": "scream",
+      "label": "!@#$%",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "every",
+      "cam": "medium",
+      "who": [
+       "kidpa"
+      ],
+      "face": "angry"
+     }
+    ]
+   },
+   {
+    "say": "Mom said, take Grandpa to the park. Don't let him out of your sight.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "smile",
+      "do": "point"
+     },
+     {
+      "on": "let",
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "smile"
+     }
+    ]
+   },
+   {
+    "say": "At the park, he challenged a six year old to a fight over a swing. And he won.",
+    "shots": [
+     {
+      "place": "park",
+      "cam": "medium",
+      "who": [
+       "kidpa"
+      ],
+      "face": "determined",
+      "do": "flex"
+     },
+     {
+      "on": "won",
+      "cam": "medium",
+      "who": [
+       "kidpa"
+      ],
+      "face": "proud",
+      "do": "cheer",
+      "label": "WINNER",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "Then he tried to pay for ice cream with a check. From nineteen fifty two.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "card",
+       "text": "CHECK\n$0.05\n1952",
+       "ink": "#2b3a6b"
+      }
+     },
+     {
+      "on": "with",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "Then he flirted with a lady on a bench. She was twenty nine. He's five. I had to pull him away.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "kidpa"
+      ],
+      "face": "love"
+     },
+     {
+      "on": "away",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "I said, Grandpa, please act your age. He said, I'm five. I am acting my fucking age.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "angry"
+     },
+     {
+      "on": "age",
+      "cam": "close",
+      "who": [
+       "kidpa"
+      ],
+      "face": "smirk"
+     }
+    ]
+   },
+   {
+    "say": "Then I got scared. Next year he'll be four. Then three. Then what?",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared"
+     },
+     {
+      "on": "four",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "scared"
+     }
+    ]
+   },
+   {
+    "say": "I asked him. He said, don't worry, kid. At zero, you just start over. I've done this eight times.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "kidpa"
+      ],
+      "face": "cool",
+      "label": "LIFE #8",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "you",
+      "cam": "medium",
+      "who": [
+       "kidpa"
+      ],
+      "face": "cool"
+     }
+    ]
+   },
+   {
+    "say": "Grandpa is nine hundred years old. And he still can't use a fucking iPhone.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "label": "AGE 900",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "still",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   }
+  ],
+  "hook2": true,
+  "hooked": true
+ },
+ {
+  "id": "gravity-grades",
+  "title": "I failed every class and now I can't stand up \ud83d\udc80",
+  "description": "Bad grades make gravity stronger.",
+  "tags": [
+   "school",
+   "grades",
+   "funny"
+  ],
+  "narrator": "me",
+  "music": "in-this-town-spedup",
+  "keys": [
+   "gravity",
+   "failed",
+   "float",
+   "F's",
+   "bowling",
+   "snail",
+   "study",
+   "Dennis",
+   "lighter",
+   "B",
+   "hugged",
+   "cocky",
+   "floating",
+   "space",
+   "smart"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+12%",
+   "shift": 1.3
+  },
+  "cast": {
+   "me": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "nerd": {
+    "kind": "kid",
+    "skin": "tan",
+    "shirt": "#7fd1c8",
+    "top": "stripes",
+    "pants": "#4a4a4a",
+    "hair": "short",
+    "hairColor": "#1b1b1b",
+    "glasses": true,
+    "persona": "nervous"
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   },
+   "teacher": {
+    "kind": "adult",
+    "skin": "tan",
+    "shirt": "#e8a2c8",
+    "top": "dress",
+    "hair": "bun",
+    "hairColor": "#2b1a12",
+    "glasses": true,
+    "persona": "grumpy",
+    "acc": [
+     "necklace"
+    ],
+    "accColor": "#ffffff"
+   }
+  },
+  "places": {
+   "school": {
+    "kind": "school",
+    "name": "LINCOLN MIDDLE",
+    "extras": 10
+   },
+   "room": {
+    "kind": "bedroom",
+    "extras": 0
+   },
+   "sky": {
+    "kind": "space",
+    "extras": 0
+   }
+  },
+  "lines": [
+   {
+    "say": "In this town, the worse your grades are, the stronger gravity pulls on you.",
+    "shots": [
+     {
+      "place": "sky",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "set": {
+       "nerd": {
+        "float": 1.2
+       },
+       "me": {
+        "float": 1
+       }
+      },
+      "instant": true,
+      "do": "float"
+     },
+     {
+      "place": "school",
+      "cam": "medium",
+      "who": [
+       "nerd"
+      ],
+      "face": "happy",
+      "set": {
+       "nerd": {
+        "float": 1.2
+       },
+       "me": {
+        "float": 0
+       }
+      },
+      "instant": true,
+      "do": "float",
+      "label": "A+",
+      "labelColor": "#3ddc84",
+      "on": "grades"
+     }
+    ]
+   },
+   {
+    "say": "And I just failed every single class.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "fx": "zoom",
+      "label": "F F F F F F",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Straight A kids float to school. The kid with a four point oh has to be tied down with a rope.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "nerd"
+      ],
+      "face": "proud",
+      "set": {
+       "nerd": {
+        "float": 2
+       }
+      },
+      "instant": true,
+      "do": "float"
+     },
+     {
+      "on": "point",
+      "cam": "close",
+      "who": [
+       "nerd"
+      ],
+      "face": "proud"
+     }
+    ]
+   },
+   {
+    "say": "Report cards came out this morning. I opened mine. Six F's.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "card",
+       "text": "F F F\nF F F",
+       "ink": "#e14b4b"
+      },
+      "fx": "shake"
+     },
+     {
+      "on": "opened",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "Boom. I hit the floor like a fucking bowling ball.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "shock",
+      "do": "fall",
+      "fx": "shake",
+      "label": "x6 GRAVITY",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "like",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "I couldn't stand up. I had to crawl home. It took four hours. A snail passed me.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "cry",
+      "do": "fall"
+     },
+     {
+      "on": "took",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cry"
+     }
+    ]
+   },
+   {
+    "say": "Mom said, if you want to stand up again, you have to study. I said, fuck.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "mad",
+      "do": "point"
+     },
+     {
+      "on": "fuck",
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "So she hired a tutor. His name is Dennis. He floats everywhere. He's never touched the ground.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "nerd"
+      ],
+      "face": "smirk",
+      "set": {
+       "nerd": {
+        "float": 1.2
+       }
+      },
+      "instant": true,
+      "label": "DENNIS",
+      "labelColor": "#3ddc84"
+     },
+     {
+      "on": "floats",
+      "cam": "close",
+      "who": [
+       "nerd"
+      ],
+      "face": "smirk"
+     }
+    ]
+   },
+   {
+    "say": "We studied for three weeks. Every right answer, I got a little lighter.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "hold": {
+       "thing": "book",
+       "text": "MATH"
+      }
+     },
+     {
+      "on": "answer",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "determined",
+      "hold": {
+       "thing": "book",
+       "text": "MATH"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Then I took my math test. I got a B.",
+    "shots": [
+     {
+      "place": "school",
+      "cam": "insert",
+      "thing": {
+       "thing": "card",
+       "text": "B",
+       "ink": "#3ddc84"
+      }
+     },
+     {
+      "on": "test",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "I stood up for the first time in a month. I cried. Dennis cried. We hugged.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cry",
+      "do": "cheer"
+     },
+     {
+      "on": "hugged",
+      "cam": "two",
+      "who": [
+       "me",
+       "nerd"
+      ],
+      "face": {
+       "me": "happy",
+       "nerd": "happy"
+      },
+      "do": "hug"
+     }
+    ]
+   },
+   {
+    "say": "Then I got cocky. I studied so hard I got an A plus in everything.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "cool",
+      "label": "A+ A+ A+",
+      "labelColor": "#3ddc84"
+     },
+     {
+      "on": "hard",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cool"
+     }
+    ]
+   },
+   {
+    "say": "And I started floating. And floating. And I couldn't fucking stop.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "set": {
+       "me": {
+        "float": 4
+       }
+      },
+      "over": 2.5,
+      "do": "float",
+      "follow": true
+     },
+     {
+      "on": "fucking",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "scared"
+     }
+    ]
+   },
+   {
+    "say": "I'm in space now. It's very quiet up here.",
+    "shots": [
+     {
+      "place": "sky",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "dead",
+      "set": {
+       "me": {
+        "float": 1
+       }
+      },
+      "instant": true,
+      "do": "float"
+     },
+     {
+      "on": "very",
+      "cam": "close",
+      "who": [
+       "me"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "The only way down is to fail a test. And I'm too fucking smart now.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "cry",
+      "label": "TOO SMART",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "test",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "cry"
+     }
+    ]
+   }
+  ],
+  "hook2": true,
+  "hooked": true
+ },
+ {
   "id": "lunch-fights-back",
   "title": "The school meatloaf tried to kill me",
   "description": "You don't eat the mystery meat. It eats you.",
@@ -12134,6 +15350,17 @@
     "say": "In this town, if a dad tells a joke and you don't laugh, you go to jail.",
     "shots": [
      {
+      "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "scared",
+      "fx": "zoom",
+      "label": "WANTED",
+      "labelColor": "#e14b4b",
+      "place": "home"
+     },
+     {
       "place": "home",
       "cam": "two",
       "who": [
@@ -12143,7 +15370,8 @@
       "face": {
        "dad": "grin",
        "cop": "cool"
-      }
+      },
+      "on": "joke"
      }
     ]
    },
@@ -12186,6 +15414,14 @@
       ],
       "face": "laugh",
       "do": "talk"
+     },
+     {
+      "on": "tell",
+      "cam": "medium",
+      "who": [
+       "dad"
+      ],
+      "face": "laugh"
      }
     ]
    },
@@ -12194,6 +15430,14 @@
     "shots": [
      {
       "cam": "face",
+      "who": [
+       "me"
+      ],
+      "face": "bored"
+     },
+     {
+      "on": "even",
+      "cam": "medium",
       "who": [
        "me"
       ],
@@ -12224,6 +15468,14 @@
       ],
       "face": "neutral",
       "do": "point"
+     },
+     {
+      "on": "Your",
+      "cam": "medium",
+      "who": [
+       "cop"
+      ],
+      "face": "neutral"
      }
     ]
    },
@@ -12232,6 +15484,14 @@
     "shots": [
      {
       "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "grin"
+     },
+     {
+      "on": "gravity",
+      "cam": "medium",
       "who": [
        "dad"
       ],
@@ -12271,6 +15531,14 @@
       "face": "sad",
       "label": "JAIL",
       "labelColor": "#e14b4b"
+     },
+     {
+      "on": "grandpa",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "sad"
      }
     ]
    },
@@ -12283,11 +15551,20 @@
        "me"
       ],
       "face": "determined"
+     },
+     {
+      "on": "the",
+      "cam": "medium",
+      "who": [
+       "me"
+      ],
+      "face": "determined"
      }
     ]
    }
   ],
-  "hook2": true
+  "hook2": true,
+  "hooked": true
  },
  {
   "id": "shadow-quits",
