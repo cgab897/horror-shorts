@@ -2613,6 +2613,1982 @@
   ]
  },
  {
+  "id": "every-level-of-lying",
+  "title": "Your Life at Every Level of Lying (From a Cookie to Court)",
+  "aspect": "landscape",
+  "narrator": "you",
+  "description": "It starts with one cookie at age four. It ends with you under oath in a courtroom, unable to remember which lie you told. Here's your life at every level of lying, and the real science of why each lie makes the next one easier.\n\nFrom white lies about a horse sweater, to a fake pilot career, to beating a lie detector, this is how a person levels up, and the one question that finally makes them stop.\n\nWhat level are you on? Be honest in the comments.",
+  "category": "24",
+  "hashtags": [
+   "everylevel",
+   "lying",
+   "animation",
+   "storytime"
+  ],
+  "sources": [
+   "Evans & Lee (2013), Developmental Psychology: when children start telling lies",
+   "DePaulo et al. (1996), Journal of Personality and Social Psychology: lying in everyday life",
+   "Serota, Levine & Boster (2010), Human Communication Research: most lies come from a few prolific liars",
+   "Garrett, Lazzaro, Ariely & Sharot (2016), Nature Neuroscience: the brain adapts to dishonesty",
+   "Vrij et al. (2008), Law and Human Behavior: lying is harder on the brain than telling the truth",
+   "National Research Council (2003), The Polygraph and Lie Detection"
+  ],
+  "tags": [
+   "every level of",
+   "your life at every level",
+   "lying",
+   "liar",
+   "animation",
+   "storytime",
+   "psychology",
+   "explained"
+  ],
+  "music": "mystery",
+  "keys": [
+   "courtroom",
+   "lie",
+   "cookie",
+   "four",
+   "no",
+   "milestone",
+   "separate",
+   "works",
+   "sweater",
+   "horse",
+   "diary",
+   "tiny",
+   "wins",
+   "easy",
+   "traffic",
+   "videos",
+   "dies",
+   "knitting",
+   "Harvard",
+   "taco",
+   "Spanish",
+   "fourteen",
+   "genius",
+   "amygdala",
+   "scan",
+   "quieter",
+   "train",
+   "trained",
+   "scariest",
+   "pilot",
+   "cried",
+   "uniform",
+   "airline",
+   "silence",
+   "managed",
+   "spreadsheet",
+   "harder",
+   "rehearsing",
+   "real",
+   "expensive",
+   "investment",
+   "motel",
+   "five",
+   "percent",
+   "comments",
+   "police",
+   "detector",
+   "stress",
+   "innocent",
+   "calmest",
+   "lawyer",
+   "perjury",
+   "remember",
+   "forty",
+   "mom",
+   "cookie",
+   "truth",
+   "pilot",
+   "easiest",
+   "six",
+   "alarm",
+   "easier",
+   "itchy",
+   "love",
+   "worth",
+   "flowers",
+   "karate",
+   "wrist",
+   "fight",
+   "dolphins",
+   "cracks",
+   "receipt",
+   "layover"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+4%"
+  },
+  "cast": {
+   "you": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "kid": {
+    "kind": "kid",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "mom": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#7fd1c8",
+    "top": "jacket",
+    "pants": "#2b2f3c",
+    "hair": "long",
+    "hairColor": "#e0b040",
+    "persona": "smug",
+    "acc": [
+     "earrings"
+    ],
+    "accColor": "#f0c419"
+   },
+   "dad": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#ffffff",
+    "top": "suit",
+    "tie": "#c8392f",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#e0b040",
+    "beard": "#c8a030",
+    "persona": "goofy"
+   },
+   "boss": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#2b2f3c",
+    "top": "suit",
+    "tie": "#f0c419",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#8a8a8a",
+    "beard": null,
+    "persona": "grumpy"
+   },
+   "friend": {
+    "kind": "adult",
+    "skin": "brown",
+    "shirt": "#3a8f4b",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "short",
+    "hairColor": "#1b1b1b",
+    "persona": "goofy",
+    "acc": [
+     "headphones"
+    ],
+    "accColor": "#e14b4b"
+   },
+   "gf": {
+    "kind": "adult",
+    "skin": "tan",
+    "shirt": "#e85aa8",
+    "top": "dress",
+    "hair": "long",
+    "hairColor": "#2b1a12",
+    "persona": "sweet",
+    "acc": [
+     "earrings"
+    ]
+   },
+   "client": {
+    "kind": "adult",
+    "skin": "tan",
+    "shirt": "#c8392f",
+    "top": "suit",
+    "tie": "#f0c419",
+    "pants": "#2b2f3c",
+    "hair": "swoop",
+    "hairColor": "#1b1b1b",
+    "acc": [
+     "moustache"
+    ],
+    "persona": "smug"
+   },
+   "doc": {
+    "kind": "adult",
+    "skin": "tan",
+    "shirt": "#ffffff",
+    "top": "jacket",
+    "pants": "#4a4a4a",
+    "hair": "bun",
+    "hairColor": "#2b1a12",
+    "glasses": true,
+    "persona": "sweet"
+   },
+   "cop": {
+    "kind": "adult",
+    "skin": "brown",
+    "shirt": "#2b3a6b",
+    "top": "uniform",
+    "pants": "#1b1b2b",
+    "hair": "short",
+    "hairColor": "#1b1b1b",
+    "hat": "police",
+    "persona": "grumpy"
+   },
+   "judge": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#1b1b1b",
+    "top": "suit",
+    "tie": "#1b1b1b",
+    "pants": "#1b1b1b",
+    "hair": "bald",
+    "beard": "#d0d0d0",
+    "glasses": true,
+    "persona": "grumpy"
+   }
+  },
+  "places": {
+   "court": {
+    "kind": "hall",
+    "extras": 10
+   },
+   "kitchen": {
+    "kind": "kitchen",
+    "extras": 0
+   },
+   "home": {
+    "kind": "living",
+    "extras": 0
+   },
+   "office": {
+    "kind": "office",
+    "extras": 4
+   },
+   "street": {
+    "kind": "street",
+    "time": "night",
+    "shops": [
+     "MOTEL",
+     "24/7",
+     "DINER",
+     "TACOS"
+    ],
+    "extras": 2
+   },
+   "hosp": {
+    "kind": "hospital",
+    "extras": 2
+   },
+   "room": {
+    "kind": "bedroom",
+    "time": "night",
+    "extras": 0
+   },
+   "dark": {
+    "kind": "dark",
+    "extras": 0
+   },
+   "cafe": {
+    "kind": "shop",
+    "extras": 4
+   },
+   "station": {
+    "kind": "office",
+    "extras": 2
+   }
+  },
+  "lines": [
+   {
+    "say": "You're standing in a courtroom. You've just sworn to tell the truth, the whole truth, and nothing but the truth.",
+    "shots": [
+     {
+      "place": "court",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "nervous",
+      "do": "handsup"
+     },
+     {
+      "on": "truth",
+      "cam": "low",
+      "who": [
+       "judge"
+      ],
+      "face": "mad"
+     }
+    ],
+    "chapter": "Level 10 first"
+   },
+   {
+    "say": "And you're about to lie. Again. Because at this point, it's the only thing you know how to do.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "smirk"
+     },
+     {
+      "on": "know",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "evil",
+      "fx": "zoom",
+      "label": "LEVEL 10",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "So how does a person get here? It's simple. One level at a time. And it all starts with a cookie.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "EVERY LEVEL\nOF LYING",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "cookie",
+      "place": "kitchen",
+      "cam": "insert",
+      "thing": {
+       "thing": "food",
+       "text": "COOKIES"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Level one. The cookie.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "LEVEL 1\nTHE COOKIE",
+      "signStyle": {
+       "bg": "#1b1b1b",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     }
+    ],
+    "chapter": "Level 1: The cookie"
+   },
+   {
+    "say": "You're four years old. There were five cookies in the jar. Now there are four. And there's chocolate on your face.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "kid"
+      ],
+      "face": "cute",
+      "label": "AGE 4",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "four",
+      "cam": "insert",
+      "thing": {
+       "thing": "food",
+       "text": "4 LEFT"
+      }
+     },
+     {
+      "on": "face",
+      "cam": "face",
+      "who": [
+       "kid"
+      ],
+      "face": "nervous"
+     }
+    ]
+   },
+   {
+    "say": "Your mom asks, did you eat a cookie? And for the first time in your life, you look an adult in the eyes and say, no.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "confused",
+      "do": "point"
+     },
+     {
+      "on": "no",
+      "cam": "face",
+      "who": [
+       "kid"
+      ],
+      "face": "cool",
+      "do": "no"
+     }
+    ]
+   },
+   {
+    "say": "Here's the weird part. Scientists actually see that first lie as a milestone. Most kids start lying somewhere between two and four.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "MOST KIDS\nSTART LYING\nAT AGE 2 TO 4",
+      "signStyle": {
+       "bg": "#2b6ba8",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "four",
+      "cam": "close",
+      "who": [
+       "kid"
+      ],
+      "face": "proud"
+     }
+    ]
+   },
+   {
+    "say": "To lie, you have to understand that your mom's brain is separate from yours. That she doesn't know what you know. That's a big leap.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "mom",
+       "kid"
+      ],
+      "face": {
+       "mom": "neutral",
+       "kid": "grin"
+      }
+     },
+     {
+      "on": "leap",
+      "cam": "face",
+      "who": [
+       "kid"
+      ],
+      "face": "evil"
+     }
+    ]
+   },
+   {
+    "say": "Your mom doesn't believe you for a second. But she lets it go. And you learn something that will shape the rest of your life.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "smirk"
+     },
+     {
+      "on": "shape",
+      "cam": "face",
+      "who": [
+       "kid"
+      ],
+      "face": "happy",
+      "fx": "confetti"
+     }
+    ]
+   },
+   {
+    "say": "Lying works.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "kid"
+      ],
+      "face": "evil",
+      "label": "IT WORKS",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "Level two. White lies.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "LEVEL 2\nWHITE LIES",
+      "signStyle": {
+       "bg": "#1b1b1b",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     }
+    ],
+    "chapter": "Level 2: White lies"
+   },
+   {
+    "say": "You're a teenager now. Your grandma knits you a sweater. It's orange, it's itchy, and it has a picture of a horse on it.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "shock",
+      "hold": {
+       "thing": "box",
+       "text": "SWEATER"
+      }
+     },
+     {
+      "on": "horse",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "You say, I love it. I'm going to wear it every day.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "grin",
+      "label": "LIE #1,204",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "And honestly? This one's fine. In one famous study, people kept a diary of every lie they told. On average, they told one or two a day.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "AVERAGE PERSON:\n1-2 LIES\nA DAY",
+      "signStyle": {
+       "bg": "#3a8f4b",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "day",
+      "cam": "close",
+      "who": [
+       "friend"
+      ],
+      "face": "smile",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "Most were tiny. I'm fine. I love it. Sorry, I didn't see your text. Lies that keep the peace.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "phone",
+       "text": "seen 2h ago"
+      }
+     },
+     {
+      "on": "peace",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "smile"
+     }
+    ]
+   },
+   {
+    "say": "Your grandma is happy. You're happy. The horse sweater goes in a drawer forever. Everybody wins.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "cool",
+      "do": "shrug"
+     }
+    ]
+   },
+   {
+    "say": "But you noticed something. That was easy. Easier than last time.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "smirk"
+     }
+    ]
+   },
+   {
+    "say": "Level three. Excuses.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "LEVEL 3\nEXCUSES",
+      "signStyle": {
+       "bg": "#1b1b1b",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     }
+    ],
+    "chapter": "Level 3: Excuses"
+   },
+   {
+    "say": "You get your first job. You're late on the first day. Your boss asks why. You say, traffic.",
+    "shots": [
+     {
+      "place": "office",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "nervous",
+      "do": "run"
+     },
+     {
+      "on": "why",
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "mad"
+     },
+     {
+      "on": "traffic",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cool"
+     }
+    ]
+   },
+   {
+    "say": "There was no traffic. You were watching videos in the parking lot.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "insert",
+      "thing": "car"
+     },
+     {
+      "on": "parking",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "laugh",
+      "hold": "phone"
+     }
+    ]
+   },
+   {
+    "say": "The next week, your grandma dies. Again. That's the third time this year. She's been very brave about it.",
+    "shots": [
+     {
+      "place": "office",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "cry"
+     },
+     {
+      "on": "third",
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "confused",
+      "label": "GRANDMA DEATHS: 3",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Your boss sends flowers to the funeral. The funeral home calls you, confused. You tell them there must be another you. There isn't.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": "flower"
+     },
+     {
+      "on": "isn't",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "nervous"
+     }
+    ]
+   },
+   {
+    "say": "Your real grandma is at home, knitting another horse sweater.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "insert",
+      "thing": {
+       "thing": "box",
+       "text": "SWEATER #2"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Level four. The r\u00e9sum\u00e9.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "LEVEL 4\nTHE RESUME",
+      "signStyle": {
+       "bg": "#1b1b1b",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     }
+    ],
+    "chapter": "Level 4: The r\u00e9sum\u00e9"
+   },
+   {
+    "say": "You want a better job. So you write a better you. Harvard. Fluent in Spanish. Black belt in karate.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "determined",
+      "do": "type"
+     },
+     {
+      "on": "Harvard",
+      "cam": "insert",
+      "thing": {
+       "thing": "note",
+       "text": "HARVARD\nSPANISH\nKARATE"
+      }
+     },
+     {
+      "on": "karate",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cool"
+     }
+    ]
+   },
+   {
+    "say": "You went to a community college for one semester. You know how to say taco. You've never kicked anything.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "REAL RESUME:\n1 SEMESTER\n\"TACO\"",
+      "signStyle": {
+       "bg": "#1b1b1b",
+       "ink": "#e14b4b"
+      }
+     }
+    ]
+   },
+   {
+    "say": "You get the job. On the first day, your new boss says, great news, our biggest client only speaks Spanish. He's all yours.",
+    "shots": [
+     {
+      "place": "office",
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "happy",
+      "do": "point"
+     },
+     {
+      "on": "yours",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "The meeting lasts an hour. You say taco fourteen times. Somehow, he signs the deal.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "you",
+       "client"
+      ],
+      "face": {
+       "you": "nervous",
+       "client": "confused"
+      }
+     },
+     {
+      "on": "fourteen",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "grin",
+      "do": "talk",
+      "label": "TACO x14",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "signs",
+      "cam": "close",
+      "who": [
+       "client"
+      ],
+      "face": "happy",
+      "do": "give"
+     }
+    ]
+   },
+   {
+    "say": "Then he invites you to his karate class. You spend the weekend watching videos. On Monday, you break your wrist on a foam mat.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "determined",
+      "hold": "phone"
+     },
+     {
+      "on": "wrist",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cry",
+      "fx": "shake",
+      "label": "OUCH",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "You tell everyone it happened in a street fight. Four guys. You won.",
+    "shots": [
+     {
+      "place": "office",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "cool",
+      "label": "\"4 GUYS\"",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "You don't feel guilty. You feel like a genius. And that's the part you should be worried about.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "you"
+      ],
+      "face": "proud",
+      "do": "flex",
+      "fx": "confetti"
+     },
+     {
+      "on": "worried",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "smirk"
+     }
+    ]
+   },
+   {
+    "say": "Level five. Your brain stops caring.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "LEVEL 5\nNO MORE GUILT",
+      "signStyle": {
+       "bg": "#1b1b1b",
+       "ink": "#e14b4b"
+      },
+      "fx": "flash"
+     }
+    ],
+    "chapter": "Level 5: Your brain stops caring"
+   },
+   {
+    "say": "Remember how bad that first lie felt? The cookie? Your heart was pounding. That feeling has a home in your brain, in a spot called the amygdala.",
+    "shots": [
+     {
+      "place": "kitchen",
+      "cam": "face",
+      "who": [
+       "kid"
+      ],
+      "face": "nervous"
+     },
+     {
+      "on": "amygdala",
+      "cam": "sign",
+      "sign": "AMYGDALA:\nTHE GUILT ALARM",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      }
+     }
+    ]
+   },
+   {
+    "say": "In one brain scan study, researchers at University College London let people lie for money, over and over.",
+    "shots": [
+     {
+      "place": "hosp",
+      "cam": "medium",
+      "who": [
+       "doc"
+      ],
+      "face": "smile",
+      "hold": "money"
+     },
+     {
+      "on": "over",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "grin",
+      "hold": "money"
+     }
+    ]
+   },
+   {
+    "say": "Every time they lied, that alarm in the brain got quieter. And as it got quieter, the lies got bigger.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "MORE LIES\n=\nQUIETER ALARM",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      }
+     },
+     {
+      "on": "bigger",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "evil",
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "It's like living next to a train track. At first, every train wakes you up. After a year, you sleep right through it.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "do": "sleep"
+     },
+     {
+      "on": "through",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sleep"
+     }
+    ]
+   },
+   {
+    "say": "Your guilt alarm isn't broken. You just trained it to stop ringing.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cool"
+     }
+    ]
+   },
+   {
+    "say": "And honestly, I think this is the scariest level. Nothing bad happens here. You just quietly become a different person.",
+    "shots": [
+     {
+      "place": "dark",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "neutral"
+     }
+    ]
+   },
+   {
+    "say": "Level six. The second life.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "LEVEL 6\nTHE SECOND LIFE",
+      "signStyle": {
+       "bg": "#1b1b1b",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     }
+    ],
+    "chapter": "Level 6: The second life"
+   },
+   {
+    "say": "You meet someone on a dating app. They ask what you do. You say, I'm a pilot.",
+    "shots": [
+     {
+      "place": "cafe",
+      "cam": "two",
+      "who": [
+       "gf",
+       "you"
+      ],
+      "face": {
+       "gf": "love",
+       "you": "cool"
+      }
+     },
+     {
+      "on": "pilot",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cool",
+      "label": "\"PILOT\"",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "You are not a pilot. You've been on a plane twice. Both times you cried during takeoff.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cry"
+     }
+    ]
+   },
+   {
+    "say": "But now you're committed. You buy a pilot uniform online. You learn words like altitude and turbulence. You disappear for four days a week, and sit in a motel watching TV.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "insert",
+      "thing": {
+       "thing": "box",
+       "text": "PILOT\nUNIFORM"
+      }
+     },
+     {
+      "on": "turbulence",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "determined",
+      "do": "talk"
+     },
+     {
+      "on": "motel",
+      "place": "street",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "bored",
+      "do": "sit"
+     }
+    ]
+   },
+   {
+    "say": "Your partner's dad asks about your last flight. You say, oh, just the usual. Tokyo. Bit of turbulence. He says, I'm a pilot. Which airline?",
+    "shots": [
+     {
+      "place": "kitchen",
+      "cam": "two",
+      "who": [
+       "you",
+       "dad"
+      ],
+      "face": {
+       "you": "cool",
+       "dad": "smile"
+      }
+     },
+     {
+      "on": "pilot",
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "smirk"
+     },
+     {
+      "on": "airline",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "You panic and say, it's a private airline. Very exclusive. Mostly dolphins.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "nervous",
+      "do": "talk"
+     },
+     {
+      "on": "dolphins",
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "confused"
+     }
+    ]
+   },
+   {
+    "say": "You say, the big one. He just stares at you. You eat the rest of dinner in complete silence.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "nervous"
+     },
+     {
+      "on": "silence",
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "mad"
+     }
+    ]
+   },
+   {
+    "say": "Level seven. The spreadsheet.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "LEVEL 7\nTHE SPREADSHEET",
+      "signStyle": {
+       "bg": "#1b1b1b",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     }
+    ],
+    "chapter": "Level 7: The spreadsheet"
+   },
+   {
+    "say": "Here's the problem with lying. The truth only needs to be remembered once. A lie needs to be managed.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "worried"
+     }
+    ]
+   },
+   {
+    "say": "Which grandma died? Which school did you go to? Which airline is the big one? You start a spreadsheet. It has tabs.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "note",
+       "text": "LIES.xlsx\n47 TABS"
+      }
+     },
+     {
+      "on": "tabs",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "Studies on lying back this up. Lying is harder on your brain than telling the truth. You have to invent the story, watch the other person, hold back the real answer, and keep everything straight.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "LYING =\nHARD MODE\nFOR YOUR BRAIN",
+      "signStyle": {
+       "bg": "#2b6ba8",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "straight",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "nervous",
+      "do": "headhold"
+     }
+    ]
+   },
+   {
+    "say": "You're exhausted. You lie in bed at night, rehearsing your life like it's a play you're starring in.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "worried",
+      "do": "lie"
+     }
+    ]
+   },
+   {
+    "say": "And it's not just you who gets tired. The people around you start to notice the little cracks. A story that changed. A date that doesn't add up.",
+    "shots": [
+     {
+      "place": "cafe",
+      "cam": "close",
+      "who": [
+       "gf"
+      ],
+      "face": "confused"
+     },
+     {
+      "on": "add",
+      "cam": "close",
+      "who": [
+       "gf"
+      ],
+      "face": "mad"
+     }
+    ]
+   },
+   {
+    "say": "Your partner finds a receipt from a motel ten minutes from your house, on a day you were supposedly in Tokyo.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "note",
+       "text": "MOTEL\n4 NIGHTS"
+      }
+     },
+     {
+      "on": "Tokyo",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "You say, layover. She doesn't say anything. She doesn't have to.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "nervous"
+     },
+     {
+      "on": "have",
+      "cam": "close",
+      "who": [
+       "gf"
+      ],
+      "face": "sad"
+     }
+    ]
+   },
+   {
+    "say": "Some nights, you forget which version of you is real.",
+    "shots": [
+     {
+      "place": "dark",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "confused"
+     }
+    ]
+   },
+   {
+    "say": "Level eight. The money.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "LEVEL 8\nTHE MONEY",
+      "signStyle": {
+       "bg": "#1b1b1b",
+       "ink": "#3ddc84"
+      },
+      "fx": "flash"
+     }
+    ],
+    "chapter": "Level 8: The money"
+   },
+   {
+    "say": "Being a fake pilot is expensive. The motel. The uniform. The fake souvenirs from Tokyo.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "sad",
+      "hold": "bag"
+     },
+     {
+      "on": "Tokyo",
+      "cam": "insert",
+      "thing": {
+       "thing": "gift",
+       "text": "TOKYO"
+      }
+     }
+    ]
+   },
+   {
+    "say": "So you tell your mom about an amazing investment opportunity. Guaranteed returns. Can't lose. She gives you her savings.",
+    "shots": [
+     {
+      "place": "kitchen",
+      "cam": "two",
+      "who": [
+       "you",
+       "mom"
+      ],
+      "face": {
+       "you": "grin",
+       "mom": "happy"
+      }
+     },
+     {
+      "on": "savings",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "smile",
+      "hold": "moneypile"
+     }
+    ]
+   },
+   {
+    "say": "There is no investment. There is only the motel.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "neutral"
+     }
+    ]
+   },
+   {
+    "say": "Here's a strange fact. When researchers surveyed a thousand Americans, about half of all the lies reported came from just five percent of people.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "HALF OF ALL LIES\nCOME FROM\n5% OF PEOPLE",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "five",
+      "cam": "close",
+      "who": [
+       "friend"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "Most people are pretty honest, most of the time. A few people are doing an unbelievable amount of the lying. Congratulations. You're in the five percent.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "proud",
+      "hold": "trophy",
+      "label": "TOP 5% LIAR",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "Quick pause. Be honest in the comments. What level do you think you're on right now? And yes, I'll know if you lie.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "COMMENT:\nWHAT LEVEL\nARE YOU?",
+      "signStyle": {
+       "bg": "#f0c419",
+       "ink": "#1b1b1b"
+      }
+     },
+     {
+      "on": "lie",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "smirk"
+     }
+    ]
+   },
+   {
+    "say": "Level nine. The lie detector.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "LEVEL 9\nLIE DETECTOR",
+      "signStyle": {
+       "bg": "#1b1b1b",
+       "ink": "#e14b4b"
+      },
+      "fx": "flash"
+     }
+    ],
+    "chapter": "Level 9: The lie detector"
+   },
+   {
+    "say": "Your mom wants her money back. There is no money. So she calls the police.",
+    "shots": [
+     {
+      "place": "kitchen",
+      "cam": "close",
+      "who": [
+       "mom"
+      ],
+      "face": "angry",
+      "hold": "phone"
+     },
+     {
+      "on": "police",
+      "cam": "medium",
+      "who": [
+       "cop"
+      ],
+      "face": "mad",
+      "do": "walk"
+     }
+    ]
+   },
+   {
+    "say": "They ask if you'll take a lie detector test. You say, absolutely. You have nothing to hide. Which is, of course, a lie.",
+    "shots": [
+     {
+      "place": "station",
+      "cam": "two",
+      "who": [
+       "cop",
+       "you"
+      ],
+      "face": {
+       "cop": "neutral",
+       "you": "cool"
+      }
+     },
+     {
+      "on": "lie",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "smirk"
+     }
+    ]
+   },
+   {
+    "say": "Here's the thing nobody tells you about lie detectors. They don't detect lies. They measure your heart rate, breathing and sweat. Basically, they detect stress.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "machine",
+       "text": "STRESS"
+      }
+     },
+     {
+      "on": "stress",
+      "cam": "sign",
+      "sign": "POLYGRAPH\n=\nSTRESS METER",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#7fd1c8"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Nervous innocent people can fail. Calm liars can pass. A big review by US scientists found they just aren't reliable enough to trust on their own.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "cop"
+      ],
+      "face": "confused"
+     },
+     {
+      "on": "own",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cool"
+     }
+    ]
+   },
+   {
+    "say": "And you? You've trained your guilt alarm for years. You're the calmest person who has ever sat in that chair.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "cool",
+      "do": "sit"
+     }
+    ]
+   },
+   {
+    "say": "You pass. You walk out smiling. And your mom hires a lawyer.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "you"
+      ],
+      "face": "proud",
+      "do": "walk",
+      "label": "PASSED",
+      "labelColor": "#3ddc84"
+     },
+     {
+      "on": "lawyer",
+      "place": "kitchen",
+      "cam": "face",
+      "who": [
+       "mom"
+      ],
+      "face": "evil"
+     }
+    ]
+   },
+   {
+    "say": "Level ten. The courtroom. Which is where we started.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "LEVEL 10\nUNDER OATH",
+      "signStyle": {
+       "bg": "#1b1b1b",
+       "ink": "#e14b4b"
+      },
+      "fx": "flash"
+     },
+     {
+      "on": "started",
+      "place": "court",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "nervous"
+     }
+    ],
+    "chapter": "Level 10: The courtroom"
+   },
+   {
+    "say": "Lying in court, under oath, isn't a white lie. It's a crime called perjury. And it can mean years in prison.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "PERJURY:\nLYING\nUNDER OATH",
+      "signStyle": {
+       "bg": "#1b1b1b",
+       "ink": "#e14b4b"
+      }
+     },
+     {
+      "on": "prison",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "scared"
+     }
+    ]
+   },
+   {
+    "say": "The lawyer asks you about the money. You start to answer. And you realize you don't remember which lie you told.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "judge"
+      ],
+      "face": "mad"
+     },
+     {
+      "on": "which",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "The spreadsheet is at home. Tab forty seven. You open your mouth, and nothing comes out.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "note",
+       "text": "TAB 47"
+      }
+     },
+     {
+      "on": "nothing",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "Then your mom stands up. She asks the judge if she can ask you one question.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "mom"
+      ],
+      "face": "sad",
+      "do": "pointup"
+     },
+     {
+      "on": "question",
+      "cam": "close",
+      "who": [
+       "judge"
+      ],
+      "face": "confused",
+      "do": "nod"
+     }
+    ]
+   },
+   {
+    "say": "She looks at you and says, when you were four, did you eat that cookie?",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "mom"
+      ],
+      "face": "sad"
+     },
+     {
+      "on": "cookie",
+      "place": "kitchen",
+      "cam": "insert",
+      "thing": {
+       "thing": "food",
+       "text": "4 LEFT"
+      }
+     }
+    ]
+   },
+   {
+    "say": "The whole room is silent. And for the first time in thirty years, you tell the truth. Yes. I ate the cookie.",
+    "shots": [
+     {
+      "place": "court",
+      "cam": "wide",
+      "who": [
+       "you"
+      ],
+      "face": "cry",
+      "extrasFace": "shock"
+     },
+     {
+      "on": "Yes",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cry",
+      "label": "TRUTH #1",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "And then the rest comes out. The traffic. The grandmas. Harvard. Taco. The pilot. The motel. All of it.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "cry",
+      "do": "talk"
+     },
+     {
+      "on": "pilot",
+      "cam": "close",
+      "who": [
+       "gf"
+      ],
+      "face": "angry"
+     },
+     {
+      "on": "motel",
+      "cam": "close",
+      "who": [
+       "dad"
+      ],
+      "face": "smirk"
+     }
+    ]
+   },
+   {
+    "say": "It takes four hours. It's the easiest four hours of your life. You don't have to remember anything. You just say what happened.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "sad",
+      "do": "talk"
+     },
+     {
+      "on": "happened",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "smile"
+     }
+    ]
+   },
+   {
+    "say": "You still have to pay your mom back. Every cent. It takes six years. You work at a real job, under your real name, with your real r\u00e9sum\u00e9.",
+    "shots": [
+     {
+      "place": "office",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "neutral",
+      "do": "type"
+     },
+     {
+      "on": "r\u00e9sum\u00e9",
+      "cam": "insert",
+      "thing": {
+       "thing": "note",
+       "text": "1 SEMESTER\n\"TACO\""
+      }
+     }
+    ],
+    "chapter": "The truth"
+   },
+   {
+    "say": "Your guilt alarm comes back, slowly. Turns out it wasn't gone. It was just waiting for you to stop drowning it out.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sad"
+     }
+    ]
+   },
+   {
+    "say": "So here's what I think. The big lies aren't the dangerous ones. Everybody can see those coming. The dangerous ones are the easy ones, because every easy lie makes the next one easier.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "neutral"
+     },
+     {
+      "on": "easier",
+      "cam": "sign",
+      "sign": "EASY LIES\n=\nLEVEL UP",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Oh, and on your thirty fifth birthday, your grandma knits you another sweater. It's orange. It's itchy. It has a horse on it.",
+    "shots": [
+     {
+      "place": "home",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "shock",
+      "hold": {
+       "thing": "box",
+       "text": "SWEATER #3"
+      }
+     }
+    ]
+   },
+   {
+    "say": "You take a deep breath, look her in the eyes, and say, I love it.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "grin"
+     },
+     {
+      "on": "love",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "evil",
+      "label": "LEVEL 2",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "Some levels are worth keeping.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "SUBSCRIBE FOR\nTHE NEXT LEVEL",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "whatif-never-stop-talking",
   "title": "What If You Could NEVER Stop Talking? (10 Worst Things)",
   "aspect": "landscape",
@@ -2729,8 +4705,7 @@
   ],
   "voice": {
    "free": "en-US-AndrewMultilingualNeural",
-   "rate": "+2%",
-   "shift": 1.3
+   "rate": "+4%"
   },
   "cast": {
    "you": {
