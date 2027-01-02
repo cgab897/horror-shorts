@@ -2631,7 +2631,8 @@
    "Serota, Levine & Boster (2010), Human Communication Research: most lies come from a few prolific liars",
    "Garrett, Lazzaro, Ariely & Sharot (2016), Nature Neuroscience: the brain adapts to dishonesty",
    "Vrij et al. (2008), Law and Human Behavior: lying is harder on the brain than telling the truth",
-   "National Research Council (2003), The Polygraph and Lie Detection"
+   "National Research Council (2003), The Polygraph and Lie Detection",
+   "Bond & DePaulo (2006), Personality and Social Psychology Review: people detect lies about 54% of the time"
   ],
   "tags": [
    "every level of",
@@ -2721,7 +2722,8 @@
   ],
   "voice": {
    "free": "en-US-AndrewMultilingualNeural",
-   "rate": "+4%"
+   "rate": "-2%",
+   "flow": true
   },
   "cast": {
    "you": {
@@ -2872,19 +2874,23 @@
   "places": {
    "court": {
     "kind": "hall",
-    "extras": 10
+    "extras": 10,
+    "bg": "a wooden courtroom interior seen from the front, judge's bench, american flag, wood paneling, witness stand"
    },
    "kitchen": {
     "kind": "kitchen",
-    "extras": 0
+    "extras": 0,
+    "bg": "a cozy family kitchen interior, cabinets, fridge, counter with a cookie jar, window"
    },
    "home": {
     "kind": "living",
-    "extras": 0
+    "extras": 0,
+    "bg": "a cozy living room interior, couch, armchair, tv, lamp, rug, family photos on the wall"
    },
    "office": {
     "kind": "office",
-    "extras": 4
+    "extras": 4,
+    "bg": "a modern office interior, desks with computers, potted plants, big windows, city view"
    },
    "street": {
     "kind": "street",
@@ -2895,28 +2901,34 @@
      "DINER",
      "TACOS"
     ],
-    "extras": 2
+    "extras": 2,
+    "bg": "a city street at night, a cheap roadside motel with a neon MOTEL sign, a diner, street lights"
    },
    "hosp": {
     "kind": "hospital",
-    "extras": 2
+    "extras": 2,
+    "bg": "a bright science lab with a brain scanner machine, monitors, white walls"
    },
    "room": {
     "kind": "bedroom",
     "time": "night",
-    "extras": 0
+    "extras": 0,
+    "bg": "a bedroom at night, unmade bed, desk, moonlight through the window"
    },
    "dark": {
     "kind": "dark",
-    "extras": 0
+    "extras": 0,
+    "bg": "a dark empty room lit by a single hanging bulb, moody shadows"
    },
    "cafe": {
     "kind": "shop",
-    "extras": 4
+    "extras": 4,
+    "bg": "a cozy coffee shop interior, counter, tables, warm lights, big window"
    },
    "station": {
     "kind": "office",
-    "extras": 2
+    "extras": 2,
+    "bg": "a police station interrogation room, metal table, two chairs, one-way mirror, fluorescent light"
    }
   },
   "lines": [
@@ -4001,6 +4013,77 @@
     ]
    },
    {
+    "say": "You'd think someone would have caught you by now. But here's the thing about catching liars. Most people think a liar looks away, or fidgets, or touches their nose.",
+    "shots": [
+     {
+      "cam": "two",
+      "place": "cafe",
+      "who": [
+       "gf",
+       "you"
+      ],
+      "face": {
+       "gf": "confused",
+       "you": "cool"
+      }
+     },
+     {
+      "on": "nose",
+      "cam": "face",
+      "place": "cafe",
+      "who": [
+       "you"
+      ],
+      "face": "smirk"
+     }
+    ]
+   },
+   {
+    "say": "Scientists have tested this for decades. When researchers combined over two hundred studies, people caught lies about fifty four percent of the time. That's barely better than flipping a coin.",
+    "shots": [
+     {
+      "cam": "sign",
+      "place": "cafe",
+      "sign": "PEOPLE SPOT LIES\n54% OF THE TIME",
+      "signStyle": {
+       "bg": "#2b6ba8",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "coin",
+      "cam": "insert",
+      "place": "cafe",
+      "thing": {
+       "thing": "money",
+       "text": "HEADS?"
+      }
+     }
+    ]
+   },
+   {
+    "say": "There's no magic tell. No twitch that gives you away. The people around you aren't catching the lies. They're just slowly getting tired of them.",
+    "shots": [
+     {
+      "cam": "close",
+      "place": "cafe",
+      "who": [
+       "gf"
+      ],
+      "face": "bored"
+     },
+     {
+      "on": "tired",
+      "cam": "face",
+      "place": "cafe",
+      "who": [
+       "gf"
+      ],
+      "face": "sad"
+     }
+    ]
+   },
+   {
     "say": "Level eight. The money.",
     "shots": [
      {
@@ -4586,7 +4669,8 @@
      }
     ]
    }
-  ]
+  ],
+  "style": "stick"
  },
  {
   "id": "whatif-never-stop-talking",
@@ -4705,7 +4789,8 @@
   ],
   "voice": {
    "free": "en-US-AndrewMultilingualNeural",
-   "rate": "+4%"
+   "rate": "-2%",
+   "flow": true
   },
   "cast": {
    "you": {
@@ -4789,44 +4874,54 @@
      "DINER",
      "MOTEL"
     ],
-    "extras": 4
+    "extras": 4,
+    "bg": "a busy city street at night with shops, neon signs and street lights"
    },
    "room": {
     "kind": "bedroom",
-    "extras": 0
+    "extras": 0,
+    "bg": "a cozy bedroom, bed, desk, posters, window"
    },
    "sub": {
     "kind": "suburb",
-    "extras": 4
+    "extras": 4,
+    "bg": "a sunny suburban street with houses, lawns and trees"
    },
    "office": {
     "kind": "office",
-    "extras": 4
+    "extras": 4,
+    "bg": "a modern office interior, desks with computers, potted plants, big windows"
    },
    "kitchen": {
     "kind": "kitchen",
-    "extras": 0
+    "extras": 0,
+    "bg": "a cozy family kitchen interior, cabinets, fridge, dining table"
    },
    "dark": {
     "kind": "dark",
-    "extras": 0
+    "extras": 0,
+    "bg": "a dark empty room lit by a single lamp, moody shadows"
    },
    "class": {
     "kind": "classroom",
     "board": "QUIET PLEASE",
-    "extras": 6
+    "extras": 6,
+    "bg": "a school classroom with desks, a chalkboard and windows"
    },
    "hosp": {
     "kind": "hospital",
-    "extras": 2
+    "extras": 2,
+    "bg": "a clean hospital room, hospital bed, monitors, white walls"
    },
    "hall": {
     "kind": "hall",
-    "extras": 8
+    "extras": 8,
+    "bg": "the inside of a grand government senate chamber with rows of wooden desks and a podium"
    },
    "square": {
     "kind": "square",
-    "extras": 10
+    "extras": 10,
+    "bg": "a big town square in daytime with a fountain, shops and a clock tower"
    }
   },
   "lines": [
@@ -5868,6 +5963,65 @@
     ]
    },
    {
+    "say": "Quick pause, because I have a confession. When I first wrote this list, I thought number ten would be the worst. Two hundred thousand words a day sounded like the nightmare.",
+    "shots": [
+     {
+      "cam": "close",
+      "place": "room",
+      "who": [
+       "you"
+      ],
+      "face": "nervous",
+      "do": "shrug"
+     },
+     {
+      "on": "nightmare",
+      "cam": "face",
+      "place": "room",
+      "who": [
+       "you"
+      ],
+      "face": "scared"
+     }
+    ]
+   },
+   {
+    "say": "I was wrong. It's the thirst. Imagine being thirsty for an entire year and never getting a quiet second to drink. That one would break me first.",
+    "shots": [
+     {
+      "cam": "insert",
+      "place": "kitchen",
+      "thing": {
+       "thing": "bottle",
+       "text": "WATER"
+      }
+     },
+     {
+      "on": "break",
+      "cam": "face",
+      "place": "kitchen",
+      "who": [
+       "you"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "Which one would break you first? Tell me in the comments. Then keep watching, because the top four get a lot worse.",
+    "shots": [
+     {
+      "cam": "sign",
+      "place": "room",
+      "sign": "WHICH ONE\nBREAKS YOU?",
+      "signStyle": {
+       "bg": "#f0c419",
+       "ink": "#1b1b1b"
+      }
+     }
+    ]
+   },
+   {
     "say": "Number four. You can't hear anyone else.",
     "shots": [
      {
@@ -6643,6 +6797,7 @@
      }
     ]
    }
-  ]
+  ],
+  "style": "stick"
  }
 ]

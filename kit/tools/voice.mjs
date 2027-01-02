@@ -73,7 +73,7 @@ function estimate(text, wav, dur) { // no word times from the voice: spread the 
 }
 const lines = story.lines || []; const pieces = [], WORDS = [], LINES = []; let T = 0.15;
 const sil = join(CACHE, 'sil.wav'); ff(['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', '1', sil]);
-for (let li = 0; li < lines.length; li++) {
+if (!V.flow) for (let li = 0; li < lines.length; li++) {
   const text = spoken(lines[li].say), key = createHash('sha1').update([provider, voiceId, rate, pitch, V.model || '', text].join('|')).digest('hex').slice(0, 16);
   const wav = join(CACHE, key + '.wav'), meta = join(CACHE, key + '.json');
   if (!existsSync(wav) || !existsSync(meta)) {
@@ -105,6 +105,39 @@ for (let li = 0; li < lines.length; li++) {
   LINES.push({ t: +T.toFixed(3), e: +(T + dur).toFixed(3) }); pieces.push(pcm);
   const gapN = Math.round((lines[li].pause ?? pause) * 44100); pieces.push(Buffer.alloc(gapN * 2));
   T += dur + gapN / 44100;
+}
+// "flow": true (long-form): voice whole paragraphs in one go so the tone carries across lines, then trim the
+// voice's long pauses (about 0.45 s at every comma and period) down to natural lengths, keeping the word times exact
+if (V.flow) {
+  const maxC = V.chunk || 650, chunks = []; let cur = [], len = 0;
+  lines.forEach((L, li) => { if (cur.length && (L.chapter || len + L.say.length > maxC)) { chunks.push(cur); cur = []; len = 0; } cur.push(li); len += L.say.length; });
+  if (cur.length) chunks.push(cur);
+  const SR = 44100, capS = V.gapSentence ?? 0.3, capC = V.gapComma ?? 0.14, between = V.chunkPause ?? 0.36;
+  for (const [ci, ids] of chunks.entries()) {
+    const text = ids.map((i) => spoken(lines[i].say)).join(' '), key = createHash('sha1').update(['flow', provider, voiceId, rate, pitch, text].join('|')).digest('hex').slice(0, 16);
+    const wav = join(CACHE, key + '.wav'), meta = join(CACHE, key + '.json');
+    if (!existsSync(wav) || !existsSync(meta)) {
+      process.stdout.write(`voicing part ${ci + 1}/${chunks.length}: ${text.slice(0, 60)}\n`);
+      let r; for (let k = 0; k < 7; k++) { try { r = await edgeLine(text); break; } catch (e) { if (k === 6) { console.error('VOICE FAILED:', e.message); process.exit(1); } console.log(`voice retry ${k + 1} in ${3 * (k + 1)} s`); await new Promise((ok) => setTimeout(ok, 3000 * (k + 1))); } }
+      const raw = join(CACHE, key + '.' + r.ext); writeFileSync(raw, r.audio);
+      const lead = r.words.length ? Math.max(0, r.words[0].t - 0.04) : 0;
+      ff(['-i', raw, '-ss', lead.toFixed(3), '-af', 'areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse', '-ar', '44100', '-ac', '1', wav]);
+      writeFileSync(meta, JSON.stringify(r.words.map((w) => ({ ...w, t: w.t - lead, e: w.e - lead }))));
+    }
+    const pcm = spawnSync('ffmpeg', ['-loglevel', 'error', '-i', wav, '-f', 's16le', '-ac', '1', '-ar', '44100', '-'], { maxBuffer: 1 << 28 }).stdout;
+    const dur = pcm.length / 2 / SR; let said = JSON.parse(readFileSync(meta, 'utf8')); if (!said.length) said = estimate(text, wav, dur);
+    const written = ids.flatMap((i) => spoken(lines[i].say).split(/\s+/).filter(Boolean).map((w) => ({ w, li: i })));
+    const al = align(written.map((x) => x.w), said, dur);
+    const cuts = []; // [start, end] seconds of silence to remove
+    for (let j = 0; j + 1 < al.length; j++) { const g = al[j + 1].t - al[j].e, cap = /[.!?]["'\u201d)]*$/.test(al[j].w) ? capS : /[,;:\u2014\u2013-]["'\u201d)]*$/.test(al[j].w) ? capC : null;
+      if (cap !== null && g > cap + 0.03) { const mid = (al[j].e + al[j + 1].t) / 2, half = (g - cap) / 2; cuts.push([mid - half, mid + half]); } }
+    const keep = []; let pos = 0; for (const [a, b] of cuts) { keep.push(pcm.subarray(Math.round(pos * SR) * 2, Math.round(a * SR) * 2)); pos = b; } keep.push(pcm.subarray(Math.round(pos * SR) * 2));
+    const out = Buffer.concat(keep), nd = out.length / 2 / SR;
+    const mapT = (t) => { let d = 0; for (const [a, b] of cuts) { if (t >= b) d += b - a; else if (t > a) d += t - a; } return t - d; };
+    al.forEach((w, j) => WORDS.push({ w: w.w, t: +(T + mapT(w.t)).toFixed(3), e: +(T + Math.min(mapT(w.e), nd)).toFixed(3), line: written[j].li }));
+    for (const i of ids) { const lw = WORDS.filter((w) => w.line === i); LINES[i] = { t: lw.length ? lw[0].t : +T.toFixed(3), e: lw.length ? lw[lw.length - 1].e : +T.toFixed(3) }; }
+    pieces.push(out); const gapN = Math.round(between * SR); pieces.push(Buffer.alloc(gapN * 2)); T += nd + gapN / SR;
+  }
 }
 // join sample-exactly (an ffmpeg concat list snaps silence cuts to ~93 ms blocks, so the voice drifted late line by line)
 { const lead = Buffer.alloc(Math.round(0.15 * 44100) * 2), raw = join(VD, 'voice.raw'); writeFileSync(raw, Buffer.concat([lead, ...pieces]));

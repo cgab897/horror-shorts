@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>stick</title>
+<style>@font-face { font-family: 'Lilita One'; src: url('../assets/fonts/LilitaOne-Regular.ttf'); } html, body { margin: 0; background: #000; }</style>
+</head><body><canvas id="c"></canvas>
+<script type="module">
+import { drawShot } from './stick.js';
+const q = new URLSearchParams(location.search), W = +(q.get('w') || 2304), H = +(q.get('h') || 1296), dir = q.get('dir');
+const cv = document.getElementById('c'); cv.width = W; cv.height = H; const ctx = cv.getContext('2d');
+try {
+  await document.fonts.load('100px "Lilita One"');
+  const story = await (await fetch(`${dir}/story.json`)).json(), plan = await (await fetch(`${dir}/out/plan.json`)).json();
+  const flat = []; for (const L of story.lines) for (const s of L.shots) flat.push(s);
+  const imgs = {};
+  const bgFor = (place) => imgs[place] ??= new Promise((res) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = `${dir}/out/bg/${place}.jpg`; });
+  window.COUNT = plan.shots.length;
+  window.draw = async (i) => { const p = plan.shots[i], s = { ...(flat[i] || {}), ...p }; const bg = await bgFor(s.place); ctx.clearRect(0, 0, W, H); drawShot(ctx, W, H, story, s, bg, i); return cv.toDataURL('image/jpeg', 0.92); };
+  window.READY = true;
+} catch (e) { console.error('FAILED ' + (e.stack || e)); window.FAILED = String(e); }
+</script></body></html>

@@ -1,4 +1,4 @@
-"""Long-form (16:9) episodes, rendered in chunks on several machines.
+"""Long-form (16:9) episodes. "stick" episodes are drawn stills made on one machine; older 3D ones render in chunks.
 
     python -m shorts long prep   [--story id]   # voice the next episode, print the chunk list
     python -m shorts long chunk  --story id --index i --from s --to s
@@ -70,6 +70,13 @@ def prep(story_id=None):
     _node("tools/voice.mjs", str(work))
     _node("tools/render.mjs", str(work), "plan")
     dur = json.loads((work / "out" / "plan.json").read_text())["duration"]
+    if story.get("style") == "stick":
+        # stills, not animation: one machine paints the backgrounds and makes the whole picture
+        chunks = [{"index": 0, "from": 0, "to": round(dur + 1, 3), "stick": True}]
+        print(f"[long] {dur:.0f}s, stick style -> 1 render job", flush=True)
+        _gh_output("story", story["id"])
+        _gh_output("chunks", json.dumps(chunks))
+        return
     n = max(1, round(dur / CHUNK_SECONDS))
     step = dur / n
     chunks = [{"index": i, "from": round(i * step, 3), "to": round(dur + 1 if i == n - 1 else (i + 1) * step, 3)} for i in range(n)]
@@ -82,7 +89,12 @@ def prep(story_id=None):
 
 
 def chunk(story_id, index, t0, t1):
-    work = _work(_get(story_id))
+    story = _get(story_id)
+    work = _work(story)
+    if story.get("style") == "stick":
+        subprocess.run(["python", "tools/bg.py", str(work)], cwd=config.KIT_DIR, check=True)
+        _node("tools/stick.mjs", str(work), f"--name={int(index):03d}")
+        return
     _node("tools/render.mjs", str(work), "video", "--res=1080", f"--from={t0}", f"--to={t1}", f"--name={int(index):03d}", "--workers=4")
 
 

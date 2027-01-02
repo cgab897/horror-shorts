@@ -1,7 +1,7 @@
 name: Long-form episode
 
-# Every other day. One machine records the voice, up to 12 render the picture in
-# parallel chunks, and a last one joins them, mixes the sound and uploads.
+# Every other day. One machine records the voice; stick-style episodes are drawn on one
+# machine, older 3D ones render on up to 12 in parallel; a last one mixes and uploads.
 on:
   schedule:
     - cron: "17 14 */2 * *" # 14:17 UTC on odd days of the month
@@ -61,6 +61,17 @@ jobs:
         with:
           name: episode
           path: output/
+      - name: Install the background painter (stick style)
+        if: matrix.chunk.stick
+        run: |
+          pip install --index-url https://download.pytorch.org/whl/cpu torch==2.7.1
+          pip install diffusers==0.43.0 transformers==5.27.1 accelerate==1.16.0 pillow
+      - name: Cache the image model
+        if: matrix.chunk.stick
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-sdxl-turbo-fp16-v1
       - name: Render chunk ${{ matrix.chunk.index }}
         run: python -m shorts long chunk --story ${{ needs.prep.outputs.story }} --index ${{ matrix.chunk.index }} --from ${{ matrix.chunk.from }} --to ${{ matrix.chunk.to }}
       - uses: actions/upload-artifact@v4
