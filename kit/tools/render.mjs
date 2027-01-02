@@ -58,15 +58,17 @@ if (mode === 'stills' || mode === 'sheet') {
 await probe.b.close();
 
 // video: frames split across workers, one ffmpeg encode
-const fps = +(opt.fps || 30), workers = +(opt.workers || 3), N = Math.ceil(DUR * fps), tmp = join(OUT, '.frames');
+// --from=S --to=S renders only that stretch to out/picture_<--name>.mp4, so a long video can render on several machines and be joined
+const fps = +(opt.fps || 30), workers = +(opt.workers || 3), NALL = Math.ceil(DUR * fps), tmp = join(OUT, '.frames' + (opt.name ? '_' + opt.name : ''));
+const F0 = opt.from ? Math.max(0, Math.round(+opt.from * fps)) : 0, F1 = opt.to ? Math.min(NALL, Math.round(+opt.to * fps)) : NALL, N = F1 - F0;
 rmSync(tmp, { recursive: true, force: true }); mkdirSync(tmp, { recursive: true });
 let done = 0;
 await Promise.all(Array.from({ length: workers }, async (_, w) => {
   const { b, p } = await open();
-  for (let i = w; i < N; i += workers) { await grab(p, i / fps, join(tmp, `f_${String(i).padStart(5, '0')}.jpg`), 93); if (++done % fps === 0) process.stdout.write(`\rrendering ${Math.round(done / N * 100)}% (${(done / fps).toFixed(0)}s of ${DUR.toFixed(0)}s)`); }
+  for (let i = w; i < N; i += workers) { await grab(p, (F0 + i) / fps, join(tmp, `f_${String(i).padStart(5, '0')}.jpg`), 93); if (++done % fps === 0) process.stdout.write(`\rrendering ${Math.round(done / N * 100)}% (${(done / fps).toFixed(0)}s of ${DUR.toFixed(0)}s)`); }
   await b.close();
 }));
-const pic = join(OUT, 'picture.mp4');
+const pic = join(OUT, opt.name ? `picture_${opt.name}.mp4` : 'picture.mp4');
 const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(fps), '-i', join(tmp, 'f_%05d.jpg'), '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '17', '-preset', 'medium', '-movflags', '+faststart', pic], { stdio: 'inherit' });
 if (r.status === 0) rmSync(tmp, { recursive: true, force: true });
 console.log(`\rpicture -> ${pic}: ${N} frames in ${((Date.now() - t0) / 1000).toFixed(0)} s`);

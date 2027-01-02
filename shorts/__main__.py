@@ -81,12 +81,22 @@ def main():
     mk = sub.add_parser("make")
     mk.add_argument("--story", help="story id from stories/bank.json")
     mk.add_argument("--upload", action="store_true")
+    lg = sub.add_parser("long")
+    lg.add_argument("step", choices=["prep", "chunk", "finish"])
+    lg.add_argument("--story")
+    lg.add_argument("--index", type=int, default=0)
+    lg.add_argument("--from", dest="start", type=float, default=0)
+    lg.add_argument("--to", dest="end", type=float, default=0)
+    lg.add_argument("--upload", action="store_true")
     sub.add_parser("list")
     au = sub.add_parser("auth")
     au.add_argument("client_secret", help="OAuth client JSON downloaded from Google Cloud")
     args = parser.parse_args()
 
-    if args.cmd == "list":
+    if args.cmd == "long":
+        from .longform import main as long_main
+        long_main(args)
+    elif args.cmd == "list":
         posted = {p["id"] for p in stories.load_posted()}
         for s in stories.load_bank():
             words = len(stories.narration(s).split())

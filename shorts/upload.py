@@ -25,9 +25,10 @@ def upload(video_path, title, description, tags, privacy="private", category="24
     from googleapiclient.http import MediaFileUpload
 
     youtube = build("youtube", "v3", credentials=_credentials(), cache_discovery=False)
-    status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}
+    # containsSyntheticMedia: YouTube's "altered or synthetic content" box. Ticking it is the safe side of the AI rules.
+    status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
     if publish_at:
-        status = {"privacyStatus": "private", "publishAt": publish_at, "selfDeclaredMadeForKids": False}
+        status.update(privacyStatus="private", publishAt=publish_at)
     body = {
         "snippet": {
             "title": title[:100],
@@ -45,7 +46,7 @@ def upload(video_path, title, description, tags, privacy="private", category="24
         if progress:
             print(f"[upload] {int(progress.progress() * 100)}%", flush=True)
     video_id = response["id"]
-    print(f"[upload] done: https://youtube.com/shorts/{video_id}", flush=True)
+    print(f"[upload] done: https://youtube.com/watch?v={video_id}", flush=True)
     return video_id
 
 

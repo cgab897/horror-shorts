@@ -24,33 +24,11 @@ concurrency:
 jobs:
   make:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 110
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-          cache: npm
-          cache-dependency-path: kit/package-lock.json
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - uses: astral-sh/setup-uv@v6
-
-      - name: Install ffmpeg
-        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
-
-      - name: Install the renderer
-        working-directory: kit
-        run: |
-          npm ci --no-audit --no-fund
-          npx playwright install --with-deps chromium
-
-      - name: Install the YouTube uploader
-        run: pip install "google-api-python-client>=2.150" "google-auth>=2.35" "google-auth-oauthlib>=1.2"
+      - uses: ./.github/actions/setup
 
       - name: Download the background song
         # Not stored in the repo. If the download fails, the video uses generated music instead.
@@ -76,6 +54,8 @@ jobs:
           # Scheduled runs upload; manual runs upload only when the box is ticked.
           if [ -n "$YT_REFRESH_TOKEN" ] && [ "$UPLOAD_INPUT" != "false" ]; then
             args="$args --upload"
+            # Vary the upload time by up to 40 minutes so it doesn't land at the same minute every day
+            if [ "${{ github.event_name }}" = "schedule" ]; then sleep $((RANDOM % 2400)); fi
           else
             echo "::notice::Not uploading (no YouTube secrets, or upload unticked). The video is attached to this run."
           fi

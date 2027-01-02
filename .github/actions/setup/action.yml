@@ -1,0 +1,26 @@
+name: Set up the renderer
+description: Node, Python, ffmpeg, Chromium and the YouTube client
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: "22"
+        cache: npm
+        cache-dependency-path: kit/package-lock.json
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - uses: astral-sh/setup-uv@v6
+    - name: Install ffmpeg
+      shell: bash
+      run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+    - name: Install the renderer
+      shell: bash
+      working-directory: kit
+      run: |
+        npm ci --no-audit --no-fund
+        npx playwright install --with-deps chromium
+    - name: Install the YouTube uploader
+      shell: bash
+      run: pip install -q "google-api-python-client>=2.150" "google-auth>=2.35" "google-auth-oauthlib>=1.2"

@@ -1,0 +1,134 @@
+name: Long-form episode
+
+# Every other day. One machine records the voice, up to 12 render the picture in
+# parallel chunks, and a last one joins them, mixes the sound and uploads.
+on:
+  schedule:
+    - cron: "17 14 */2 * *" # 14:17 UTC on odd days of the month
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "Episode id from stories/long.json (blank = next unposted)"
+        required: false
+        default: ""
+      upload:
+        description: "Upload to YouTube"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: long-form-${{ github.event.inputs.story || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    outputs:
+      story: ${{ steps.prep.outputs.story }}
+      chunks: ${{ steps.prep.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - name: Voice the episode
+        id: prep
+        env:
+          STORY: ${{ github.event.inputs.story }}
+        run: python -m shorts long prep ${STORY:+--story $STORY}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: episode
+          path: output/
+          retention-days: 3
+
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: true
+      max-parallel: 12
+      matrix:
+        chunk: ${{ fromJSON(needs.prep.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - uses: actions/download-artifact@v4
+        with:
+          name: episode
+          path: output/
+      - name: Render chunk ${{ matrix.chunk.index }}
+        run: python -m shorts long chunk --story ${{ needs.prep.outputs.story }} --index ${{ matrix.chunk.index }} --from ${{ matrix.chunk.from }} --to ${{ matrix.chunk.to }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk.index }}
+          path: output/${{ needs.prep.outputs.story }}/out/picture_*.mp4
+          retention-days: 3
+
+  finish:
+    needs: [prep, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - uses: actions/download-artifact@v4
+        with:
+          name: episode
+          path: output/
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: output/${{ needs.prep.outputs.story }}/out/
+          merge-multiple: true
+      - name: Join, mix and upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'private' }}
+          UPLOAD_INPUT: ${{ github.event.inputs.upload }}
+        run: |
+          args="long finish --story ${{ needs.prep.outputs.story }}"
+          if [ -n "$YT_REFRESH_TOKEN" ] && [ "$UPLOAD_INPUT" != "false" ]; then
+            # Vary the upload time by up to an hour so it doesn't land at the same minute every time
+            if [ "${{ github.event_name }}" = "schedule" ]; then sleep $((RANDOM % 3600)); fi
+            args="$args --upload"
+          fi
+          python -m shorts $args
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: video
+          path: |
+            output/*/*.mp4
+            output/*/description.txt
+          retention-days: 14
+          if-no-files-found: ignore
+      - name: Record posted episode
+        run: |
+          if [ -z "$(git status --porcelain state/)" ]; then exit 0; fi
+          git config user.name "horror-shorts bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp -r state /tmp/mine
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 - <<'PY'
+          import json, pathlib
+          for mine in pathlib.Path("/tmp/mine").glob("*.json"):
+              cur = pathlib.Path("state") / mine.name
+              have = json.loads(cur.read_text()) if cur.exists() else []
+              seen = {(e["id"], e.get("video_id")) for e in have}
+              have += [e for e in json.loads(mine.read_text()) if (e["id"], e.get("video_id")) not in seen]
+              cur.write_text(json.dumps(have, indent=2) + "\n")
+          PY
+            git add state/
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Record posted episode"
+            git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 10 + 3))
+          done
+          exit 1

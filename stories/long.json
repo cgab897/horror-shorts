@@ -1,0 +1,4673 @@
+[
+ {
+  "id": "whatif-never-sleep",
+  "title": "What If You Never Slept Again?",
+  "aspect": "landscape",
+  "narrator": "you",
+  "description": "You take a deal to never sleep again. What happens to your body and brain, hour by hour, from the 17 hour mark where your brain tests like it's been drinking, to the 11 day world record, to what would happen if nobody on Earth could sleep.",
+  "category": "27",
+  "hashtags": [
+   "whatif",
+   "sleep",
+   "science",
+   "animation"
+  ],
+  "disclaimer": "This video is for entertainment and general education, not medical advice. If you're struggling with sleep, talk to a doctor.",
+  "sources": [
+   "Williamson & Feyer (2000), Occupational and Environmental Medicine: 17 to 19 hours awake vs. alcohol",
+   "Dawson & Reid (1997), Nature: fatigue, alcohol and performance impairment",
+   "Yoo et al. (2007), Current Biology: the human emotional brain without sleep",
+   "Prather et al. (2015), SLEEP: short sleep and catching a cold",
+   "Yoo et al. (2007), Nature Neuroscience: a deficit in forming new memories without sleep",
+   "Spiegel, Leproult & Van Cauter (1999), The Lancet: sleep debt and metabolic function",
+   "Xie et al. (2013), Science: sleep drives waste clearance from the brain",
+   "Rechtschaffen et al. (1989), SLEEP: sleep deprivation in the rat",
+   "Rattenborg et al. (2016), Nature Communications: frigatebirds sleeping in flight",
+   "Gulevich, Dement & Johnson (1966), Archives of General Psychiatry: Randy Gardner's 264 hours",
+   "Dement, The Promise of Sleep (1999): Peter Tripp's 1959 wakeathon"
+  ],
+  "tags": [
+   "what if",
+   "what if you never slept",
+   "sleep deprivation",
+   "science",
+   "animation",
+   "randy gardner",
+   "explained"
+  ],
+  "music": "mystery",
+  "keys": [
+   "deal",
+   "sleep",
+   "thousand",
+   "name",
+   "zero",
+   "plan",
+   "genius",
+   "seventeen",
+   "drinking",
+   "fridge",
+   "love",
+   "twenty",
+   "microsleeps",
+   "coffee",
+   "football",
+   "two",
+   "junk",
+   "hungry",
+   "three",
+   "nobody's",
+   "Randy",
+   "eleven",
+   "science",
+   "fourteen",
+   "Guinness",
+   "five",
+   "mailbox",
+   "record",
+   "cleaning",
+   "waste",
+   "trash",
+   "rats",
+   "fatal",
+   "brain",
+   "cancel",
+   "yes",
+   "lesson",
+   "cartoon",
+   "subscribe",
+   "twelve",
+   "wired",
+   "depression",
+   "thirty",
+   "sixty",
+   "adenosine",
+   "caffeine",
+   "virus",
+   "four",
+   "Gandalf",
+   "forty",
+   "Dolphins",
+   "frigatebirds",
+   "mammal",
+   "fun",
+   "nine",
+   "diabetes",
+   "zero"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+2%",
+   "shift": 1.3
+  },
+  "cast": {
+   "you": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "dealer": {
+    "kind": "tall",
+    "skin": "fair",
+    "shirt": "#1b1b1b",
+    "top": "suit",
+    "tie": "#c8392f",
+    "pants": "#1b1b1b",
+    "hair": "swoop",
+    "hairColor": "#1b1b1b",
+    "hat": "tophat",
+    "hatColor": "#1b1b1b",
+    "persona": "smug",
+    "acc": [
+     "moustache"
+    ],
+    "accColor": "#1b1b1b"
+   },
+   "boss": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#2b2f3c",
+    "top": "suit",
+    "tie": "#f0c419",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#8a8a8a",
+    "beard": null,
+    "persona": "grumpy"
+   },
+   "friend": {
+    "kind": "adult",
+    "skin": "brown",
+    "shirt": "#3a8f4b",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "short",
+    "hairColor": "#1b1b1b",
+    "persona": "goofy",
+    "acc": [
+     "headphones"
+    ],
+    "accColor": "#e14b4b"
+   },
+   "randy": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#ffffff",
+    "top": "jersey",
+    "number": "17",
+    "pants": "#3a5a9a",
+    "hair": "short",
+    "hairColor": "#c8892f",
+    "persona": "goofy"
+   },
+   "doc": {
+    "kind": "adult",
+    "skin": "tan",
+    "shirt": "#ffffff",
+    "top": "jacket",
+    "pants": "#4a4a4a",
+    "hair": "bun",
+    "hairColor": "#2b1a12",
+    "glasses": true,
+    "persona": "sweet"
+   }
+  },
+  "places": {
+   "street": {
+    "kind": "street",
+    "time": "night",
+    "shops": [
+     "DEALS",
+     "24/7",
+     "DINER",
+     "MOTEL"
+    ],
+    "extras": 2
+   },
+   "room": {
+    "kind": "bedroom",
+    "time": "night",
+    "extras": 0
+   },
+   "sub": {
+    "kind": "suburb",
+    "extras": 4
+   },
+   "office": {
+    "kind": "office",
+    "extras": 4
+   },
+   "kitchen": {
+    "kind": "kitchen",
+    "extras": 0
+   },
+   "dark": {
+    "kind": "dark",
+    "extras": 0
+   },
+   "class": {
+    "kind": "classroom",
+    "board": "SCIENCE FAIR 1964",
+    "extras": 6
+   },
+   "hosp": {
+    "kind": "hospital",
+    "extras": 2
+   },
+   "beach": {
+    "kind": "beach",
+    "extras": 2
+   },
+   "sky": {
+    "kind": "sky",
+    "extras": 0
+   }
+  },
+  "lines": [
+   {
+    "say": "Imagine someone offers you a deal. You never have to sleep again. Ever.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "two",
+      "who": [
+       "dealer",
+       "you"
+      ],
+      "face": {
+       "dealer": "evil",
+       "you": "confused"
+      }
+     },
+     {
+      "on": "sleep",
+      "cam": "low",
+      "who": [
+       "dealer"
+      ],
+      "face": "grin",
+      "do": "point",
+      "fx": "zoom",
+      "label": "NO MORE SLEEP",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "Ever",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "shock"
+     }
+    ],
+    "chapter": "The deal"
+   },
+   {
+    "say": "That's eight extra hours every day. Almost three thousand extra hours a year.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "happy",
+      "label": "+8 HOURS/DAY",
+      "labelColor": "#3ddc84"
+     },
+     {
+      "on": "thousand",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "laugh",
+      "do": "cheer",
+      "fx": "money",
+      "label": "+2,920 HOURS/YEAR",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "You say yes instantly. I mean, who wouldn't?",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "dealer",
+       "you"
+      ],
+      "face": {
+       "dealer": "smirk",
+       "you": "cool"
+      },
+      "acts": {
+       "you": "nod"
+      }
+     },
+     {
+      "on": "wouldn't",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "cool",
+      "do": "shrug"
+     }
+    ]
+   },
+   {
+    "say": "But here's what nobody tells you. By the end of this video, you might not even remember your own name.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "dealer"
+      ],
+      "face": "evil"
+     },
+     {
+      "on": "remember",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "fx": "zoom",
+      "label": "???",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "So let's find out exactly what happens. Hour by hour.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "WHAT IF YOU\nNEVER SLEPT\nAGAIN?",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     }
+    ]
+   },
+   {
+    "say": "Hour zero. It's ten at night. Normally you'd be in bed by now.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "neutral",
+      "label": "HOUR 0",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "bed",
+      "cam": "insert",
+      "thing": "clock"
+     }
+    ],
+    "chapter": "Hour 0: unstoppable"
+   },
+   {
+    "say": "Instead, you're wide awake. And you have a plan.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "grin"
+     },
+     {
+      "on": "plan",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "evil"
+     }
+    ]
+   },
+   {
+    "say": "You clean your whole room. You learn three songs on guitar. You finish an entire TV show.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "determined",
+      "do": "carry"
+     },
+     {
+      "on": "guitar",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "happy",
+      "do": "dance"
+     },
+     {
+      "on": "entire",
+      "cam": "insert",
+      "thing": {
+       "thing": "tv",
+       "text": "THE END"
+      }
+     }
+    ]
+   },
+   {
+    "say": "By sunrise, you feel like a genius. Honestly? You feel unstoppable.",
+    "shots": [
+     {
+      "place": "sub",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "proud",
+      "do": "flex",
+      "label": "HOUR 8",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "unstoppable",
+      "cam": "low",
+      "who": [
+       "you"
+      ],
+      "face": "cool",
+      "fx": "confetti"
+     }
+    ]
+   },
+   {
+    "say": "Hour twelve. And weirdly, you feel amazing. Almost too amazing.",
+    "shots": [
+     {
+      "place": "sub",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "laugh",
+      "label": "HOUR 12",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "too",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "grin",
+      "fx": "zoom"
+     }
+    ],
+    "chapter": "Tired and wired"
+   },
+   {
+    "say": "You're talking fast. You're laughing at everything. You just high fived a stranger for no reason.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "happy",
+      "do": "talk"
+     },
+     {
+      "on": "laughing",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "laugh"
+     },
+     {
+      "on": "stranger",
+      "cam": "two",
+      "who": [
+       "you",
+       "friend"
+      ],
+      "face": {
+       "you": "grin",
+       "friend": "confused"
+      },
+      "acts": {
+       "you": "wave"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Scientists call this being tired and wired. Losing sleep can give your brain a short burst of feel good chemicals.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "TIRED\n+\nWIRED",
+      "signStyle": {
+       "bg": "#e85aa8",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "burst",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "love",
+      "fx": "confetti"
+     }
+    ]
+   },
+   {
+    "say": "It's so strong that doctors have actually used one night without sleep as a short term treatment for depression.",
+    "shots": [
+     {
+      "place": "hosp",
+      "cam": "medium",
+      "who": [
+       "doc"
+      ],
+      "face": "smile",
+      "do": "talk"
+     },
+     {
+      "on": "depression",
+      "cam": "close",
+      "who": [
+       "doc"
+      ],
+      "face": "proud"
+     }
+    ]
+   },
+   {
+    "say": "Emphasis on short term. Because what goes up...",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "doc"
+      ],
+      "face": "worried"
+     },
+     {
+      "on": "up",
+      "place": "sub",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "nervous"
+     }
+    ]
+   },
+   {
+    "say": "Then, around hour seventeen, things start to get weird.",
+    "shots": [
+     {
+      "place": "office",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "worried",
+      "do": "sit",
+      "label": "HOUR 17",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "weird",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "confused"
+     }
+    ],
+    "chapter": "Hour 17: brain on 'drunk'"
+   },
+   {
+    "say": "Researchers in Australia found that after seventeen to nineteen hours awake, people did about as badly on tests as someone who'd been drinking.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "17-19 HOURS AWAKE\n=\nTIPSY",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "tests",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "nervous",
+      "do": "type"
+     },
+     {
+      "on": "drinking",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "tongue",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "You're not drunk. But your brain is acting like it.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "confused",
+      "do": "shrug"
+     }
+    ]
+   },
+   {
+    "say": "You put the milk in the cupboard, and the cereal in the fridge.",
+    "shots": [
+     {
+      "place": "kitchen",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "neutral",
+      "hold": {
+       "thing": "bottle",
+       "color": "#ffffff",
+       "text": "MILK"
+      }
+     },
+     {
+      "on": "fridge",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "confused",
+      "hold": {
+       "thing": "box",
+       "text": "CEREAL"
+      }
+     }
+    ]
+   },
+   {
+    "say": "You reply to your boss's email with, love you.",
+    "shots": [
+     {
+      "place": "office",
+      "cam": "insert",
+      "thing": {
+       "thing": "phone",
+       "text": "love you"
+      }
+     },
+     {
+      "on": "love",
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "shock",
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "Hour twenty four. One full day. Your reaction time is now about as slow as someone who's legally drunk.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "label": "HOUR 24",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "reaction",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "dead"
+     },
+     {
+      "on": "legally",
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "mad",
+      "do": "point"
+     }
+    ]
+   },
+   {
+    "say": "Hour thirty. And your emotions are completely broken.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cry",
+      "label": "HOUR 30",
+      "labelColor": "#e14b4b"
+     }
+    ],
+    "chapter": "Broken emotions"
+   },
+   {
+    "say": "A dog food commercial comes on, and you sob for ten minutes.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "tv",
+       "text": "GOOD BOY"
+      }
+     },
+     {
+      "on": "sob",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cry",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Then the microwave takes too long, and you want to throw it out the window.",
+    "shots": [
+     {
+      "place": "kitchen",
+      "cam": "insert",
+      "thing": {
+       "thing": "machine",
+       "text": "0:03"
+      }
+     },
+     {
+      "on": "throw",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "angry",
+      "fx": "shake",
+      "label": "RAGE",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "This isn't you being dramatic. In one study, after a night without sleep, the brain's emotion center reacted about sixty percent more strongly to upsetting pictures.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "EMOTION CENTER\n+60%",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "upsetting",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "scared"
+     },
+     {
+      "on": "pictures",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cry"
+     }
+    ]
+   },
+   {
+    "say": "Meanwhile, the part of your brain that normally calms you down basically stops answering the phone.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "phone",
+       "text": "NO ANSWER"
+      }
+     },
+     {
+      "on": "phone",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "And now, your brain starts doing something sneaky.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "nervous"
+     }
+    ],
+    "chapter": "Microsleeps"
+   },
+   {
+    "say": "It starts shutting parts of itself off, for a few seconds at a time, without asking you.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "fx": "flash"
+     },
+     {
+      "on": "seconds",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "shock"
+     },
+     {
+      "on": "asking",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sleep"
+     }
+    ]
+   },
+   {
+    "say": "These are called microsleeps. Your eyes are open. You're still standing. But nobody's home.",
+    "shots": [
+     {
+      "place": "kitchen",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "label": "MICROSLEEP",
+      "labelColor": "#7fd1c8"
+     },
+     {
+      "on": "standing",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "dead"
+     },
+     {
+      "on": "home",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "label": "NOBODY HOME",
+      "labelColor": "#7fd1c8"
+     }
+    ]
+   },
+   {
+    "say": "One second you're pouring coffee. The next, it's all over the floor, and you have no idea how.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "neutral",
+      "hold": "cup"
+     },
+     {
+      "on": "floor",
+      "cam": "insert",
+      "thing": "cup",
+      "fx": "shake"
+     },
+     {
+      "on": "idea",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "confused"
+     }
+    ]
+   },
+   {
+    "say": "This is why tired driving is so dangerous. A four second microsleep at sixty miles an hour means you travel about a football field with nobody driving.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "has": [
+       {
+        "thing": "car",
+        "at": [
+         1.6,
+         0.6
+        ]
+       }
+      ]
+     },
+     {
+      "on": "sixty",
+      "cam": "insert",
+      "thing": "car",
+      "fx": "zoom"
+     },
+     {
+      "on": "football",
+      "cam": "sign",
+      "sign": "4 SECONDS\n=\n1 FOOTBALL FIELD",
+      "signStyle": {
+       "bg": "#3a8f4b",
+       "ink": "#ffffff"
+      }
+     }
+    ]
+   },
+   {
+    "say": "So you do what everyone does. Coffee. A lot of coffee.",
+    "shots": [
+     {
+      "place": "kitchen",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "determined",
+      "hold": "cup"
+     },
+     {
+      "on": "lot",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "grin",
+      "hold": "cup",
+      "label": "COFFEE #14",
+      "labelColor": "#8a5a2b"
+     }
+    ],
+    "chapter": "Why coffee betrays you"
+   },
+   {
+    "say": "Here's the problem. All day, a chemical called adenosine builds up in your brain. That's what makes you feel sleepy.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "ADENOSINE\n= SLEEPY JUICE",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#7fd1c8"
+      }
+     },
+     {
+      "on": "sleepy",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "sleep"
+     }
+    ]
+   },
+   {
+    "say": "Caffeine doesn't remove it. It just blocks the signal, like putting tape over the check engine light.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": "car"
+     },
+     {
+      "on": "tape",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cool"
+     }
+    ]
+   },
+   {
+    "say": "The adenosine is still there. Waiting. And when the caffeine wears off, it all hits you at once.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "nervous"
+     },
+     {
+      "on": "once",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "do": "fall",
+      "fx": "shake",
+      "label": "CRASH",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Day two. You're freezing, even in a warm room.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "sad",
+      "do": "shiver",
+      "label": "DAY 2",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "And you're starving. You want junk food. Specifically, all of it.",
+    "shots": [
+     {
+      "place": "kitchen",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "love",
+      "hold": "pizza"
+     },
+     {
+      "on": "all",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "happy",
+      "do": "eat",
+      "has": [
+       {
+        "thing": "burger",
+        "at": [
+         0.9,
+         1.0
+        ]
+       },
+       {
+        "thing": "icecream",
+        "at": [
+         -0.9,
+         1.0
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": "That's because losing sleep messes with the hormones that tell you when you're hungry, and when you're full.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "hold": "pizza"
+     },
+     {
+      "on": "full",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "tongue"
+     }
+    ]
+   },
+   {
+    "say": "Then your friend sneezes near you. Normally, no big deal.",
+    "shots": [
+     {
+      "place": "sub",
+      "cam": "two",
+      "who": [
+       "you",
+       "friend"
+      ],
+      "face": {
+       "you": "neutral",
+       "friend": "shock"
+      },
+      "fx": "shake"
+     },
+     {
+      "on": "deal",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "bored"
+     }
+    ],
+    "chapter": "Your immune system"
+   },
+   {
+    "say": "But in one experiment, researchers sprayed a cold virus into people's noses on purpose.",
+    "shots": [
+     {
+      "place": "hosp",
+      "cam": "medium",
+      "who": [
+       "doc"
+      ],
+      "face": "evil",
+      "hold": {
+       "thing": "bottle",
+       "text": "COLD VIRUS",
+       "color": "#7fd1c8"
+      }
+     },
+     {
+      "on": "purpose",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "The people who'd been sleeping less than six hours a night were about four times more likely to get sick.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "LESS THAN 6 HOURS\n=\n4X MORE LIKELY\nTO GET SICK",
+      "signStyle": {
+       "bg": "#3a8f4b",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "sick",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sad",
+      "label": "ACHOO",
+      "labelColor": "#7fd1c8"
+     }
+    ]
+   },
+   {
+    "say": "You're not sleeping at all. So your immune system is basically a security guard who's also been awake for two days.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "sleep"
+     },
+     {
+      "on": "guard",
+      "cam": "medium",
+      "who": [
+       "boss"
+      ],
+      "face": "sleep",
+      "label": "SECURITY",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "Day three. And this is where it gets scary.",
+    "shots": [
+     {
+      "place": "dark",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "scared",
+      "label": "DAY 3",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "scary",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "scared",
+      "fx": "shake"
+     }
+    ],
+    "chapter": "Day 3: hallucinations"
+   },
+   {
+    "say": "You start seeing things that aren't there.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": "ghost",
+      "fx": "flash"
+     }
+    ]
+   },
+   {
+    "say": "A coat on a chair looks like a person. The floor starts moving. Someone calls your name, but nobody's there.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "worried"
+     },
+     {
+      "on": "moving",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "scared",
+      "fx": "wind"
+     },
+     {
+      "on": "name",
+      "cam": "insert",
+      "thing": "ghost"
+     },
+     {
+      "on": "nobody's",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "shock",
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "Hallucinations like these are one of the most common things people report after a few days without sleep.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "nervous",
+      "do": "shiver"
+     }
+    ]
+   },
+   {
+    "say": "Day four. You meet someone new. They tell you their name.",
+    "shots": [
+     {
+      "place": "office",
+      "cam": "two",
+      "who": [
+       "you",
+       "boss"
+      ],
+      "face": {
+       "you": "smile",
+       "boss": "smile"
+      },
+      "label": "DAY 4",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "name",
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "happy",
+      "do": "talk",
+      "label": "HI, I'M GARY",
+      "labelColor": "#f0c419"
+     }
+    ],
+    "chapter": "Memory falls apart"
+   },
+   {
+    "say": "Two seconds later, it's gone. Gary? Greg? Gandalf?",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "confused"
+     },
+     {
+      "on": "Gandalf",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "nervous",
+      "label": "GANDALF?",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "While you sleep, your brain moves memories from short term storage into long term storage. Kind of like saving a file.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "SAVING\nMEMORIES...",
+      "signStyle": {
+       "bg": "#2b6ba8",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "file",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "sleep"
+     }
+    ]
+   },
+   {
+    "say": "No sleep means nothing gets saved. One sleep scientist found that skipping a single night made people about forty percent worse at making new memories.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "ERROR:\nNOT SAVED",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      },
+      "fx": "shake"
+     },
+     {
+      "on": "forty",
+      "cam": "sign",
+      "sign": "1 NIGHT NO SLEEP\n=\n-40% MEMORY",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      }
+     }
+    ]
+   },
+   {
+    "say": "And you've skipped four. You can't remember what you had for breakfast. You can't remember if you had breakfast.",
+    "shots": [
+     {
+      "place": "kitchen",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "confused"
+     },
+     {
+      "on": "if",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "So how long can a human actually last?",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "HOW LONG\nCAN YOU\nLAST?",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      }
+     }
+    ],
+    "chapter": "The 11 day record"
+   },
+   {
+    "say": "In nineteen sixty four, a seventeen year old named Randy Gardner stayed awake for two hundred sixty four hours. That's eleven days.",
+    "shots": [
+     {
+      "place": "class",
+      "cam": "medium",
+      "who": [
+       "randy"
+      ],
+      "face": "happy",
+      "label": "1964",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "hundred",
+      "cam": "close",
+      "who": [
+       "randy"
+      ],
+      "face": "determined",
+      "label": "264 HOURS",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "eleven",
+      "cam": "sign",
+      "sign": "11 DAYS\nAWAKE",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      }
+     }
+    ]
+   },
+   {
+    "say": "He did it for a high school science fair.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "randy"
+      ],
+      "face": "proud",
+      "hold": "trophy"
+     }
+    ]
+   },
+   {
+    "say": "By the end, he couldn't remember simple things, got paranoid, and at one point thought he was a pro football player.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "randy"
+      ],
+      "face": "confused"
+     },
+     {
+      "on": "paranoid",
+      "cam": "face",
+      "who": [
+       "randy"
+      ],
+      "face": "scared"
+     },
+     {
+      "on": "football",
+      "cam": "medium",
+      "who": [
+       "randy"
+      ],
+      "face": "cool",
+      "hold": "ball",
+      "do": "flex"
+     }
+    ]
+   },
+   {
+    "say": "Honestly? Staying up eleven days for a science fair is the most unhinged, most legendary thing a teenager has ever done. Sleep scientists still talk about it.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "randy"
+      ],
+      "face": "cool",
+      "fx": "confetti",
+      "label": "LEGEND",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "Then he slept for about fourteen hours, and woke up mostly fine.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "randy"
+      ],
+      "face": "sleep",
+      "label": "ZZZ",
+      "labelColor": "#7fd1c8"
+     }
+    ]
+   },
+   {
+    "say": "Guinness eventually stopped tracking records like this. It's just too dangerous.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "RECORD\nCLOSED",
+      "signStyle": {
+       "bg": "#1b1b1b",
+       "ink": "#e14b4b"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Randy wasn't the first person to try this. And the guy before him had it way worse.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "nervous"
+     }
+    ],
+    "chapter": "The DJ who saw bugs"
+   },
+   {
+    "say": "In nineteen fifty nine, a New York radio DJ named Peter Tripp stayed awake for two hundred and one hours, live on air, for a charity fundraiser.",
+    "shots": [
+     {
+      "place": "office",
+      "cam": "medium",
+      "who": [
+       "boss"
+      ],
+      "face": "happy",
+      "do": "talk",
+      "label": "1959",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "hundred",
+      "cam": "sign",
+      "sign": "201 HOURS\nON THE RADIO",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      }
+     },
+     {
+      "on": "charity",
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "proud",
+      "hold": "phone"
+     }
+    ]
+   },
+   {
+    "say": "By the end, he was seeing things everywhere. He thought the specks on a table were bugs.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "scared"
+     },
+     {
+      "on": "bugs",
+      "cam": "face",
+      "who": [
+       "boss"
+      ],
+      "face": "shock",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "And when a doctor came in to examine him, Tripp became convinced the doctor was an undertaker, there to bury him.",
+    "shots": [
+     {
+      "place": "hosp",
+      "cam": "two",
+      "who": [
+       "doc",
+       "boss"
+      ],
+      "face": {
+       "doc": "smile",
+       "boss": "scared"
+      }
+     },
+     {
+      "on": "undertaker",
+      "cam": "face",
+      "who": [
+       "boss"
+      ],
+      "face": "scared",
+      "label": "UNDERTAKER?!",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "bury",
+      "cam": "close",
+      "who": [
+       "doc"
+      ],
+      "face": "confused"
+     }
+    ]
+   },
+   {
+    "say": "Real quick, pause and drop a comment. How many days do you think you could last? Be honest.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "COMMENT:\nHOW MANY DAYS\nCOULD YOU LAST?",
+      "signStyle": {
+       "bg": "#f0c419",
+       "ink": "#1b1b1b"
+      }
+     },
+     {
+      "on": "honest",
+      "place": "room",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "smirk"
+     }
+    ]
+   },
+   {
+    "say": "Humans are terrible at this. But some animals are weirdly good at it.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "MEANWHILE,\nIN NATURE",
+      "signStyle": {
+       "bg": "#3a8f4b",
+       "ink": "#ffffff"
+      }
+     }
+    ],
+    "chapter": "Animals that barely sleep"
+   },
+   {
+    "say": "Dolphins sleep with only half their brain at a time. One half rests, the other half keeps swimming and watching for sharks.",
+    "shots": [
+     {
+      "place": "beach",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "shock"
+     },
+     {
+      "on": "half",
+      "cam": "sign",
+      "sign": "LEFT BRAIN: ZZZ\nRIGHT BRAIN: SWIM",
+      "signStyle": {
+       "bg": "#2b6ba8",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "sharks",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "scared"
+     }
+    ]
+   },
+   {
+    "say": "Some seabirds called frigatebirds can fly for weeks over the ocean, sleeping in short naps, in midair, and averaging less than an hour of sleep a day.",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "you"
+      ],
+      "face": "confused",
+      "do": "look"
+     },
+     {
+      "on": "midair",
+      "place": "sky",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "set": {
+       "you": {
+        "float": 1.5
+       }
+      },
+      "instant": true,
+      "do": "float"
+     },
+     {
+      "on": "hour",
+      "cam": "sign",
+      "sign": "LESS THAN\n1 HOUR A DAY",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      }
+     }
+    ]
+   },
+   {
+    "say": "You, unfortunately, are not a frigatebird. You are a very tired mammal.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "set": {
+       "you": {
+        "float": 0
+       }
+      },
+      "instant": true,
+      "label": "TIRED MAMMAL",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "But you're not Randy. You made a deal. You can't sleep, even if you want to.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "cry"
+     },
+     {
+      "on": "deal",
+      "cam": "insert",
+      "thing": {
+       "thing": "card",
+       "text": "NO SLEEP\nEVER\n- signed",
+       "ink": "#c8392f"
+      }
+     },
+     {
+      "on": "want",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cry"
+     }
+    ],
+    "chapter": "Days 5 to 11"
+   },
+   {
+    "say": "Day five. You try to tell your friend a story, and you forget it halfway through.",
+    "shots": [
+     {
+      "place": "sub",
+      "cam": "two",
+      "who": [
+       "you",
+       "friend"
+      ],
+      "face": {
+       "you": "happy",
+       "friend": "smile"
+      },
+      "label": "DAY 5",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "halfway",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "confused"
+     },
+     {
+      "on": "through",
+      "cam": "close",
+      "who": [
+       "friend"
+      ],
+      "face": "bored"
+     }
+    ]
+   },
+   {
+    "say": "Day seven. You're in a heated argument with a mailbox. You're losing.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "angry",
+      "do": "point",
+      "label": "DAY 7",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "losing",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cry"
+     }
+    ]
+   },
+   {
+    "say": "Day eight. The guy who gave you the deal shows up, smiling. He says, having fun?",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "low",
+      "who": [
+       "dealer"
+      ],
+      "face": "grin",
+      "do": "wave",
+      "label": "DAY 8",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "fun",
+      "cam": "close",
+      "who": [
+       "dealer"
+      ],
+      "face": "evil"
+     }
+    ]
+   },
+   {
+    "say": "You try to punch him. You miss by about six feet. You fall asleep for two seconds on the way down.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "angry",
+      "do": "throw"
+     },
+     {
+      "on": "miss",
+      "cam": "close",
+      "who": [
+       "dealer"
+      ],
+      "face": "laugh"
+     },
+     {
+      "on": "asleep",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "do": "fall",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Day nine. Your body is starting to break down too. Your blood pressure is up. Your body struggles to handle sugar.",
+    "shots": [
+     {
+      "place": "hosp",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "sad",
+      "do": "sit",
+      "label": "DAY 9",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "blood",
+      "cam": "close",
+      "who": [
+       "doc"
+      ],
+      "face": "worried",
+      "hold": "note"
+     },
+     {
+      "on": "sugar",
+      "cam": "insert",
+      "thing": "cake"
+     }
+    ]
+   },
+   {
+    "say": "In one study, healthy young men who only slept four hours a night for less than a week started processing sugar like someone on the way to diabetes.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "4 HOURS A NIGHT\n6 NIGHTS\n=\nPRE-DIABETIC",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "diabetes",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "And that's with some sleep. You've had zero.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "fx": "zoom",
+      "label": "0 HOURS",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Day eleven. You've just tied the record. And your brain is running on fumes.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "label": "DAY 11",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "fumes",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Here's why. While you sleep, your brain runs a cleaning crew.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "YOUR BRAIN'S\nCLEANING CREW",
+      "signStyle": {
+       "bg": "#7fd1c8",
+       "ink": "#1b1b1b"
+      }
+     }
+    ],
+    "chapter": "The brain's cleaning crew"
+   },
+   {
+    "say": "Studies in mice found that during sleep, fluid washes through the brain and flushes out waste that builds up while you're awake.",
+    "shots": [
+     {
+      "place": "hosp",
+      "cam": "medium",
+      "who": [
+       "doc"
+      ],
+      "face": "smile",
+      "do": "talk"
+     },
+     {
+      "on": "washes",
+      "cam": "close",
+      "who": [
+       "doc"
+      ],
+      "face": "happy",
+      "hold": {
+       "thing": "bucket",
+       "color": "#7fd1c8"
+      }
+     },
+     {
+      "on": "waste",
+      "cam": "close",
+      "who": [
+       "doc"
+      ],
+      "face": "worried"
+     }
+    ]
+   },
+   {
+    "say": "No sleep, no cleaning crew. The trash just keeps piling up.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "BRAIN TRASH\n100%",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      },
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "In the nineteen eighties, scientists kept rats from sleeping. Within a few weeks, the rats died.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "doc"
+      ],
+      "face": "sad",
+      "label": "1980s",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "died",
+      "cam": "insert",
+      "thing": "skull"
+     }
+    ]
+   },
+   {
+    "say": "Nobody is allowed to run that experiment on humans, for obvious reasons.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "doc"
+      ],
+      "face": "nervous",
+      "do": "no"
+     }
+    ]
+   },
+   {
+    "say": "But there is an extremely rare genetic disease that slowly stops people from sleeping. And it's fatal.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "doc"
+      ],
+      "face": "sad"
+     },
+     {
+      "on": "fatal",
+      "cam": "face",
+      "who": [
+       "doc"
+      ],
+      "face": "sad"
+     }
+    ]
+   },
+   {
+    "say": "So if you truly never slept again, your body could keep going for a while. Your brain could not.",
+    "shots": [
+     {
+      "place": "dark",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "dead"
+     },
+     {
+      "on": "brain",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "Now, here's the part that keeps me up at night. Pun intended. What if it wasn't just you? What if nobody on Earth could sleep?",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "WHAT IF\nNOBODY\nSLEPT?",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      },
+      "fx": "flash"
+     },
+     {
+      "on": "Earth",
+      "place": "street",
+      "cam": "wide",
+      "who": [
+       "you"
+      ],
+      "face": "shock",
+      "extrasFace": "sleep"
+     }
+    ],
+    "chapter": "What if EVERYONE stopped?"
+   },
+   {
+    "say": "Day one would honestly be fun. Stores open all night. The streets are packed at four in the morning. Everyone's texting back instantly.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you",
+       "friend"
+      ],
+      "face": {
+       "you": "happy",
+       "friend": "laugh"
+      },
+      "do": "dance",
+      "label": "4:00 AM",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "instantly",
+      "cam": "insert",
+      "thing": {
+       "thing": "phone",
+       "text": "999+ TEXTS"
+      }
+     }
+    ]
+   },
+   {
+    "say": "By day two, every single driver on the road is having microsleeps. At the same time.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "scared",
+      "has": [
+       {
+        "thing": "car",
+        "at": [
+         1.6,
+         0.6
+        ]
+       }
+      ]
+     },
+     {
+      "on": "same",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "shock",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Pilots, surgeons, the people running power plants. All running on the brain of someone who's had way too much to drink.",
+    "shots": [
+     {
+      "place": "hosp",
+      "cam": "close",
+      "who": [
+       "doc"
+      ],
+      "face": "sleep"
+     },
+     {
+      "on": "power",
+      "place": "office",
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "dead"
+     },
+     {
+      "on": "drink",
+      "cam": "sign",
+      "sign": "EVERYONE\n=\nTIPSY",
+      "signStyle": {
+       "bg": "#e85aa8",
+       "ink": "#ffffff"
+      }
+     }
+    ]
+   },
+   {
+    "say": "By day four, half the planet is arguing with mailboxes. The other half is crying at dog food commercials.",
+    "shots": [
+     {
+      "place": "sub",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "angry",
+      "do": "point"
+     },
+     {
+      "on": "crying",
+      "cam": "face",
+      "who": [
+       "friend"
+      ],
+      "face": "cry"
+     }
+    ]
+   },
+   {
+    "say": "And nobody is remembering anything, which means nobody remembers why everything is falling apart.",
+    "shots": [
+     {
+      "cam": "wide",
+      "who": [
+       "you"
+      ],
+      "face": "confused",
+      "extrasFace": "confused"
+     }
+    ]
+   },
+   {
+    "say": "My honest take? Civilization would last about a week. And the frigatebirds would inherit the Earth.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "smirk"
+     },
+     {
+      "on": "frigatebirds",
+      "place": "sky",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "set": {
+       "you": {
+        "float": 1.5
+       }
+      },
+      "instant": true,
+      "do": "float",
+      "label": "NEW RULERS",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "Tell me in the comments if you think humanity would last longer than that. I read them.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "grin",
+      "set": {
+       "you": {
+        "float": 0
+       }
+      },
+      "instant": true,
+      "do": "point"
+     }
+    ]
+   },
+   {
+    "say": "Okay, but what if you could sleep again? Could you just catch up on everything you missed?",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "CAN YOU\nCATCH UP?",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#7fd1c8"
+      }
+     }
+    ],
+    "chapter": "Can you catch up?"
+   },
+   {
+    "say": "Sort of. When people finally sleep after a long stretch awake, they don't sleep for days. Randy slept about fourteen hours. Peter Tripp slept about thirteen.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "do": "sleep"
+     },
+     {
+      "on": "fourteen",
+      "cam": "close",
+      "who": [
+       "randy"
+      ],
+      "face": "sleep",
+      "label": "14 HOURS",
+      "labelColor": "#7fd1c8"
+     },
+     {
+      "on": "thirteen",
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "sleep",
+      "label": "13 HOURS",
+      "labelColor": "#7fd1c8"
+     }
+    ]
+   },
+   {
+    "say": "Your brain doesn't pay back every hour. Instead, it prioritizes, and spends more of that recovery sleep in the deepest, most important stages.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "PRIORITY:\nDEEP SLEEP",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#7fd1c8"
+      }
+     },
+     {
+      "on": "deepest",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sleep"
+     }
+    ]
+   },
+   {
+    "say": "So the damage from a few bad nights can mostly be fixed. But going without sleep forever? There's no recovery from that.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "sleep"
+     },
+     {
+      "on": "forever",
+      "place": "dark",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "Week three. You don't remember making the deal. You don't remember your name.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "confused",
+      "label": "WEEK 3",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "name",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "label": "???",
+      "labelColor": "#e14b4b"
+     }
+    ],
+    "chapter": "Week 3"
+   },
+   {
+    "say": "Then the guy who offered you the deal shows up again and asks, want to cancel?",
+    "shots": [
+     {
+      "cam": "low",
+      "who": [
+       "dealer"
+      ],
+      "face": "grin",
+      "do": "walk"
+     },
+     {
+      "on": "cancel",
+      "cam": "close",
+      "who": [
+       "dealer"
+      ],
+      "face": "smirk",
+      "hold": {
+       "thing": "card",
+       "text": "CANCEL?"
+      }
+     }
+    ]
+   },
+   {
+    "say": "You say yes. Instantly. And you sleep for a very, very long time.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cry",
+      "do": "nod"
+     },
+     {
+      "on": "sleep",
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "do": "sleep",
+      "label": "ZZZZZZ",
+      "labelColor": "#7fd1c8"
+     }
+    ]
+   },
+   {
+    "say": "So here's the real lesson. Sleep isn't wasted time. It's when your brain fixes itself.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "sleep"
+     },
+     {
+      "on": "fixes",
+      "cam": "sign",
+      "sign": "SLEEP =\nBRAIN REPAIR",
+      "signStyle": {
+       "bg": "#3a8f4b",
+       "ink": "#ffffff"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Which means it's probably late, and you just spent this whole video watching a cartoon about not sleeping.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "smirk"
+     },
+     {
+      "on": "cartoon",
+      "cam": "insert",
+      "thing": "clock"
+     }
+    ]
+   },
+   {
+    "say": "Go to bed. And subscribe, because next time: what if you could never stop talking?",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "cool",
+      "do": "point"
+     },
+     {
+      "on": "talking",
+      "cam": "sign",
+      "sign": "NEXT:\nWHAT IF YOU COULD\nNEVER STOP TALKING?",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "whatif-never-stop-talking",
+  "title": "What If You Could Never Stop Talking? (10 Worst Things)",
+  "aspect": "landscape",
+  "narrator": "you",
+  "description": "You make another deal with the guy in the top hat, and now you can never stop talking. We count down the 10 worst things about it, from 200,000 words a day and wrecked vocal cords to sleep talking all night and losing your inner voice.",
+  "category": "27",
+  "hashtags": [
+   "whatif",
+   "science",
+   "animation",
+   "countdown"
+  ],
+  "sources": [
+   "U.S. Senate Historical Office: longest Senate speeches (Strom Thurmond 1957, Cory Booker 2025)",
+   "Alderson-Day & Fernyhough (2015), Psychological Bulletin: inner speech",
+   "Mehl et al. (2007), Science: are women really more talkative than men? (about 16,000 words a day)",
+   "Titze (2000), Principles of Voice Production: how fast the vocal folds vibrate",
+   "Roy et al. (2004), Journal of Speech, Language, and Hearing Research: voice disorders in teachers",
+   "Bjorvatn, Gr\u00f8nli & Pallesen (2010), Sleep Medicine: how common sleep talking is",
+   "Guinness World Records: fastest talker",
+   "Cleveland Clinic: vocal cord nodules"
+  ],
+  "tags": [
+   "what if",
+   "what if you never stopped talking",
+   "talking",
+   "voice",
+   "science",
+   "animation",
+   "top 10",
+   "explained"
+  ],
+  "music": "mystery",
+  "keys": [
+   "back",
+   "harmless",
+   "silences",
+   "closes",
+   "ten",
+   "thousand",
+   "Potter",
+   "secrets",
+   "filter",
+   "cartoons",
+   "Ruined",
+   "voice",
+   "hundred",
+   "teachers",
+   "nodules",
+   "rest",
+   "whispering",
+   "Eating",
+   "swallow",
+   "epiglottis",
+   "race",
+   "Soup",
+   "thirsty",
+   "bottle",
+   "Cough",
+   "funerals",
+   "movie",
+   "librarian",
+   "comments",
+   "hear",
+   "sandwich",
+   "podcast",
+   "alone",
+   "Spy",
+   "auctioneer",
+   "Guinness",
+   "free",
+   "Sleeping",
+   "two",
+   "TED",
+   "raccoon",
+   "deepest",
+   "last",
+   "one",
+   "inner",
+   "privately",
+   "silence",
+   "Silence",
+   "year",
+   "forty",
+   "cancels",
+   "Nothing",
+   "three",
+   "enjoy",
+   "comments",
+   "vibrate",
+   "turns",
+   "Permanently",
+   "PIN",
+   "lasagna",
+   "worse",
+   "Actor",
+   "Agree",
+   "barista",
+   "muffin",
+   "meeting",
+   "jaw",
+   "million",
+   "eleven",
+   "rotation",
+   "coughing",
+   "senators",
+   "Thurmond",
+   "Booker",
+   "forever",
+   "hurricane",
+   "Podcast",
+   "planning",
+   "forgetful"
+  ],
+  "voice": {
+   "free": "en-US-AndrewMultilingualNeural",
+   "rate": "+2%",
+   "shift": 1.3
+  },
+  "cast": {
+   "you": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#e8462f",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "spiky",
+    "hairColor": "#e0b040",
+    "persona": "goofy",
+    "freckles": true,
+    "acc": [
+     "backpack"
+    ],
+    "accColor": "#3ddc84",
+    "jeans": true
+   },
+   "dealer": {
+    "kind": "tall",
+    "skin": "fair",
+    "shirt": "#1b1b1b",
+    "top": "suit",
+    "tie": "#c8392f",
+    "pants": "#1b1b1b",
+    "hair": "swoop",
+    "hairColor": "#1b1b1b",
+    "hat": "tophat",
+    "hatColor": "#1b1b1b",
+    "persona": "smug",
+    "acc": [
+     "moustache"
+    ],
+    "accColor": "#1b1b1b"
+   },
+   "boss": {
+    "kind": "adult",
+    "skin": "light",
+    "shirt": "#2b2f3c",
+    "top": "suit",
+    "tie": "#f0c419",
+    "pants": "#2b2f3c",
+    "hair": "short",
+    "hairColor": "#8a8a8a",
+    "beard": null,
+    "persona": "grumpy"
+   },
+   "friend": {
+    "kind": "adult",
+    "skin": "brown",
+    "shirt": "#3a8f4b",
+    "top": "hoodie",
+    "pants": "#3a5a9a",
+    "hair": "short",
+    "hairColor": "#1b1b1b",
+    "persona": "goofy",
+    "acc": [
+     "headphones"
+    ],
+    "accColor": "#e14b4b"
+   },
+   "doc": {
+    "kind": "adult",
+    "skin": "tan",
+    "shirt": "#ffffff",
+    "top": "jacket",
+    "pants": "#4a4a4a",
+    "hair": "bun",
+    "hairColor": "#2b1a12",
+    "glasses": true,
+    "persona": "sweet"
+   }
+  },
+  "places": {
+   "street": {
+    "kind": "street",
+    "time": "night",
+    "shops": [
+     "DEALS",
+     "24/7",
+     "DINER",
+     "MOTEL"
+    ],
+    "extras": 4
+   },
+   "room": {
+    "kind": "bedroom",
+    "extras": 0
+   },
+   "sub": {
+    "kind": "suburb",
+    "extras": 4
+   },
+   "office": {
+    "kind": "office",
+    "extras": 4
+   },
+   "kitchen": {
+    "kind": "kitchen",
+    "extras": 0
+   },
+   "dark": {
+    "kind": "dark",
+    "extras": 0
+   },
+   "class": {
+    "kind": "classroom",
+    "board": "QUIET PLEASE",
+    "extras": 6
+   },
+   "hosp": {
+    "kind": "hospital",
+    "extras": 2
+   },
+   "hall": {
+    "kind": "hall",
+    "extras": 8
+   },
+   "square": {
+    "kind": "square",
+    "extras": 10
+   }
+  },
+  "lines": [
+   {
+    "say": "Remember last time, when you made a deal and couldn't sleep for three weeks? Well. He's back.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "low",
+      "who": [
+       "dealer"
+      ],
+      "face": "evil",
+      "do": "wave"
+     },
+     {
+      "on": "back",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "fx": "zoom"
+     }
+    ],
+    "chapter": "He's back"
+   },
+   {
+    "say": "This time, the deal sounds harmless. You'll always have something to say. Forever.",
+    "shots": [
+     {
+      "cam": "two",
+      "who": [
+       "dealer",
+       "you"
+      ],
+      "face": {
+       "dealer": "grin",
+       "you": "confused"
+      }
+     },
+     {
+      "on": "Forever",
+      "cam": "close",
+      "who": [
+       "dealer"
+      ],
+      "face": "smirk",
+      "label": "ALWAYS TALKING",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "You think, cool, no more awkward silences. You shake his hand.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "cool"
+     },
+     {
+      "on": "shake",
+      "cam": "two",
+      "who": [
+       "you",
+       "dealer"
+      ],
+      "face": {
+       "you": "happy",
+       "dealer": "evil"
+      },
+      "do": "give"
+     }
+    ]
+   },
+   {
+    "say": "And then your mouth opens. And it doesn't close. For the rest of your life.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "shock",
+      "do": "talk"
+     },
+     {
+      "on": "life",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "scared",
+      "do": "talk",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Day one is honestly kind of great. You order coffee and tell the barista your whole life story. She gives you a free muffin just to make you leave.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "happy",
+      "do": "talk",
+      "hold": "cup"
+     },
+     {
+      "on": "muffin",
+      "cam": "insert",
+      "thing": {
+       "thing": "food",
+       "text": "FREE"
+      }
+     }
+    ],
+    "chapter": "Day one"
+   },
+   {
+    "say": "At work, you're the star of every meeting. You have an opinion on everything. The printer. The weather. The CEO's shoes.",
+    "shots": [
+     {
+      "place": "office",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "proud",
+      "do": "talk"
+     },
+     {
+      "on": "shoes",
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "confused"
+     }
+    ]
+   },
+   {
+    "say": "By dinner, your jaw hurts. By midnight, your throat feels like sandpaper. And by the next morning, you understand what you actually signed.",
+    "shots": [
+     {
+      "place": "kitchen",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "worried",
+      "do": "talk"
+     },
+     {
+      "on": "sandpaper",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sad",
+      "do": "talk"
+     },
+     {
+      "on": "signed",
+      "place": "room",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "scared",
+      "do": "talk",
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "So today, we're counting down the ten worst things about never being able to stop talking. Number one is genuinely terrifying.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "WHAT IF YOU COULD\nNEVER STOP\nTALKING?",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      }
+     },
+     {
+      "on": "terrifying",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "scared",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "Number ten. Your word count goes through the roof.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "#10",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     },
+     {
+      "on": "roof",
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "neutral",
+      "do": "talk"
+     }
+    ],
+    "chapter": "#10: The word count"
+   },
+   {
+    "say": "A study that recorded hundreds of people found the average person says around sixteen thousand words a day. Men and women, almost exactly the same.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "AVERAGE PERSON:\n16,000 WORDS\nA DAY",
+      "signStyle": {
+       "bg": "#2b6ba8",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "same",
+      "cam": "two",
+      "who": [
+       "you",
+       "friend"
+      ],
+      "face": {
+       "you": "happy",
+       "friend": "shock"
+      }
+     }
+    ]
+   },
+   {
+    "say": "At a normal talking speed, nonstop, you'd say over two hundred thousand words a day. That's about three Harry Potter books. Every single day.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "happy",
+      "do": "talk",
+      "label": "200,000 WORDS/DAY",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "books",
+      "cam": "insert",
+      "thing": {
+       "thing": "book",
+       "text": "x3"
+      }
+     },
+     {
+      "on": "single",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "Over a year, that's about seventy million words. Over a lifetime, you'd out-talk every person who has ever hosted a radio show. Combined. Probably.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "grin",
+      "do": "talk",
+      "label": "70,000,000 WORDS/YEAR",
+      "labelColor": "#e14b4b"
+     },
+     {
+      "on": "Combined",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "shock",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "And nobody has time to listen to three books a day. Especially not your friends.",
+    "shots": [
+     {
+      "place": "sub",
+      "cam": "medium",
+      "who": [
+       "friend"
+      ],
+      "face": "bored",
+      "do": "walk"
+     }
+    ]
+   },
+   {
+    "say": "Number nine. Secrets become impossible.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "#9",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     },
+     {
+      "on": "impossible",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "nervous",
+      "do": "talk"
+     }
+    ],
+    "chapter": "#9: No more secrets"
+   },
+   {
+    "say": "Your brain and your mouth used to have a filter between them. Now everything that crosses your mind comes straight out.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "confused",
+      "do": "talk"
+     },
+     {
+      "on": "straight",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "shock",
+      "do": "talk",
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "Your boss asks how the project is going. You say, great! And then, I haven't started it and I watch cartoons at my desk.",
+    "shots": [
+     {
+      "place": "office",
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "smile"
+     },
+     {
+      "on": "great",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "grin",
+      "do": "talk"
+     },
+     {
+      "on": "cartoons",
+      "cam": "face",
+      "who": [
+       "boss"
+      ],
+      "face": "angry",
+      "label": "FIRED",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "On a first date, you immediately say, I already picked out names for our kids. Then you list them. All eleven.",
+    "shots": [
+     {
+      "place": "kitchen",
+      "cam": "two",
+      "who": [
+       "you",
+       "friend"
+      ],
+      "face": {
+       "you": "love",
+       "friend": "scared"
+      }
+     },
+     {
+      "on": "eleven",
+      "cam": "face",
+      "who": [
+       "friend"
+      ],
+      "face": "dead",
+      "label": "11 KIDS",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Birthday surprises? Ruined. Poker night? Ruined. Your friend's crush? Everybody knows now.",
+    "shots": [
+     {
+      "place": "sub",
+      "cam": "insert",
+      "thing": "gift"
+     },
+     {
+      "on": "Poker",
+      "cam": "insert",
+      "thing": "card"
+     },
+     {
+      "on": "Everybody",
+      "cam": "face",
+      "who": [
+       "friend"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "Number eight. Your voice starts to break down.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "#8",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     },
+     {
+      "on": "down",
+      "place": "room",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "sad",
+      "do": "talk"
+     }
+    ],
+    "chapter": "#8: Your voice breaks"
+   },
+   {
+    "say": "When you talk, your vocal folds slam together a hundred to two hundred times every second.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "VOCAL FOLDS:\n100-200 HITS\nPER SECOND",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "second",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "shock",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "Talk all day, every day, and that's millions of tiny collisions. That's why teachers and singers are way more likely to get voice problems.",
+    "shots": [
+     {
+      "place": "class",
+      "cam": "medium",
+      "who": [
+       "doc"
+      ],
+      "face": "sleep",
+      "do": "talk"
+     },
+     {
+      "on": "teachers",
+      "cam": "close",
+      "who": [
+       "doc"
+      ],
+      "face": "sad"
+     },
+     {
+      "on": "problems",
+      "cam": "sign",
+      "sign": "TEACHERS:\nABOUT 2X MORE\nVOICE PROBLEMS",
+      "signStyle": {
+       "bg": "#2b6ba8",
+       "ink": "#ffffff"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Too much of that and you can get vocal nodules. Little calluses, right on your vocal cords. Your voice goes rough, then raspy, then barely there.",
+    "shots": [
+     {
+      "place": "hosp",
+      "cam": "close",
+      "who": [
+       "doc"
+      ],
+      "face": "worried",
+      "hold": "note"
+     },
+     {
+      "on": "calluses",
+      "cam": "sign",
+      "sign": "VOCAL\nNODULES",
+      "signStyle": {
+       "bg": "#e85aa8",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "barely",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cry",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "The usual treatment is voice rest. Which, unfortunately, is the one thing you signed away.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "doc"
+      ],
+      "face": "smile"
+     },
+     {
+      "on": "signed",
+      "cam": "insert",
+      "thing": {
+       "thing": "card",
+       "text": "ALWAYS TALKING\n- signed",
+       "ink": "#c8392f"
+      }
+     }
+    ]
+   },
+   {
+    "say": "So you switch to whispering. Bad news. Forcing a whisper all day can strain your voice too.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "nervous"
+     },
+     {
+      "on": "strain",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "Number seven. Eating becomes a nightmare.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "#7",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     },
+     {
+      "on": "nightmare",
+      "place": "kitchen",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "scared",
+      "hold": "burger"
+     }
+    ],
+    "chapter": "#7: Eating is a nightmare"
+   },
+   {
+    "say": "Here's something you never think about. You can't swallow and talk at the same time.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "confused",
+      "hold": "burger"
+     }
+    ]
+   },
+   {
+    "say": "When you swallow, a little flap called the epiglottis closes over your windpipe so food goes down the right tube. Talking needs that tube open.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "EPIGLOTTIS:\nTHE FOOD DOOR",
+      "signStyle": {
+       "bg": "#3a8f4b",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "open",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "nervous",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "So every bite is a race. Chew. Swallow between sentences. Hope for the best.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "determined",
+      "do": "eat"
+     },
+     {
+      "on": "best",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "scared",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "Your body is actually good at this normally. You breathe, swallow and speak in a careful little rotation you've never had to think about.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "neutral",
+      "hold": "burger"
+     }
+    ]
+   },
+   {
+    "say": "But when your mouth never stops, that rotation gets crowded. Every meal comes with a side of coughing fits.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "shock",
+      "do": "talk",
+      "fx": "shake",
+      "label": "*COUGH*",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Soup is basically an extreme sport now. You eat in tiny sips, like a very chatty hummingbird.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "nervous",
+      "hold": "cup"
+     },
+     {
+      "on": "hummingbird",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "tongue",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "Number six. You're thirsty. All the time.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "#6",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     },
+     {
+      "on": "time",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sad",
+      "do": "talk"
+     }
+    ],
+    "chapter": "#6: Always thirsty"
+   },
+   {
+    "say": "Talking dries out your mouth and throat, because you're breathing through your mouth the whole time.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "You carry a giant water bottle everywhere. You refill it fourteen times a day. You know every bathroom in the city.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "neutral",
+      "hold": {
+       "thing": "bottle",
+       "color": "#2b6ba8",
+       "text": "H2O"
+      }
+     },
+     {
+      "on": "fourteen",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "label": "REFILL #14",
+      "labelColor": "#2b6ba8"
+     },
+     {
+      "on": "bathroom",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cool"
+     }
+    ]
+   },
+   {
+    "say": "And dry vocal folds don't vibrate as smoothly, which makes every word take a little more effort than the last.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sad",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "Cough drops become your entire personality.",
+    "shots": [
+     {
+      "cam": "insert",
+      "thing": {
+       "thing": "box",
+       "text": "COUGH DROPS\nx500"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Number five. Movie theaters, libraries and funerals are off limits. Forever.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "#5",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     },
+     {
+      "on": "funerals",
+      "place": "hall",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "nervous",
+      "do": "talk"
+     },
+     {
+      "on": "Forever",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sad"
+     }
+    ],
+    "chapter": "#5: Banned everywhere"
+   },
+   {
+    "say": "You try a movie once. Forty minutes in, you've narrated the whole plot to a row of strangers who now hate you.",
+    "shots": [
+     {
+      "place": "dark",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "happy",
+      "do": "talk"
+     },
+     {
+      "on": "hate",
+      "cam": "medium",
+      "who": [
+       "friend"
+      ],
+      "face": "angry",
+      "do": "point"
+     }
+    ]
+   },
+   {
+    "say": "A librarian physically carries you out. You describe the whole experience out loud. In detail.",
+    "shots": [
+     {
+      "place": "class",
+      "cam": "medium",
+      "who": [
+       "doc"
+      ],
+      "face": "angry",
+      "do": "carry"
+     },
+     {
+      "on": "detail",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "grin",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "Quick question while we're here. Be honest in the comments. Who's the person in your life who basically already has this curse?",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "COMMENT:\nWHO ALREADY\nTALKS NONSTOP?",
+      "signStyle": {
+       "bg": "#f0c419",
+       "ink": "#1b1b1b"
+      }
+     },
+     {
+      "on": "curse",
+      "place": "room",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "smirk"
+     }
+    ]
+   },
+   {
+    "say": "Now, is there anyone in real life who's come close to this? Kind of. They're called senators.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "REAL LIFE\nNONSTOP TALKERS",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      }
+     },
+     {
+      "on": "senators",
+      "place": "hall",
+      "cam": "medium",
+      "who": [
+       "boss"
+      ],
+      "face": "proud",
+      "do": "talk"
+     }
+    ],
+    "chapter": "Real life: the 25 hour speech"
+   },
+   {
+    "say": "In the US Senate, you can hold the floor as long as you keep talking. You can't sit down. You can't leave for a snack.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "determined",
+      "do": "talk"
+     },
+     {
+      "on": "snack",
+      "cam": "face",
+      "who": [
+       "boss"
+      ],
+      "face": "sad",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "In nineteen fifty seven, Strom Thurmond spoke for over twenty four hours straight. That record stood for almost seventy years.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "boss"
+      ],
+      "face": "cool",
+      "do": "talk",
+      "label": "1957: 24 HOURS",
+      "labelColor": "#f0c419"
+     }
+    ]
+   },
+   {
+    "say": "Then, in twenty twenty five, Senator Cory Booker beat it, with a speech that lasted over twenty five hours.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "2025:\n25 HOURS\nSTRAIGHT",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      }
+     }
+    ]
+   },
+   {
+    "say": "That's the human record, more or less. One day. And by the end, people who do this are exhausted and barely able to stand.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "boss"
+      ],
+      "face": "dead",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "You've got that, times forever.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "do": "talk",
+      "label": "x FOREVER",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Number four. You can't hear anyone else.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "#4",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     },
+     {
+      "on": "else",
+      "place": "sub",
+      "cam": "two",
+      "who": [
+       "you",
+       "friend"
+      ],
+      "face": {
+       "you": "happy",
+       "friend": "sad"
+      }
+     }
+    ],
+    "chapter": "#4: You can't listen"
+   },
+   {
+    "say": "Your friend tries to tell you they got into their dream college. You're talking over them about a sandwich you had in twenty nineteen.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "friend"
+      ],
+      "face": "happy",
+      "hold": "letter"
+     },
+     {
+      "on": "sandwich",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "happy",
+      "do": "talk",
+      "label": "THE SANDWICH",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "nineteen",
+      "cam": "face",
+      "who": [
+       "friend"
+      ],
+      "face": "cry"
+     }
+    ]
+   },
+   {
+    "say": "Listening isn't just being quiet. It's taking turns. Normally people switch speakers in a fraction of a second, without even planning it.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "TAKING TURNS:\nLESS THAN\nHALF A SECOND",
+      "signStyle": {
+       "bg": "#2b6ba8",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "planning",
+      "cam": "two",
+      "who": [
+       "friend",
+       "boss"
+      ],
+      "face": {
+       "friend": "happy",
+       "boss": "laugh"
+      },
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "You've lost your turn. Permanently.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sad",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "Conversations stop being conversations. They're just you, doing a podcast nobody subscribed to.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "cool",
+      "do": "talk",
+      "label": "0 LISTENERS",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Honestly, I think this one is the saddest. Not because you're loud. Because you're alone in a room full of people.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "wide",
+      "who": [
+       "you"
+      ],
+      "face": "sad",
+      "do": "talk",
+      "extrasDo": "walk"
+     }
+    ]
+   },
+   {
+    "say": "Number three. Your dream job is now impossible. Unless your dream job is one of these.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "#3",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     },
+     {
+      "on": "these",
+      "place": "office",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "confused",
+      "do": "talk"
+     }
+    ],
+    "chapter": "#3: Your new career"
+   },
+   {
+    "say": "Actor? Only if every role is a person who won't shut up. Which, honestly, is a lot of roles.",
+    "shots": [
+     {
+      "place": "hall",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "proud",
+      "do": "bow"
+     }
+    ]
+   },
+   {
+    "say": "Spy? Definitely not. You'd announce the mission to the whole building.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "cool",
+      "label": "SPY",
+      "labelColor": "#1b1b1b"
+     },
+     {
+      "on": "building",
+      "cam": "face",
+      "who": [
+       "boss"
+      ],
+      "face": "shock"
+     }
+    ]
+   },
+   {
+    "say": "But auctioneer? Sports announcer? Tour guide? You'd be a legend.",
+    "shots": [
+     {
+      "place": "square",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "happy",
+      "do": "cheer",
+      "label": "TOUR GUIDE",
+      "labelColor": "#3ddc84"
+     },
+     {
+      "on": "legend",
+      "cam": "low",
+      "who": [
+       "you"
+      ],
+      "face": "proud",
+      "fx": "confetti"
+     }
+    ]
+   },
+   {
+    "say": "Some auctioneers hit over two hundred fifty words a minute. And the Guinness record for fastest talker is over six hundred words a minute.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "FASTEST TALKER:\n600+ WORDS\nA MINUTE",
+      "signStyle": {
+       "bg": "#c8392f",
+       "ink": "#ffffff"
+      }
+     },
+     {
+      "on": "six",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "determined",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "Weather reporter during a hurricane? Perfect. Podcast host? You'd have four thousand episodes by Friday.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "shock",
+      "do": "talk",
+      "fx": "wind"
+     },
+     {
+      "on": "Friday",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "cool",
+      "do": "talk",
+      "label": "EPISODE 4,000",
+      "labelColor": "#3ddc84"
+     }
+    ]
+   },
+   {
+    "say": "You, meanwhile, are doing around one fifty, all day, for free. Someone should be paying you.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "bored",
+      "do": "talk",
+      "label": "$0/HOUR",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Number two. Sleeping gets weird.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "#2",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      },
+      "fx": "flash"
+     },
+     {
+      "on": "weird",
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "do": "sleep"
+     }
+    ],
+    "chapter": "#2: Sleep talking, all night"
+   },
+   {
+    "say": "Here's the thing. Tons of people already talk in their sleep. One big survey found about two out of three adults have done it at least once.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "2 OUT OF 3\nADULTS HAVE\nSLEEP TALKED",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#7fd1c8"
+      }
+     },
+     {
+      "on": "once",
+      "cam": "close",
+      "who": [
+       "friend"
+      ],
+      "face": "sleep",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "But they say a few words. Maybe a mumble. You? You do a full eight hour TED talk.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "do": "talk"
+     },
+     {
+      "on": "TED",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "do": "talk",
+      "label": "8 HOUR TED TALK",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "Your roommate moves out. Your neighbors move out. A raccoon that lived in your attic for six years moves out.",
+    "shots": [
+     {
+      "place": "sub",
+      "cam": "medium",
+      "who": [
+       "friend"
+      ],
+      "face": "angry",
+      "hold": "bag",
+      "do": "walk"
+     },
+     {
+      "on": "raccoon",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sad"
+     }
+    ]
+   },
+   {
+    "say": "You talk in your sleep about everything. Your bank PIN. Your browser history. What you really think of your aunt's lasagna.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "sleep",
+      "do": "talk"
+     },
+     {
+      "on": "lasagna",
+      "cam": "insert",
+      "thing": "food",
+      "label": "AUNT'S LASAGNA",
+      "labelColor": "#e14b4b"
+     }
+    ]
+   },
+   {
+    "say": "And it's not great sleep either. Your brain keeps getting nudged out of the deepest stages by your own voice.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "sleep"
+     },
+     {
+      "on": "voice",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead"
+     }
+    ]
+   },
+   {
+    "say": "Which, if you watched our last video, you know is a really bad idea.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "smirk"
+     },
+     {
+      "on": "idea",
+      "cam": "sign",
+      "sign": "SEE: WHAT IF YOU\nNEVER SLEPT AGAIN",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      }
+     }
+    ]
+   },
+   {
+    "say": "And number one. The worst thing about never being able to stop talking.",
+    "shots": [
+     {
+      "cam": "sign",
+      "sign": "#1",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#e14b4b"
+      },
+      "fx": "flash"
+     },
+     {
+      "on": "talking",
+      "place": "dark",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "scared",
+      "do": "talk"
+     }
+    ],
+    "chapter": "#1: You lose your inner voice"
+   },
+   {
+    "say": "Most people have an inner voice. That little narrator in your head when you read, or plan, or think about what to say.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "neutral"
+     },
+     {
+      "on": "narrator",
+      "cam": "sign",
+      "sign": "YOUR\nINNER VOICE",
+      "signStyle": {
+       "bg": "#7fd1c8",
+       "ink": "#1b1b1b"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Now every thought has nowhere to go but out. You can't think something privately. You can't plan what you want to say. You can't hear yourself think, literally.",
+    "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "confused",
+      "do": "talk"
+     },
+     {
+      "on": "privately",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "sad",
+      "do": "talk"
+     },
+     {
+      "on": "literally",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "dead",
+      "do": "talk",
+      "fx": "shake"
+     }
+    ]
+   },
+   {
+    "say": "You never get a single second of silence. Not in your room. Not in the shower. Not in your own head.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "medium",
+      "who": [
+       "you"
+      ],
+      "face": "cry",
+      "do": "talk"
+     },
+     {
+      "on": "head",
+      "place": "dark",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cry",
+      "do": "talk",
+      "fx": "zoom"
+     }
+    ]
+   },
+   {
+    "say": "Scientists who study inner speech think that quiet voice helps with things like planning, remembering and keeping your feelings in check.",
+    "shots": [
+     {
+      "place": "hosp",
+      "cam": "close",
+      "who": [
+       "doc"
+      ],
+      "face": "smile",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "So without it, you'd be a little more lost, a little more forgetful, and a lot more stressed. All while narrating it out loud.",
+    "shots": [
+     {
+      "place": "dark",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cry",
+      "do": "talk"
+     }
+    ]
+   },
+   {
+    "say": "And that's when you realize. Silence was never awkward. It was the only place you could actually think.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "sad"
+     },
+     {
+      "on": "think",
+      "cam": "sign",
+      "sign": "SILENCE\n=\nTHINKING SPACE",
+      "signStyle": {
+       "bg": "#3a8f4b",
+       "ink": "#ffffff"
+      }
+     }
+    ]
+   },
+   {
+    "say": "So, one year later, you find the guy in the top hat. You try to say, please, take it back.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "two",
+      "who": [
+       "you",
+       "dealer"
+      ],
+      "face": {
+       "you": "cry",
+       "dealer": "grin"
+      }
+     },
+     {
+      "on": "back",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "cry",
+      "do": "talk"
+     }
+    ],
+    "chapter": "Breaking the deal"
+   },
+   {
+    "say": "But what actually comes out is a forty minute story about a sandwich.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "happy",
+      "do": "talk",
+      "label": "THE SANDWICH (PART 2)",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "sandwich",
+      "cam": "close",
+      "who": [
+       "dealer"
+      ],
+      "face": "bored"
+     }
+    ]
+   },
+   {
+    "say": "He waits. He yawns. And finally, just to make you stop, he cancels the deal.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "dealer"
+      ],
+      "face": "sleep"
+     },
+     {
+      "on": "cancels",
+      "cam": "medium",
+      "who": [
+       "dealer"
+      ],
+      "face": "mad",
+      "do": "point",
+      "fx": "flash"
+     }
+    ]
+   },
+   {
+    "say": "Your mouth closes. And for the first time in a year, you hear it. Nothing. It's beautiful.",
+    "shots": [
+     {
+      "place": "room",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "shock"
+     },
+     {
+      "on": "beautiful",
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "happy",
+      "fx": "confetti"
+     }
+    ]
+   },
+   {
+    "say": "You don't say a word for three days. Your friends say it's the best three days of their lives.",
+    "shots": [
+     {
+      "place": "sub",
+      "cam": "two",
+      "who": [
+       "you",
+       "friend"
+      ],
+      "face": {
+       "you": "cool",
+       "friend": "laugh"
+      }
+     },
+     {
+      "on": "lives",
+      "cam": "close",
+      "who": [
+       "friend"
+      ],
+      "face": "happy",
+      "do": "cheer"
+     }
+    ]
+   },
+   {
+    "say": "And here's my honest opinion. Out of both deals so far, this one was worse. At least when you couldn't sleep, you could still have a quiet thought.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "smirk"
+     },
+     {
+      "on": "quiet",
+      "cam": "sign",
+      "sign": "DEAL #1: NO SLEEP\nDEAL #2: NO SILENCE",
+      "signStyle": {
+       "bg": "#2b2f3c",
+       "ink": "#f0c419"
+      }
+     }
+    ]
+   },
+   {
+    "say": "Agree? Disagree? You know where the comments are.",
+    "shots": [
+     {
+      "cam": "face",
+      "who": [
+       "you"
+      ],
+      "face": "grin",
+      "do": "point"
+     }
+    ]
+   },
+   {
+    "say": "So next time there's an awkward silence, maybe just enjoy it. It's doing more for you than you think.",
+    "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "you"
+      ],
+      "face": "smile"
+     }
+    ]
+   },
+   {
+    "say": "Which what if should the guy in the top hat bring next? Drop it in the comments. The best one gets made.",
+    "shots": [
+     {
+      "place": "street",
+      "cam": "low",
+      "who": [
+       "dealer"
+      ],
+      "face": "evil",
+      "do": "wave"
+     },
+     {
+      "on": "made",
+      "cam": "sign",
+      "sign": "COMMENT YOUR\nWHAT IF",
+      "signStyle": {
+       "bg": "#f0c419",
+       "ink": "#1b1b1b"
+      }
+     }
+    ]
+   }
+  ]
+ }
+]
