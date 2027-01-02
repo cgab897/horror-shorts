@@ -7301,6 +7301,29 @@
      "earrings"
     ],
     "accColor": "#f0c419"
+   },
+   "biscuit": {
+    "kind": "adult",
+    "animal": "dog",
+    "skin": "tan",
+    "shirt": "#ffffff",
+    "top": "suit",
+    "tie": "#2b6ba8",
+    "pants": "#2b2f3c",
+    "hair": "bald",
+    "persona": "smug"
+   },
+   "hamster": {
+    "kind": "kid",
+    "animal": "bear",
+    "skin": "tan",
+    "shirt": "#ffffff",
+    "top": "suit",
+    "tie": "#c8392f",
+    "pants": "#2b2f3c",
+    "hair": "bald",
+    "persona": "grumpy",
+    "glasses": true
    }
   },
   "places": {
@@ -7330,21 +7353,15 @@
      },
      {
       "place": "office",
-      "cam": "medium",
+      "cam": "two",
       "who": [
-       "dad"
+       "dad",
+       "biscuit"
       ],
-      "face": "smile",
-      "has": [
-       {
-        "thing": "dog",
-        "at": [
-         -0.6,
-         1.0
-        ]
-       }
-      ],
-      "frame": 1.3,
+      "face": {
+       "dad": "smile",
+       "biscuit": "smirk"
+      },
       "label": "EMPLOYEE OF THE MONTH",
       "labelColor": "#f0c419",
       "on": "work"
@@ -7379,21 +7396,15 @@
     "shots": [
      {
       "place": "home",
-      "cam": "medium",
+      "cam": "two",
       "who": [
-       "me"
+       "me",
+       "biscuit"
       ],
-      "face": "bored",
-      "has": [
-       {
-        "thing": "dog",
-        "at": [
-         -0.6,
-         1.0
-        ]
-       }
-      ],
-      "frame": 1.3,
+      "face": {
+       "me": "bored",
+       "biscuit": "smirk"
+      },
       "label": "$90,000",
       "labelColor": "#3ddc84"
      },
@@ -7426,12 +7437,32 @@
       ],
       "face": "dead",
       "hold": "bag"
+     },
+     {
+      "on": "watches",
+      "cam": "close",
+      "who": [
+       "biscuit"
+      ],
+      "face": "bored"
      }
     ]
    },
    {
     "say": "Today Biscuit came home wearing a tie. He dropped a piece of paper at my feet.",
     "shots": [
+     {
+      "cam": "medium",
+      "who": [
+       "biscuit"
+      ],
+      "face": "cool",
+      "do": "walk",
+      "hold": {
+       "thing": "note",
+       "text": "PERFORMANCE\nREVIEW"
+      }
+     },
      {
       "cam": "insert",
       "thing": {
@@ -7510,6 +7541,15 @@
        "me"
       ],
       "face": "mad"
+     },
+     {
+      "on": "growled",
+      "cam": "face",
+      "who": [
+       "biscuit"
+      ],
+      "face": "angry",
+      "fx": "shake"
      }
     ]
    },
@@ -7604,6 +7644,16 @@
     "say": "The hiring manager was a hamster. He said, sorry kid, we only hire people with four legs.",
     "shots": [
      {
+      "cam": "close",
+      "who": [
+       "hamster"
+      ],
+      "face": "bored",
+      "label": "HIRING MANAGER",
+      "labelColor": "#f0c419"
+     },
+     {
+      "on": "legs",
       "cam": "face",
       "who": [
        "me"
@@ -7611,14 +7661,6 @@
       "face": "dead",
       "label": "REJECTED",
       "labelColor": "#e14b4b"
-     },
-     {
-      "on": "kid",
-      "cam": "medium",
-      "who": [
-       "me"
-      ],
-      "face": "dead"
      }
     ]
    },
@@ -7627,21 +7669,15 @@
     "shots": [
      {
       "place": "home",
-      "cam": "medium",
+      "cam": "two",
       "who": [
-       "me"
+       "me",
+       "biscuit"
       ],
-      "face": "sad",
-      "has": [
-       {
-        "thing": "dog",
-        "at": [
-         -0.6,
-         1.0
-        ]
-       }
-      ],
-      "frame": 1.3
+      "face": {
+       "me": "sad",
+       "biscuit": "smirk"
+      }
      },
      {
       "on": "the",
@@ -7656,6 +7692,14 @@
    {
     "say": "And then he handed me a raise. One treat per day. I've never been so fucking happy.",
     "shots": [
+     {
+      "cam": "close",
+      "who": [
+       "biscuit"
+      ],
+      "face": "smile",
+      "hold": "cookies"
+     },
      {
       "cam": "close",
       "who": [
