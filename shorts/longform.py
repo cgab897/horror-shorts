@@ -50,6 +50,15 @@ def _gh_output(key, value):
 
 
 def prep(story_id=None):
+    # Scheduled runs fire on odd days of the month, so the 31st and the 1st come back to back,
+    # and a manual upload can land the day before one. Keep episodes at least 36 hours apart.
+    if not story_id and os.environ.get("GITHUB_EVENT_NAME") == "schedule" and _posted():
+        last = datetime.fromisoformat(_posted()[-1]["posted_at"])
+        if (datetime.now(timezone.utc) - last).total_seconds() < 36 * 3600:
+            print("[long] an episode went up less than 36 hours ago; skipping this run", flush=True)
+            _gh_output("story", "")
+            _gh_output("chunks", "[]")
+            return
     story = _get(story_id)
     if story is None:
         raise SystemExit("No unposted long-form episodes left in stories/long.json.")
@@ -124,9 +133,12 @@ def finish(story_id, upload=False):
     (work / "description.txt").write_text(desc)
     print(f"[long] {final}\n---\n{desc}\n---", flush=True)
     if upload:
-        from .upload import upload as yt_upload
+        from .upload import set_thumbnail, upload as yt_upload
         vid = yt_upload(final, story["title"], desc, story.get("tags", []), privacy=config.YT_PRIVACY,
                         category=story.get("category", "27"))
+        thumb = config.ROOT / "stories" / "thumbs" / f"{story['id']}.jpg"
+        if thumb.exists():
+            set_thumbnail(vid, thumb)
         log = _posted()
         log.append({"id": story["id"], "title": story["title"], "video_id": vid,
                     "posted_at": datetime.now(timezone.utc).isoformat(timespec="seconds")})

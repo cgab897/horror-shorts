@@ -46,6 +46,7 @@ jobs:
 
   render:
     needs: prep
+    if: needs.prep.outputs.story != ''
     runs-on: ubuntu-latest
     timeout-minutes: 180
     strategy:
@@ -70,6 +71,7 @@ jobs:
 
   finish:
     needs: [prep, render]
+    if: needs.prep.outputs.story != ''
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:

@@ -59,3 +59,17 @@ def authorize(client_secret_file):
     print(f"YT_CLIENT_ID={creds.client_id}")
     print(f"YT_CLIENT_SECRET={creds.client_secret}")
     print(f"YT_REFRESH_TOKEN={creds.refresh_token}")
+
+
+def set_thumbnail(video_id, path):
+    """Custom thumbnails need a phone-verified channel; if YouTube refuses, the upload still stands."""
+    from googleapiclient.discovery import build
+    from googleapiclient.errors import HttpError
+    from googleapiclient.http import MediaFileUpload
+
+    youtube = build("youtube", "v3", credentials=_credentials(), cache_discovery=False)
+    try:
+        youtube.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(path), mimetype="image/jpeg")).execute()
+        print(f"[upload] thumbnail set from {path}", flush=True)
+    except HttpError as e:
+        print(f"::warning::Thumbnail not set ({e.status_code}). Custom thumbnails need a verified channel: youtube.com/verify", flush=True)
